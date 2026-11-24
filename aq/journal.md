@@ -25,3 +25,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-21 | AQ Croissance (session visuels) | Publication | Fait | Visuels de la semaine du 2026-11-16 (thématiques choisies par la session) | Région Estrie (carrousel 5 + Reel 20 s), Valeur ajoutée TPS/TVQ (carrousel 5 + story), Cabinet « avant ton arrivée » (carrousel 5 + story). Désormais, la routine visuels choisit les thématiques.
 2026-11-23 | AQ Croissance | Publication | Fait | Région | Carrousel « Entreprendre en Estrie : par où commencer ? » (IG:17976871293166284, FB:1426525663871518_122124715833498743)
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Carrousel « TPS et TVQ : quand dois-tu t'inscrire ? » (IG:17958398589297636, FB:1426525663871518_122124955713498743)
+2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story relais TPS et TVQ (IG-story:18121278605061144)
