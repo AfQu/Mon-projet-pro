@@ -27,3 +27,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Carrousel « TPS et TVQ : quand dois-tu t'inscrire ? » (IG:17958398589297636, FB:1426525663871518_122124955713498743)
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story relais TPS et TVQ (IG-story:18121278605061144)
 2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Ton projet au Québec commence avant ton arrivée » (IG:18101253647404160, FB:1426525663871518_122125197885498743)
+2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Story relais Cabinet (IG-story:18061387799564816)
