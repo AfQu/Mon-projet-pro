@@ -28,3 +28,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story relais TPS et TVQ (IG-story:18121278605061144)
 2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Ton projet au Québec commence avant ton arrivée » (IG:18101253647404160, FB:1426525663871518_122125197885498743)
 2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Story relais Cabinet (IG-story:18061387799564816)
+2026-11-26 | AQ Croissance | Publication | Fait | Région | Reel « Entreprendre en Estrie » (couverture 06-couverture-reel.png) (IG-reel:18403988548207755, FB-reel:1189147946949982)
