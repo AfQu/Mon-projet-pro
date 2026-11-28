@@ -31,7 +31,7 @@ Merci à Futurpreneur et à La Promesse TD Prêts à agir pour cette initiative.
 #EntrepreneuriatImmigrant #NouveauxArrivants
 
 ## LinkedIn
-Notre présidente, Rouba Hamadi, anime l'atelier « Mon entreprise canadienne » de Futurpreneur, le mardi 1er décembre 2026, de 13 h à 15 h (heure de l'Est).
+Notre présidente, Rouba Hamadi, anime l'atelier « Mon entreprise canadienne » de Futurpreneur. Rendez-vous le mardi 1er décembre 2026, de 13 h à 15 h (heure de l'Est).
 
 Cet atelier virtuel gratuit accompagne les entrepreneurs nouvellement arrivés dans leurs premières étapes au Canada :
 1. Le financement.
