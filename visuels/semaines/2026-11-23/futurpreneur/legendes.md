@@ -1,6 +1,6 @@
 # Repartage — Atelier « Mon entreprise canadienne » (Futurpreneur), animé par Rouba Hamadi
 
-À VALIDER par Rénald (non inscrit au programme d'Hermès). Carrousel : 01.png (visuel officiel de Futurpreneur), 02.png et 03.png (visuels AQ). Story : 04-story.png, avec l'autocollant « Lien » vers https://bit.ly/4t8RpgF.
+Validé par Rénald le 28 nov. 2026. Programme : carrousel et story samedi 28 nov. (18 h 30 et 18 h 45) ; story de rappel 05-story-rappel.png mardi 1er déc. à 9 h. Carrousel : 01.png (visuel officiel de Futurpreneur), 02.png et 03.png (visuels AQ). Stories : 04-story.png et 05-story-rappel.png, avec l'autocollant « Lien » vers https://bit.ly/4t8RpgF.
 Identifier @Futurpreneur sur Instagram et Facebook, et la page Futurpreneur sur LinkedIn (taper « @Futurpreneur » et choisir la page).
 
 ## Instagram

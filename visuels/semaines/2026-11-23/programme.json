@@ -132,14 +132,13 @@
         "facebook"
       ],
       "type": "carrousel",
-      "titre": "Carrousel « Trouver tes premiers clients 3/3 : pour résumer »",
+      "titre": "Carrousel « Atelier Futurpreneur : Mon entreprise canadienne » avec Rouba Hamadi (identifier @Futurpreneur)",
       "fichiers": [
-        "visuels/semaines/2026-11-23/valeur-ajoutee/01.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/02.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/03.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/04.png"
+        "visuels/semaines/2026-11-23/futurpreneur/01.png",
+        "visuels/semaines/2026-11-23/futurpreneur/02.png",
+        "visuels/semaines/2026-11-23/futurpreneur/03.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
       "statut": "à publier"
     },
     {
@@ -150,11 +149,11 @@
         "facebook_story"
       ],
       "type": "story",
-      "titre": "Story sondage « Ton premier client, tu l'as trouvé comment ? »",
+      "titre": "Story « Rouba anime l'atelier de Futurpreneur » (autocollant Lien vers https://bit.ly/4t8RpgF)",
       "fichiers": [
-        "visuels/semaines/2026-11-23/valeur-ajoutee/05-story-sondage.png"
+        "visuels/semaines/2026-11-23/futurpreneur/04-story.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
       "statut": "à publier"
     },
     {

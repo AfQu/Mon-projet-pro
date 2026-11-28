@@ -9,13 +9,45 @@
         "instagram",
         "facebook"
       ],
-      "type": "reel",
-      "titre": "Reel « Entreprendre en Outaouais » (couverture 06-couverture-reel.png)",
+      "type": "carrousel",
+      "titre": "Carrousel « Trouver tes premiers clients 3/3 : pour résumer »",
       "fichiers": [
-        "visuels/semaines/2026-11-23/region/reel.mp4",
-        "visuels/semaines/2026-11-23/region/06-couverture-reel.png"
+        "visuels/semaines/2026-11-23/valeur-ajoutee/01.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/02.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/03.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/04.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/region/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-11-30",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story sondage « Ton premier client, tu l'as trouvé comment ? »",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/valeur-ajoutee/05-story-sondage.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-01",
+      "heure": "09:00",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story de rappel « C'est aujourd'hui à 13 h » : atelier Futurpreneur (autocollant Lien vers https://bit.ly/4t8RpgF)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/futurpreneur/05-story-rappel.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
       "statut": "à publier"
     },
     {
@@ -31,6 +63,22 @@
         "visuels/semaines/2026-11-23/concept/reel.mp4"
       ],
       "legendes": "visuels/semaines/2026-11-23/concept/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-02",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Entreprendre en Outaouais » (couverture 06-couverture-reel.png)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/region/reel.mp4",
+        "visuels/semaines/2026-11-23/region/06-couverture-reel.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/region/legendes.md",
       "statut": "à publier"
     }
   ]
