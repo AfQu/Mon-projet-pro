@@ -4,7 +4,41 @@
   "publications": [
     {
       "date": "2026-11-30",
-      "heure": "18:30",
+      "heure": "16:00",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Atelier Futurpreneur : Mon entreprise canadienne » avec Rouba Hamadi (identifier @Futurpreneur)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/futurpreneur/01.png",
+        "visuels/semaines/2026-11-23/futurpreneur/02.png",
+        "visuels/semaines/2026-11-23/futurpreneur/03.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
+      "statut": "à publier",
+      "note": "À publier immédiatement (demande de Rénald du 30 nov., 16 h) ; non publié le 28 nov."
+    },
+    {
+      "date": "2026-11-30",
+      "heure": "16:05",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Rouba anime l'atelier de Futurpreneur » (autocollant Lien vers https://bit.ly/4t8RpgF)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/futurpreneur/04-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
+      "statut": "à publier",
+      "note": "À publier immédiatement (demande de Rénald du 30 nov., 16 h) ; non publié le 28 nov."
+    },
+    {
+      "date": "2026-11-30",
+      "heure": "20:00",
       "plateformes": [
         "instagram",
         "facebook"
@@ -22,7 +56,7 @@
     },
     {
       "date": "2026-11-30",
-      "heure": "18:45",
+      "heure": "20:15",
       "plateformes": [
         "instagram_story",
         "facebook_story"

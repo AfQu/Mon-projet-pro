@@ -13,12 +13,10 @@ Les fichiers sont dans le dossier de la semaine précédente : `visuels/semaines
 | Mer 25 nov. | 18 h 45 | Story Instagram + Story Facebook | Story relais Cabinet | `visuels/semaines/2026-11-16/cabinet/` |
 | Jeu 26 nov. | 18 h 30 | Instagram + Facebook | Reel « Entreprendre en Estrie » (couverture 06-couverture-reel.png) | `visuels/semaines/2026-11-16/region/` |
 | Ven 27 nov. | 18 h 30 | Instagram + Facebook | Carrousel « Entreprendre en Outaouais : par où commencer ? » | `visuels/semaines/2026-11-23/region/` |
-| Sam 28 nov. | 18 h 30 | Instagram + Facebook | Carrousel « Atelier Futurpreneur : Mon entreprise canadienne » avec Rouba Hamadi (identifier @Futurpreneur) | `visuels/semaines/2026-11-23/futurpreneur/` |
-| Sam 28 nov. | 18 h 45 | Story Instagram + Story Facebook | Story « Rouba anime l'atelier de Futurpreneur » (autocollant Lien vers https://bit.ly/4t8RpgF) | `visuels/semaines/2026-11-23/futurpreneur/` |
 | Dim 29 nov. | 18 h 30 | Instagram + Facebook | Carrousel « Qui est derrière Affaires Québec ? » | `visuels/semaines/2026-11-23/cabinet/` |
 | Dim 29 nov. | 18 h 45 | Story Instagram + Story Facebook | Story relais « Qui est derrière Affaires Québec ? » | `visuels/semaines/2026-11-23/cabinet/` |
 
-Source lue par le script de publication : `programme.json` (ce dossier). Calendrier réorganisé le 28 nov. pour l'atelier Futurpreneur.
+Source lue par le script de publication : `programme.json` (ce dossier). Calendrier réorganisé le 30 nov. (Futurpreneur publié à 16 h, premiers clients 3/3 à 20 h).
 
 ## Points à valider (lot du 26 novembre)
 1. Aucune publication du programme du 23 au 26 novembre n'est marquée « publié » dans `programme.json`, et `aq/journal.md` n'a aucune ligne de publication depuis le 21 : à vérifier auprès d'Hermès.
