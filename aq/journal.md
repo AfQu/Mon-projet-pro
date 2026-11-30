@@ -38,3 +38,5 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-30 | AQ Croissance (session visuels) | Publication | Fait | Futurpreneur publié en urgence + 2e publication 20 h | Repartage Futurpreneur non publié le 28 nov. : reprogrammé lun. 30 nov. 16 h (carrousel) et 16 h 05 (story) ; premiers clients 3/3 à 20 h et sondage à 20 h 15 ; rappel story mar. 1er déc. 9 h
 2026-11-30 | AQ Croissance (session visuels) | Publication | Fait | Lundi 30 et mardi 1er concentrés sur l'atelier Futurpreneur | 7 publications de 16 h lundi à 12 h mardi (atelier mardi 13 h à 15 h, heure de Montréal) ; conciergerie au 2 déc., premiers clients 3/3 au 3 déc., Reel Outaouais au 4 déc.
 >>>>>>> 9323fc7363821e94192d54962fbab26ce8b0ba83
+2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Carrousel | IG (media_id=18047015711838261) + FB (post_id=1426525663871518_122126402121498743)
+2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Story | IG Story (media_id=17969658183216773) ; FB Story manuel requise (autocollant Lien bit.ly/4t8RpgF)
