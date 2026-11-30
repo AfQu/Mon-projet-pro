@@ -1,0 +1,45 @@
+{
+ "id": "s48-40-futurpreneur",
+ "titre": "Atelier Futurpreneur avec Rouba Hamadi",
+ "format": "post",
+ "pilier": "Visages / événement partenaire — tutoiement",
+ "slides": [
+  {
+   "gabarit": "evenement",
+   "surtitre": "Atelier gratuit en ligne",
+   "titre": "Mon entreprise canadienne",
+   "taille": "l",
+   "pour": "Un atelier de Futurpreneur, animé par Rouba Hamadi, présidente d'Affaires Québec, pour les entrepreneurs nouvellement arrivés.",
+   "jour": "Mardi 1er décembre 2026",
+   "heure": "13 h à 15 h (heure de Montréal)",
+   "lieu": "En ligne · gratuit",
+   "appel": "Inscription : lien en bio"
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Au programme",
+   "titre": "Des conseils concrets sur",
+   "items": [
+    {
+     "nom": "Le financement",
+     "texte": "Les options pour financer ton projet au Canada."
+    },
+    {
+     "nom": "La cote de crédit",
+     "texte": "Comment la bâtir quand on vient d'arriver."
+    },
+    {
+     "nom": "Les structures juridiques",
+     "texte": "Choisir la bonne forme pour ton entreprise."
+    },
+    {
+     "nom": "Les barrières culturelles",
+     "texte": "Comprendre l'environnement des affaires canadien."
+    }
+   ],
+   "source": "Atelier de Futurpreneur, avec La Promesse TD Prêts à agir, en partenariat avec Affaires Québec."
+  }
+ ],
+ "decalage": 1,
+ "total": 3
+}

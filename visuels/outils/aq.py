@@ -268,7 +268,7 @@ def rendre(chemin_json):
             versions = [("", slide)] + [(f"-{k}", {**slide, **v}) for k, v in slide.get("variantes", {}).items()]
             for suffixe, s in versions:
                 nom = f"{spec['id']}-{n:02d}{suffixe}.png" if len(slides) > 1 else f"{spec['id']}{suffixe}.png"
-                tmp.write_text(page_html(s, n, len(slides), fmt), encoding="utf-8")
+                tmp.write_text(page_html(s, n + spec.get("decalage", 0), spec.get("total", len(slides)), fmt), encoding="utf-8")  # decalage/total : slides ajoutées hors aq.py
                 page.goto(tmp.as_uri())
                 page.evaluate("document.fonts.ready")
                 pb = page.evaluate(QA_JS, {"m": MARGE, "mv": ZONE_SURE_V.get(fmt, MARGE)}) + controle_source(s)

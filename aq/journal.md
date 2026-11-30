@@ -23,9 +23,18 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-16 | AQ Croissance | Publication | Fait | Série clients 2/3 — Chambre de commerce | Reel IG (media_id=18039218567888405) + vidéo FB (video_id=1693535129129636)
 2026-11-19 | AQ Croissance (routine visuels) | Publication | En attente de Rey | Visuels de la semaine du 2026-11-16 | Région, Valeur ajoutée et Cabinet sont des squelettes vides (« À définir », sans territoire, angle ni pistes) : rien produit. Statuts laissés à « Proposée » ; à remplir par Hermès pour une production hors routine.
 2026-11-21 | AQ Croissance (session visuels) | Publication | Fait | Visuels de la semaine du 2026-11-16 (thématiques choisies par la session) | Région Estrie (carrousel 5 + Reel 20 s), Valeur ajoutée TPS/TVQ (carrousel 5 + story), Cabinet « avant ton arrivée » (carrousel 5 + story). Désormais, la routine visuels choisit les thématiques.
+<<<<<<< HEAD
 2026-11-23 | AQ Croissance | Publication | Fait | Région | Carrousel « Entreprendre en Estrie : par où commencer ? » (IG:17976871293166284, FB:1426525663871518_122124715833498743)
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Carrousel « TPS et TVQ : quand dois-tu t'inscrire ? » (IG:17958398589297636, FB:1426525663871518_122124955713498743)
 2026-11-24 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story relais TPS et TVQ (IG-story:18121278605061144)
 2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Ton projet au Québec commence avant ton arrivée » (IG:18101253647404160, FB:1426525663871518_122125197885498743)
 2026-11-25 | AQ Croissance | Publication | Fait | Cabinet | Story relais Cabinet (IG-story:18061387799564816)
 2026-11-26 | AQ Croissance | Publication | Fait | Région | Reel « Entreprendre en Estrie » (couverture 06-couverture-reel.png) (IG-reel:18403988548207755, FB-reel:1189147946949982)
+=======
+2026-11-26 | AQ Croissance (routine visuels) | Publication | Fait | Visuels de la semaine du 2026-11-23 | Thématiques choisies par la routine : Région Outaouais (carrousel 5 + Reel 24 s), Valeur ajoutée premiers clients 3/3 (carrousel 4 + story sondage), Cabinet « Qui est derrière AQ ? » (carrousel 4 + story). Calendrier : 27, 28, 29 et 30 nov. Point à valider : aucune publication marquée « publié » depuis le 21 nov.
+2026-11-27 | AQ Croissance (session visuels) | Publication | Fait | Concept à importer — conciergerie d'entreprise | Reel 40 s prêt, programmé mar. 1er déc. 18 h 30 ; désormais un Reel « Concept à importer » chaque semaine
+2026-11-28 | AQ Croissance (session visuels) | Publication | Fait | Atelier Futurpreneur (Rouba Hamadi, 1er déc.) | Carrousel + story programmés sam. 28 nov. 18 h 30 / 18 h 45, rappel story mar. 1er déc. 9 h ; premiers clients 3/3 décalé au lun. 30 ; Reel Outaouais décalé au mer. 2 déc.
+2026-11-28 | AQ Croissance (session visuels) | Site | Fait | Bandeau atelier Futurpreneur | Bandeau en haut du site + encadré section Entrepreneurs, poussés sur main (commit bcc6edb) à la demande de Rénald ; disparition automatique le 1er déc. 2026 à 15 h
+2026-11-30 | AQ Croissance (session visuels) | Publication | Fait | Futurpreneur publié en urgence + 2e publication 20 h | Repartage Futurpreneur non publié le 28 nov. : reprogrammé lun. 30 nov. 16 h (carrousel) et 16 h 05 (story) ; premiers clients 3/3 à 20 h et sondage à 20 h 15 ; rappel story mar. 1er déc. 9 h
+2026-11-30 | AQ Croissance (session visuels) | Publication | Fait | Lundi 30 et mardi 1er concentrés sur l'atelier Futurpreneur | 7 publications de 16 h lundi à 12 h mardi (atelier mardi 13 h à 15 h, heure de Montréal) ; conciergerie au 2 déc., premiers clients 3/3 au 3 déc., Reel Outaouais au 4 déc.
+>>>>>>> 9323fc7363821e94192d54962fbab26ce8b0ba83
