@@ -44,34 +44,48 @@
         "facebook"
       ],
       "type": "carrousel",
-      "titre": "Carrousel « Trouver tes premiers clients 3/3 : pour résumer »",
+      "titre": "Visuel « C'est demain, 13 h » : atelier Futurpreneur (identifier @Futurpreneur)",
       "fichiers": [
-        "visuels/semaines/2026-11-23/valeur-ajoutee/01.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/02.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/03.png",
-        "visuels/semaines/2026-11-23/valeur-ajoutee/04.png"
+        "visuels/semaines/2026-11-23/futurpreneur/06-demain.png",
+        "visuels/semaines/2026-11-23/futurpreneur/03.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes-demain.md",
       "statut": "à publier"
     },
     {
       "date": "2026-11-30",
-      "heure": "20:15",
+      "heure": "20:05",
       "plateformes": [
         "instagram_story",
         "facebook_story"
       ],
       "type": "story",
-      "titre": "Story sondage « Ton premier client, tu l'as trouvé comment ? »",
+      "titre": "Story « C'est demain à 13 h ! » (autocollant Lien vers https://bit.ly/4t8RpgF)",
       "fichiers": [
-        "visuels/semaines/2026-11-23/valeur-ajoutee/05-story-sondage.png"
+        "visuels/semaines/2026-11-23/futurpreneur/07-story-demain.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes-demain.md",
       "statut": "à publier"
     },
     {
       "date": "2026-12-01",
       "heure": "09:00",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Visuel « C'est aujourd'hui, 13 h » : atelier Futurpreneur (identifier @Futurpreneur)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/futurpreneur/08-aujourdhui.png",
+        "visuels/semaines/2026-11-23/futurpreneur/01.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes-aujourdhui.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-01",
+      "heure": "09:05",
       "plateformes": [
         "instagram_story",
         "facebook_story"
@@ -81,11 +95,26 @@
       "fichiers": [
         "visuels/semaines/2026-11-23/futurpreneur/05-story-rappel.png"
       ],
-      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes.md",
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes-aujourdhui.md",
       "statut": "à publier"
     },
     {
       "date": "2026-12-01",
+      "heure": "12:00",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Dans une heure ! » : atelier Futurpreneur (autocollant Lien vers https://bit.ly/4t8RpgF)",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/futurpreneur/09-story-dans-une-heure.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/futurpreneur/legendes-aujourdhui.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-02",
       "heure": "18:30",
       "plateformes": [
         "instagram",
@@ -100,7 +129,40 @@
       "statut": "à publier"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Trouver tes premiers clients 3/3 : pour résumer »",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/valeur-ajoutee/01.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/02.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/03.png",
+        "visuels/semaines/2026-11-23/valeur-ajoutee/04.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-03",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story sondage « Ton premier client, tu l'as trouvé comment ? »",
+      "fichiers": [
+        "visuels/semaines/2026-11-23/valeur-ajoutee/05-story-sondage.png"
+      ],
+      "legendes": "visuels/semaines/2026-11-23/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-04",
       "heure": "18:30",
       "plateformes": [
         "instagram",
