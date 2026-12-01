@@ -408,7 +408,13 @@ def main(scenes_path, out):
     for i in range(int(T * FPS)):
         t = i / FPS; img = Image.new("RGBA", (W, H), BG + (255,)); fond(img, t)
         n = sum(t >= c for c in cuts); lt = t - starts[n]
-        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); scene(layer, scenes[n], lt)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        # Accroche lisible dès la 1re image : la 1re scène démarre avec une avance (1 s par défaut, clé "avance")
+        # et une question tapée s'écrit vite (60 caractères/s) ; voir ROUTINE.md, section 3 ter
+        if n == 0:
+            sc0 = dict(scenes[0]); sc0.setdefault("cps", 60); scene(layer, sc0, lt + float(sc0.get("avance", 1.0)))
+        else:
+            scene(layer, scenes[n], lt)
         if scenes[n]["type"] != "logo": pied(layer, t)
         img.alpha_composite(layer)
         for k, c in enumerate(cuts, 1):

@@ -15,7 +15,7 @@ Chaque semaine, **avant de créer quoi que ce soit** :
    - **Région** : une région pas encore couverte (voir `visuels/reels-journal.md`, `visuels/semaines/*/README.md` ; déjà faites : Mauricie, Lanaudière, Montréal, Capitale-Nationale, Estrie), avec chiffres officiels trouvables par recherche web ;
    - **Valeur ajoutée** : un guide concret tiré des 6 sujets de `PLAN.md` (priorité réseau et accès au marché ; financement au plus 1 fois par semaine), vérifiable sur des sources officielles ;
    - **Cabinet** : Affaires Québec lui-même, uniquement avec des formulations déjà validées (méthode Structurer · Financer · Démontrer, parcours de `2026-S45/contenu/s45-03-parcours.json`, messages de `references/marque.md`) ; jamais d'offre, de forfait ou de cas client non confirmés ;
-   - **OBLIGATOIRE chaque semaine (consigne de Rénald, 27 nov. 2026) : un Reel « Concept à importer »** (idée d'entreprise qui marche ailleurs et qui pourrait marcher au Québec) : 40 s, motion design avec pictos (`reel.py`, type `picto`), sans voix off, 2 ou 3 phrases d'accroche, légende, 5 hashtags et commentaire épinglé ; dossier `concept/`. Varier les pays d'origine (déjà faits : France ×2, Kenya, France conciergerie) ; aucun chiffre non vérifié, aucune marque ni nom d'entreprise dans le visuel ; toujours une scène « ce qu'il faut adapter au Québec » (permis, normes, climat) et la fin « Tu veux le lancer ? Affaires Québec t'accompagne » ;
+   - **OBLIGATOIRE chaque semaine : 3 Reels (section 3 quinquies) — Concept à importer, Région, Problématique d'entrepreneur immigrant ; le Reel « Concept à importer »** (idée d'entreprise qui marche ailleurs et qui pourrait marcher au Québec) : 40 s, motion design avec pictos (`reel.py`, type `picto`), sans voix off, 2 ou 3 phrases d'accroche, légende, 5 hashtags et commentaire épinglé ; dossier `concept/`. Varier les pays d'origine (déjà faits : France ×2, Kenya, France conciergerie) ; aucun chiffre non vérifié, aucune marque ni nom d'entreprise dans le visuel ; toujours une scène « ce qu'il faut adapter au Québec » (permis, normes, climat) et la fin « Tu veux le lancer ? Affaires Québec t'accompagne » ;
    - facultatif : l'épisode suivant d'une série en cours.
    Ne jamais reprendre un sujet déjà publié (`aq/journal.md`, `visuels/publie.md`).
 2. Passer ces thématiques à **« Visuels en cours »**, commit et push.
@@ -86,6 +86,30 @@ Chromium est déjà installé (`/opt/pw-browsers/chromium`, utilisé par `visuel
 - **Changer de forme d'ouverture à chaque Reel** (ex. : idée reçue, puis chiffre clé, puis question tapée, puis checklist). Le format « titre puis titre puis titre » ne doit pas revenir deux fois de suite.
 - Consigner chaque Reel dans `visuels/reels-journal.md` (date, sujet, forme d'ouverture, formes et transitions utilisées) et le lire avant d'en concevoir un nouveau.
 - Alterner les semaines : Reel en motion design ou vidéo face caméra en vedette.
+
+## 3 quinquies. Les 3 Reels de la semaine, écrits en récit (consigne de Rénald, 1er déc. 2026)
+
+**Chaque semaine, 3 Reels** (motion design, sans voix off, 2 ou 3 phrases d'accroche de la section 3 ter) :
+1. **Concept à importer** (idée d'entreprise qui marche ailleurs), dossier `concept/` ;
+2. **Région** (le Reel de la fiche région), dossier `region/` ;
+3. **Problématique d'entrepreneur immigrant, avec sa résolution**, dossier `probleme/`. Sujets possibles : pas d'historique de crédit au Canada ; expérience étrangère non reconnue par la banque ; aucun réseau en arrivant ; fiscalité inconnue (TPS, TVQ, impôts) ; codes culturels des affaires au Québec ; trouver un local ou un premier client. **Résolution « sans nous rendre inutile »** : montrer le problème, l'erreur fréquente et 2 ou 3 premiers pas concrets et vérifiables (organisme ou programme officiel), puis dire clairement que la partie complexe (structurer le dossier, monter le financement, ouvrir le bon réseau) est ce qu'Affaires Québec fait avec l'entrepreneur. Ne jamais livrer la méthode complète (contenu détaillé d'un plan d'affaires, montage financier pas à pas).
+
+**Écrire en récit, pas en fiche d'information.** Structure en 5 temps :
+1. **Accroche-tension** (8 mots au plus, lisible dès la 1re image, ouvre une question sans y répondre) ;
+2. **Situation** : « tu » ou un personnage d'exemple présenté comme tel (« Prenons Samir, il arrive de Tunis… ») ;
+3. **Obstacle ou erreur** (ce qui bloque, ce qu'on croit à tort) ;
+4. **Bascule** (ce qui change tout) ;
+5. **Résolution et appel** (premiers pas, rôle d'Affaires Québec, « Envoie ça à quelqu'un qui… »).
+Jamais de témoignage inventé présenté comme réel, jamais de nom de client, aucun chiffre inventé : le récit sert la forme, les faits restent sourcés.
+
+**Les 5 axes à vérifier sur chaque Reel** (sources : Instagram/Mosseri 2025 ; Berger et Milkman 2012 ; Green et Brock 2000 ; Loewenstein 1994 ; Meta) :
+- **Récit** (structure ci-dessus) ;
+- **Émotion à forte activation** : surprise, émerveillement, inquiétude utile ; pas de ton neutre ;
+- **Envie de partager** : un contenu qu'on envoie à quelqu'un, avec l'invitation « Envoie ça à… » à la fin et dans la légende ;
+- **3 premières secondes** : accroche lisible dès la 1re image (le moteur `reel.py` démarre la 1re scène avec 1 s d'avance) et qui ouvre une question ; le chiffre le plus fort en ouverture quand il existe ;
+- **Humain sans caméra** (personne ne se filme pour l'instant) : récit à la 2e personne, format conversation (messages, notes de téléphone) présenté comme mise en scène, plans de mains ou de lieux sans visage d'inconnu.
+
+**Mesure** : demander à Hermès, pour chaque Reel publié, la durée moyenne de visionnage, les « j'aime » par personne touchée et les envois par personne touchée ; les consigner dans `reels-journal.md`.
 
 ## 3 quater. Affaires Québec dans chaque contenu (demande de Rénald, 13 octobre 2026)
 
