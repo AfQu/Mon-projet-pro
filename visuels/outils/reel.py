@@ -18,6 +18,8 @@ Formes ajoutées pour varier : "compteur" (chiffre qui défile), "liste" (cases 
              {"type": "liste", "titre": "…", "items": ["…", "…"]}
              {"type": "machine", "surtitre": "QUESTION", "texte": "…", "reponse": "…"}
              {"type": "mythe", "mythe": "…", "realite": "…"}
+  "messages" : conversation façon messagerie (style du Reel « problématique ») :
+             {"type": "messages", "contact": "Ta banque", "messages": [{"de": "moi", "texte": "…"}, {"de": "eux", "texte": "…"}]}
   "picto" : icône or tracée trait par trait (camion, carte, village, route, immeuble, feuille, document, recyclage, pave, flocon, cintre), puis surtitre, titre et texte.
              {"type": "picto", "icone": "camion", "surtitre": "LE CONCEPT", "titre": "…", "texte": "…"}
 Transitions (clé "transition" de la scène qui arrive) : volet (défaut), fondu, glisse, cercle, coupe. Musique : musique.py (synthétisée, libre de droits).
@@ -376,6 +378,54 @@ def s_picto(img, sc, lt):
 
 NOUVELLES["picto"] = s_picto
 
+# ---------- Style « conversation » (Reel problématique) : messages qui s'affichent comme sur un téléphone ----------
+GRIS_BULLE = (58, 53, 54)
+def _bulle(img, txt, droite, y, p, maxw=700):
+    """Bulle de message ; droite=True : message envoyé (or), sinon reçu (gris). Renvoie la hauteur."""
+    f = font("n", 46, 500); lignes = wrap(txt, f, maxw - 60); lh = 60
+    d0 = ImageDraw.Draw(Image.new("RGB", (5, 5))); w = int(max(d0.textlength(l, font=f) for l in lignes)) + 60; h = len(lignes) * lh + 36
+    if p <= 0: return h
+    a = cl(p / 0.25); dy = int((1 - eo(p / 0.35)) * 40)
+    lay = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    fond_ = GOLD if droite else GRIS_BULLE; coul = BG if droite else TXT
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 34, fill=fond_ + (255,))
+    for k, l in enumerate(lignes): d.text((30, 18 + k * lh), l, font=f, fill=coul + (255,))
+    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a)))
+    x = W - 90 - w if droite else 90
+    img.alpha_composite(lay, (x, y + dy)); return h
+def _points(img, y, lt):
+    """Indicateur « en train d'écrire » (trois points)."""
+    lay = Image.new("RGBA", (170, 80), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle([0, 0, 169, 79], 34, fill=GRIS_BULLE + (255,))
+    for k in range(3):
+        on = 0.45 + 0.55 * (0.5 + 0.5 * math.sin(lt * 9 - k * 0.9))
+        d.ellipse([38 + k * 36 - 10, 30, 38 + k * 36 + 10, 50], fill=TXT + (int(255 * on),))
+    img.alpha_composite(lay, (90, y))
+def s_messages(img, sc, lt):
+    """En-tête de contact puis bulles une à une ; « eux » est précédé de « … en train d'écrire »."""
+    d = ImageDraw.Draw(img)
+    if sc.get("surtitre"): reveal(img, sc["surtitre"], font("n", 34), 300, lt / 0.5, spacing=12)
+    # en-tête façon messagerie
+    hp = cl(lt / 0.4)
+    if hp > 0:
+        d.ellipse([90, 390, 160, 460], fill=GRIS_BULLE + (int(255 * hp),))
+        ini = sc.get("contact", "?")[0].upper(); fi = font("n", 36, 700)
+        d.text((125 - d.textlength(ini, font=fi) / 2, 403), ini, font=fi, fill=GOLD + (int(255 * hp),))
+        d.text((180, 395), sc.get("contact", ""), font=font("n", 40, 600), fill=TXT + (int(255 * hp),))
+        d.text((180, 440), sc.get("statut", "en ligne"), font=font("n", 28), fill=DIM + (int(255 * hp),))
+        d.line([(90, 490), (W - 90, 490)], fill=DIM + (int(120 * hp),), width=2)
+    # les bulles sont dessinées sur un calque qui défile vers le haut quand il dépasse la zone (530 à 1470 px)
+    cal = Image.new("RGBA", (W, 4000), (0, 0, 0, 0)); y = 0; t = 0.6; bas = 0
+    for m in sc["messages"]:
+        t = m.get("t", t); eux = m.get("de", "eux") == "eux"
+        if eux and t - 0.9 <= lt < t: _points(cal, y, lt); bas = y + 80; break
+        h = _bulle(cal, m["texte"], not eux, y, lt - t)
+        if lt < t: break
+        bas = y + h; y += h + 26; t += m.get("pause", 1.4 + 0.035 * len(m["texte"]))
+    zone = 940; dec = max(0, bas - zone)
+    img.alpha_composite(cal.crop((0, dec, W, dec + zone)), (0, 530))
+NOUVELLES["messages"] = s_messages
+
 def transition(img, kind, u):
     """Transitions variées : volet (or diagonal), fondu, glisse (panneau vertical), cercle, coupe (sèche)."""
     d = ImageDraw.Draw(img)
@@ -408,7 +458,13 @@ def main(scenes_path, out):
     for i in range(int(T * FPS)):
         t = i / FPS; img = Image.new("RGBA", (W, H), BG + (255,)); fond(img, t)
         n = sum(t >= c for c in cuts); lt = t - starts[n]
-        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); scene(layer, scenes[n], lt)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        # Accroche lisible dès la 1re image : la 1re scène démarre avec une avance (1 s par défaut, clé "avance")
+        # et une question tapée s'écrit vite (60 caractères/s) ; voir ROUTINE.md, section 3 ter
+        if n == 0:
+            sc0 = dict(scenes[0]); sc0.setdefault("cps", 60); scene(layer, sc0, lt + float(sc0.get("avance", 1.0)))
+        else:
+            scene(layer, scenes[n], lt)
         if scenes[n]["type"] != "logo": pied(layer, t)
         img.alpha_composite(layer)
         for k, c in enumerate(cuts, 1):

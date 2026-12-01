@@ -1,0 +1,95 @@
+[
+ {
+  "type": "messages",
+  "duree": 12.5,
+  "surtitre": "ÇA T'EST DÉJÀ ARRIVÉ ?",
+  "contact": "Ta banque",
+  "statut": "Conseiller entreprises",
+  "messages": [
+   {
+    "de": "moi",
+    "texte": "Bonjour, je voudrais un prêt pour lancer mon entreprise.",
+    "t": 0.2
+   },
+   {
+    "de": "eux",
+    "texte": "Avez-vous un historique de crédit au Canada ?"
+   },
+   {
+    "de": "moi",
+    "texte": "Non, je viens d'arriver. Mais j'ai 15 ans d'expérience."
+   },
+   {
+    "de": "eux",
+    "texte": "Désolé, sans historique, nous ne pouvons pas aller plus loin."
+   }
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.2,
+  "transition": "coupe",
+  "lignes": [
+   "Ton expérience compte.",
+   "Ton crédit, pas encore."
+  ],
+  "sous": [
+   "Au Canada, les agences de crédit",
+   "ne voient que ton historique d'ici."
+  ]
+ },
+ {
+  "type": "machine",
+  "duree": 5.2,
+  "transition": "fondu",
+  "taille": 96,
+  "texte": "Voilà ce que je veux que tu retiennes :",
+  "reponse": "ce refus n'est pas un non définitif. C'est un dossier à construire."
+ },
+ {
+  "type": "liste",
+  "duree": 7.5,
+  "transition": "glisse",
+  "titre": "Tes premiers pas",
+  "taille": 88,
+  "rythme": 1.5,
+  "items": [
+   "Prends une carte de crédit garantie",
+   "Paie-la à temps, chaque mois",
+   "Demande le fonds local de ta MRC (municipalité régionale de comté)"
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.4,
+  "transition": "volet",
+  "lignes": [
+   "Le dossier,",
+   "on le monte ensemble."
+  ],
+  "sous": [
+   "Plan, montage financier, bons prêteurs :",
+   "c'est le métier d'Affaires Québec."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.4,
+  "transition": "coupe",
+  "lignes": [
+   "Et toi,",
+   "tu ferais quoi ?"
+  ],
+  "sous": [
+   "Envoie ça à quelqu'un",
+   "qui vient d'arriver avec un projet."
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 3.2,
+  "transition": "cercle",
+  "accroche": "ON T'ACCOMPAGNE",
+  "note": "affairesquebec.ca"
+ }
+]
