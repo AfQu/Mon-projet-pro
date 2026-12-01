@@ -94,6 +94,11 @@ Chromium est déjà installé (`/opt/pw-browsers/chromium`, utilisé par `visuel
 2. **Région** (le Reel de la fiche région), dossier `region/` ;
 3. **Problématique d'entrepreneur immigrant, avec sa résolution**, dossier `probleme/`. Sujets possibles : pas d'historique de crédit au Canada ; expérience étrangère non reconnue par la banque ; aucun réseau en arrivant ; fiscalité inconnue (TPS, TVQ, impôts) ; codes culturels des affaires au Québec ; trouver un local ou un premier client. **Résolution « sans nous rendre inutile »** : montrer le problème, l'erreur fréquente et 2 ou 3 premiers pas concrets et vérifiables (organisme ou programme officiel), puis dire clairement que la partie complexe (structurer le dossier, monter le financement, ouvrir le bon réseau) est ce qu'Affaires Québec fait avec l'entrepreneur. Ne jamais livrer la méthode complète (contenu détaillé d'un plan d'affaires, montage financier pas à pas).
 
+**Un style visuel différent pour chacun des 3 Reels (consigne de Rénald, 1er déc. 2026)** :
+- **Région → Reel vidéo** avec de vrais plans (`outils/reel_video.py`, modèle `2026-S43/contenu/s43-reel-lanaudiere.json`) : paysages, villes, commerces, mains au travail, plans Mixkit « Stock Video Free License » uniquement (source notée dans `sources.md`), jamais de gros plan de visage d'inconnu, bleus désaturés, carton de fin AQ ;
+- **Concept à importer → motion design à pictos** (`outils/reel.py`, type `picto`), or #E6AD19 (`AQ_OR=E6AD19`) ;
+- **Problématique → style « conversation »** (`outils/reel.py`, type `messages`) : l'échange (avec une banque, un client, un organisme…) s'affiche en bulles comme sur un téléphone, puis la bascule et la résolution en scènes `titre`, `liste` ou `machine`, et le logo. La conversation est une mise en scène, jamais présentée comme un vrai échange client.
+
 **Écrire en récit, pas en fiche d'information.** Structure en 5 temps :
 1. **Accroche-tension** (8 mots au plus, lisible dès la 1re image, ouvre une question sans y répondre) ;
 2. **Situation** : « tu » ou un personnage d'exemple présenté comme tel (« Prenons Samir, il arrive de Tunis… ») ;
