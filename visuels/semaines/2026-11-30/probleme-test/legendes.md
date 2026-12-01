@@ -1,6 +1,6 @@
 # Reel test « Problématique » — Pas d'historique de crédit au Canada
 
-Reel : reel.mp4 (9:16, 40 s, style « conversation », sans voix off). TEST à valider par Rénald : non inscrit au programme d'Hermès.
+Reel : reel.mp4 (9:16, 40 s, style « conversation », sans voix off). Test à valider par Rénald : non inscrit au programme d'Hermès.
 
 ## Instagram
 « Désolé, sans historique de crédit, nous ne pouvons pas aller plus loin. » Ça t'est déjà arrivé ?
@@ -42,6 +42,6 @@ Le plan d'affaires, le montage financier et le choix des prêteurs : c'est le tr
 #EntrepreneuriatImmigrant #Financement
 
 ## Texte alternatif
-Reel : une conversation s'affiche comme sur un téléphone, entre un entrepreneur et sa banque qui refuse un prêt faute d'historique de crédit au Canada. Puis trois premiers pas et « Le dossier, on le monte ensemble ».
+Reel : une conversation s'affiche comme sur un téléphone. La banque refuse un prêt à un entrepreneur, faute d'historique de crédit au Canada. Puis trois premiers pas et « Le dossier, on le monte ensemble ».
 
 Sources (non citées dans le visuel) : Futurpreneur, guide sur l'historique de crédit ; gouvernement du Québec, Fonds locaux d'investissement.
