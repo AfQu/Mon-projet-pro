@@ -41,3 +41,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Carrousel | IG (media_id=18047015711838261) + FB (post_id=1426525663871518_122126402121498743)
 2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Story | IG Story (media_id=17969658183216773) ; FB Story manuel requise (autocollant Lien bit.ly/4t8RpgF)
 2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Carrousel « C'est demain, 13 h » | Atelier Futurpreneur — Carrousel « C'est demain, 13 h » (IG:18023395142735253, FB:1426525663871518_122126436039498743)
+2026-11-30 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Story « C'est demain à 13 h ! » | Atelier Futurpreneur — Story « C'est demain à 13 h ! » (IG-story:18084442508456116)
