@@ -44,3 +44,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-01 | AQ Croissance | Stats | Fait | Relevé statistique publications IG+FB | 69 publications (31 IG + 38 FB) depuis le 1er oct. ; likes et commentaires uniquement car insights indisponibles (permissions API manquantes) ; fichier aq/stats/2026-12-01.csv poussé
 2026-12-01 | AQ Croissance | Stats | Fait | Relevé statistique complet publications IG+FB | 69 publications (31 IG + 38 FB) avec portée, likes, comments, shares, enregistrements, visites profil, abonnés, durée moyenne et totale (reels) ; fichier aq/stats/2026-12-01.csv poussé
 2026-12-01 | AQ Croissance | Publication | Fait | Atelier Futurpreneur — Story « Dans une heure ! » | Atelier Futurpreneur — Story « Dans une heure ! » (IG-story:18110900219328798)
+2026-12-02 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Concept à importer : la conciergerie d'entreprise » (IG-reel:17927665929445801)
