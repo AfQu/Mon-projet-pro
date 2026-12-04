@@ -47,3 +47,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-02 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Concept à importer : la conciergerie d'entreprise » (IG-reel:17927665929445801)
 2026-12-03 | AQ Croissance | Publication | Fait | Valeur ajoutée | Carrousel « Trouver tes premiers clients 3/3 : pour résumer » (IG:18015375273002569)
 2026-12-03 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story sondage « Ton premier client, tu l'as trouvé comment ? » (IG-story:18138652303683030)
+2026-12-04 | AQ Croissance | Publication | Fait | Région | Reel « Entreprendre en Outaouais » (couverture 06-couverture-reel.png) (IG-reel:18090565943510269)
