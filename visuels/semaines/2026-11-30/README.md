@@ -17,5 +17,6 @@ Le lot de cette semaine sera ajouté par la routine du jeudi 3 décembre.
 | Jeu 3 déc. | 18 h 30 | Instagram + Facebook | Carrousel « Trouver tes premiers clients 3/3 : pour résumer » | `visuels/semaines/2026-11-23/valeur-ajoutee/` |
 | Jeu 3 déc. | 18 h 45 | Story Instagram + Story Facebook | Story sondage « Ton premier client, tu l'as trouvé comment ? » | `visuels/semaines/2026-11-23/valeur-ajoutee/` |
 | Ven 4 déc. | 18 h 30 | Instagram + Facebook | Reel « Entreprendre en Outaouais » (couverture 06-couverture-reel.png) | `visuels/semaines/2026-11-23/region/` |
+| Dim 6 déc. | 18 h 30 | Instagram + Facebook | Reel « Valider son concept de projet au Québec : 6 façons de tester » (1 min 32) | `visuels/semaines/2026-11-30/valider-concept/` |
 
 Source lue par le script de publication : `programme.json` (ce dossier). Lundi 30 et mardi 1er concentrés sur l'atelier Futurpreneur (mardi 1er décembre, 13 h à 15 h, heure de Montréal) ; contenus suivants décalés du 2 au 4 décembre.

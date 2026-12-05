@@ -48,3 +48,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-03 | AQ Croissance | Publication | Fait | Valeur ajoutée | Carrousel « Trouver tes premiers clients 3/3 : pour résumer » (IG:18015375273002569)
 2026-12-03 | AQ Croissance | Publication | Fait | Valeur ajoutée | Story sondage « Ton premier client, tu l'as trouvé comment ? » (IG-story:18138652303683030)
 2026-12-04 | AQ Croissance | Publication | Fait | Région | Reel « Entreprendre en Outaouais » (couverture 06-couverture-reel.png) (IG-reel:18090565943510269)
+2026-12-05 | AQ Croissance (session visuels) | Publication | Fait | Reel « Valider son concept » | Reel 1 min 32 (conversation + pictos), programmé dim. 6 déc. 18 h 30. Note : la routine du jeudi 3 déc. n'a pas tourné (redémarrage de session) ; lot de la semaine du 30 nov. non produit.

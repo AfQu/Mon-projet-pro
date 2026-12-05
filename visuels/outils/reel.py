@@ -20,7 +20,7 @@ Formes ajoutées pour varier : "compteur" (chiffre qui défile), "liste" (cases 
              {"type": "mythe", "mythe": "…", "realite": "…"}
   "messages" : conversation façon messagerie (style du Reel « problématique ») :
              {"type": "messages", "contact": "Ta banque", "messages": [{"de": "moi", "texte": "…"}, {"de": "eux", "texte": "…"}]}
-  "picto" : icône or tracée trait par trait (camion, carte, village, route, immeuble, feuille, document, recyclage, pave, flocon, cintre), puis surtitre, titre et texte.
+  "picto" : icône or tracée trait par trait (camion, carte, village, route, immeuble, feuille, document, recyclage, pave, flocon, cintre, boutique, sac, boite, tablette), puis surtitre, titre et texte.
              {"type": "picto", "icone": "camion", "surtitre": "LE CONCEPT", "titre": "…", "texte": "…"}
 Transitions (clé "transition" de la scène qui arrive) : volet (défaut), fondu, glisse, cercle, coupe. Musique : musique.py (synthétisée, libre de droits).
 Dépendances : Pillow, ffmpeg. Toujours contrôler quelques images clés avant de livrer.
@@ -331,6 +331,33 @@ PICTOS = {
         ([(200, 95), (186, 82), (184, 64), (194, 50), (210, 48), (222, 58), (224, 72)], False),
         ([(200, 120), (40, 250), (360, 250), (200, 120)], False),
         ([(60, 300), (340, 300)], True),
+    ],
+    "boutique": [
+        ([(40, 360), (360, 360)], False),
+        ([(60, 360), (60, 170), (340, 170), (340, 360)], False),
+        ([(40, 170), (70, 90), (330, 90), (360, 170)], False),
+        ([(40, 170), (40, 195), (93, 195), (93, 170)], False), ([(93, 195), (146, 195), (146, 170)], False),
+        ([(146, 195), (200, 195), (200, 170)], False), ([(200, 195), (253, 195), (253, 170)], False),
+        ([(253, 195), (306, 195), (306, 170)], False), ([(306, 195), (360, 195), (360, 170)], False),
+        ([(95, 360), (95, 250), (165, 250), (165, 360)], False),
+        ([(215, 250), (305, 250), (305, 310), (215, 310), (215, 250)], False),
+    ],
+    "sac": [
+        ([(90, 140), (310, 140), (340, 360), (60, 360), (90, 140)], False),
+        ([(150, 140), (150, 100), (170, 70), (200, 62), (230, 70), (250, 100), (250, 140)], False),
+        ([(150, 190), (150, 205)], False), ([(250, 190), (250, 205)], False),
+    ],
+    "boite": [
+        ([(70, 170), (330, 170), (330, 360), (70, 360), (70, 170)], False),
+        ([(50, 120), (350, 120), (350, 170), (50, 170), (50, 120)], False),
+        ([(200, 120), (200, 360)], False),
+        ([(200, 120), (160, 70), (130, 80), (150, 115), (200, 120)], False),
+        ([(200, 120), (240, 70), (270, 80), (250, 115), (200, 120)], False),
+    ],
+    "tablette": [
+        ([(80, 60), (320, 60), (320, 360), (80, 360), (80, 60)], False),
+        ([(200, 60), (200, 360)], False),
+        ([(80, 135), (320, 135)], False), ([(80, 210), (320, 210)], False), ([(80, 285), (320, 285)], False),
     ],
 }
 

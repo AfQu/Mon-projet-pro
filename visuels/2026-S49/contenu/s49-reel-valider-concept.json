@@ -1,0 +1,163 @@
+[
+ {
+  "type": "messages",
+  "duree": 14,
+  "surtitre": "IMAGINE LA SCÈNE",
+  "contact": "Nadia",
+  "statut": "Future chocolatière",
+  "messages": [
+   {
+    "de": "eux",
+    "texte": "J'ai trouvé un local pour ma chocolaterie ! Je signe le bail lundi.",
+    "t": 0.2
+   },
+   {
+    "de": "moi",
+    "texte": "Super ! Tu as déjà des clients ?"
+   },
+   {
+    "de": "eux",
+    "texte": "Pas encore… mais tout le monde adore mes chocolats."
+   },
+   {
+    "de": "moi",
+    "texte": "Tout le monde, c'est qui ?"
+   },
+   {
+    "de": "eux",
+    "texte": "Ma famille."
+   }
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.5,
+  "transition": "coupe",
+  "lignes": [
+   "Avant de signer,",
+   "valide ton idée."
+  ],
+  "sous": [
+   "6 façons de tester ton projet",
+   "au Québec, sans tout risquer."
+  ]
+ },
+ {
+  "type": "picto",
+  "duree": 7.5,
+  "transition": "glisse",
+  "icone": "document",
+  "surtitre": "1 · ADAPTE TON CONCEPT",
+  "titre": "Les 3 questions",
+  "taille": 96,
+  "texte": "Qu'est-ce qui se transpose ? Qu'est-ce qui doit changer ici ? Qu'est-ce que tu apportes de nouveau ?"
+ },
+ {
+  "type": "picto",
+  "duree": 7,
+  "transition": "coupe",
+  "icone": "sac",
+  "surtitre": "2 · VENDS AVANT DE PRODUIRE",
+  "titre": "Prends des précommandes",
+  "taille": 92,
+  "texte": "Un client qui paie d'avance valide mieux qu'un compliment."
+ },
+ {
+  "type": "machine",
+  "duree": 7,
+  "transition": "fondu",
+  "surtitre": "3 · LE SONDAGE",
+  "taille": 96,
+  "texte": "Demande à tes futurs clients, pas à ta famille.",
+  "reponse": "Quel prix paieriez-vous ? Où l'achèteriez-vous ? Qu'est-ce qui vous manque aujourd'hui ?"
+ },
+ {
+  "type": "picto",
+  "duree": 6.5,
+  "transition": "glisse",
+  "icone": "boite",
+  "surtitre": "4 · MONTRE UN MODÈLE",
+  "titre": "Un échantillon d'abord",
+  "taille": 92,
+  "texte": "Un emballage, des photos, quelques boîtes : montre le produit avant de le fabriquer en grand."
+ },
+ {
+  "type": "picto",
+  "duree": 7,
+  "transition": "coupe",
+  "icone": "boutique",
+  "surtitre": "5 · LA BOUTIQUE À L'ESSAI",
+  "titre": "Vends quelques jours",
+  "taille": 96,
+  "texte": "Un marché de Noël, un marché public, un comptoir loué pour un mois."
+ },
+ {
+  "type": "picto",
+  "duree": 8,
+  "transition": "glisse",
+  "icone": "tablette",
+  "surtitre": "6 · LE DÉPÔT EN MAGASIN",
+  "titre": "Teste chez un commerçant",
+  "taille": 92,
+  "texte": "La boulangerie du coin vend tes chocolats contre une commission. Tu mesures l'intérêt, sans local."
+ },
+ {
+  "type": "picto",
+  "duree": 5.5,
+  "transition": "fondu",
+  "icone": "document",
+  "surtitre": "À VÉRIFIER",
+  "titre": "Un produit alimentaire ?",
+  "taille": 92,
+  "texte": "Il faut un permis du MAPAQ (ministère de l'Agriculture, des Pêcheries et de l'Alimentation)."
+ },
+ {
+  "type": "machine",
+  "duree": 6.5,
+  "transition": "coupe",
+  "surtitre": "VOILÀ POURQUOI ÇA TE CONCERNE",
+  "taille": 96,
+  "texte": "Ton prêteur te demandera ce que tu as déjà validé.",
+  "reponse": "Tes ventes test deviennent la preuve de ton dossier."
+ },
+ {
+  "type": "liste",
+  "duree": 7.5,
+  "transition": "volet",
+  "titre": "Pour résumer",
+  "rythme": 1.4,
+  "items": [
+   "Teste avant d'investir",
+   "Écoute tes clients, pas tes proches",
+   "Garde la preuve de chaque test"
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.5,
+  "transition": "cercle",
+  "lignes": [
+   "Ton dossier,",
+   "on le monte ensemble."
+  ],
+  "sous": [
+   "Structurer · Financer · Démontrer",
+   "affairesquebec.ca"
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.5,
+  "transition": "coupe",
+  "lignes": [
+   "Envoie ça à quelqu'un",
+   "qui va signer trop vite."
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 3,
+  "transition": "fondu",
+  "accroche": "ON T'ACCOMPAGNE"
+ }
+]
