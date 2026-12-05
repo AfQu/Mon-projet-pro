@@ -4,3 +4,6 @@
 .agents
 .wrangler
 node_modules
+wrangler.jsonc
+skills-lock.json
+README.md
