@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Diagnostic capillaire · K-hair</title>
+<meta name="description" content="Six questions pour connaître ta box K-hair : type de boucle, porosité, préoccupation. Deux minutes, gratuit.">
+<meta name="theme-color" content="#F6EEE2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/khair.css">
+<style>
+.dx{min-height:72vh;padding-block:clamp(2rem,5vw,4rem) clamp(3rem,6vw,5rem)}
+.dx .wrap{max-width:860px}
+.dx-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;min-height:44px}
+.dx-back{background:none;border:0;padding:.5rem 0;font-weight:650;cursor:pointer;display:inline-flex;gap:.4rem;align-items:center}
+.dx-back[hidden]{display:inline-flex;visibility:hidden}
+.dx-count{font-size:var(--t-sm);color:var(--text-mute);font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:var(--r-pill);background:var(--sab);overflow:hidden;margin-bottom:clamp(2rem,5vw,3.5rem)}
+.bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;border-radius:inherit;background:url("../assets/img/madras.svg") 0 0/40px 40px;transition:transform .6s var(--ease)}
+.q{display:none}
+.q.is-on{display:block;animation:qin .5s var(--ease)}
+@keyframes qin{from{opacity:0;transform:translateY(10px)}}
+.q h1{font-size:clamp(2rem,1.5rem + 2.4vw,3.4rem);margin-bottom:.6rem;max-width:20ch}
+.q .sub{color:var(--text-soft);margin-bottom:2rem;max-width:54ch}
+.q .choices{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.q .choices--curls{grid-template-columns:repeat(3,1fr)}
+@media (max-width:560px){.q .choices--curls{grid-template-columns:repeat(2,1fr)}.q .choices{grid-template-columns:1fr}}
+.help{margin-top:1.75rem;font-size:var(--t-sm)}
+.help summary{cursor:pointer;font-weight:650;color:var(--wouj)}
+.help img{margin-top:1rem;background:var(--sab);border-radius:var(--r);padding:1rem}
+/* Résultat */
+.res{display:none}
+.res.is-on{display:block;animation:qin .6s var(--ease)}
+.res-card{display:grid;grid-template-columns:.85fr 1.15fr;border-radius:var(--r);overflow:hidden;background:#FFFBF5;box-shadow:var(--shadow)}
+.res-art{background:var(--c);padding:2rem;display:grid;place-items:center}
+.res-art img{filter:drop-shadow(0 24px 24px rgba(43,24,16,.25))}
+.res-body{padding:clamp(1.5rem,4vw,2.5rem)}
+.res-body h2{font-size:clamp(2.4rem,1.8rem + 2.4vw,3.6rem);margin:.2rem 0 .6rem}
+.res-body .kicker-free{font-weight:650;color:var(--text-soft)}
+.res-plan{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:1rem 0;border-block:1px solid var(--line);margin:1.25rem 0}
+.res-tips{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.7rem}
+.res-tips li{padding-left:1.4rem;position:relative;color:var(--text-soft);font-size:var(--t-sm)}
+.res-tips li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--wouj)}
+.res-ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+@media (max-width:760px){.res-card{grid-template-columns:1fr}.res-art{padding:1.5rem}.res-art img{max-width:260px}}
+.save{margin-top:clamp(2rem,5vw,3rem);padding:clamp(1.5rem,4vw,2.5rem);border-radius:var(--r);background:var(--sab)}
+.save h2{margin-bottom:.4rem}
+.save form{display:grid;grid-template-columns:1fr 1.3fr 1fr auto;gap:.75rem;align-items:end;margin-top:1.25rem}
+.save .check{grid-column:1/-1}
+@media (max-width:860px){.save form{grid-template-columns:1fr}}
+.status{margin-top:.9rem;font-weight:600}
+.status.ok{color:var(--kann)}
+.status.ko{color:var(--wouj)}
+</style>
+</head>
+<body data-page="diagnostic">
+<!--HEADER:start--><a class="skip" href="#main">Aller au contenu</a>
+<div class="ribbon" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="K-hair, accueil"><img src="../assets/logo/khair-logo.svg" alt="K-hair" width="190" height="38"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="../box/">Les box</a>
+      <a href="../diagnostic/" aria-current="page">Diagnostic</a>
+      <a href="../faq/">Questions</a>
+      <a class="cart-link" href="../abonnement/">Mon abonnement <span class="cart-count"></span></a>
+      <a class="btn btn--sm" href="../diagnostic/">Trouver ma box</a>
+    </nav>
+  </div>
+</header><!--HEADER:end-->
+<main id="main" class="dx">
+  <div class="wrap">
+    <div class="dx-top">
+      <button class="dx-back" type="button" id="back" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>Retour</button>
+      <span class="dx-count" id="count" aria-live="polite"></span>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+
+    <form id="quiz" novalidate>
+      <fieldset class="q" data-k="who" style="border:0;padding:0;margin:0">
+        <legend><h1>C'est pour qui ?</h1></legend>
+        <p class="sub">On compose différemment pour les adultes et pour les enfants.</p>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="who" value="moi"><span><b>Pour moi</b><small>Mes propres cheveux</small></span></label>
+          <label class="choice"><input type="radio" name="who" value="enfant"><span><b>Pour mon enfant</b><small>De 3 à 12 ans, toutes textures</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-k="curl" style="border:0;padding:0;margin:0">
+        <legend><h1>Quelle est ta boucle ?</h1></legend>
+        <p class="sub">Regarde une mèche propre, sans produit, au séchage. Si tu as plusieurs textures, choisis celle qui domine.</p>
+        <div class="choices choices--curls" id="curls"></div>
+        <details class="help"><summary>Je ne suis pas sûre, montre-moi le nuancier</summary><img src="../assets/img/nuancier-boucles.svg" alt="Nuancier : 3B en vagues souples, 3C en petites spirales, 4A en ressorts serrés, 4B en Z, 4C en Z très serré" width="1000" height="620" loading="lazy"></details>
+      </fieldset>
+
+      <fieldset class="q" data-k="state" style="border:0;padding:0;margin:0">
+        <legend><h1>Tes cheveux en ce moment</h1></legend>
+        <p class="sub">Ça change les soins dont ils ont besoin en priorité.</p>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="state" value="naturel"><span><b>Naturels</b><small>Aucun défrisage</small></span></label>
+          <label class="choice"><input type="radio" name="state" value="transition"><span><b>En transition</b><small>Je laisse pousser après un défrisage</small></span></label>
+          <label class="choice"><input type="radio" name="state" value="protectrice"><span><b>Sous coiffure protectrice</b><small>Tresses, vanilles, locks, perruque</small></span></label>
+          <label class="choice"><input type="radio" name="state" value="defrise"><span><b>Défrisés</b><small>Je défrise encore</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-k="porosity" style="border:0;padding:0;margin:0">
+        <legend><h1>Après un lavage, tes cheveux…</h1></legend>
+        <p class="sub">C'est le test le plus simple pour connaître ta porosité, qui décide des textures qui marchent sur toi.</p>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="porosity" value="faible"><span><b>Mettent des heures à sécher</b><small>Les produits restent en surface · porosité faible</small></span></label>
+          <label class="choice"><input type="radio" name="porosity" value="moyenne"><span><b>Sèchent normalement</b><small>Ils gardent bien l'hydratation · porosité moyenne</small></span></label>
+          <label class="choice"><input type="radio" name="porosity" value="forte"><span><b>Sèchent très vite</b><small>Ils boivent tout et redeviennent secs · porosité forte</small></span></label>
+          <label class="choice"><input type="radio" name="porosity" value="?"><span><b>Je ne sais pas</b><small>On le découvrira ensemble</small></span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-k="concern" style="border:0;padding:0;margin:0">
+        <legend><h1>Ce qui te gêne le plus</h1></legend>
+        <p class="sub">Une seule réponse : la priorité de ta première box.</p>
+        <div class="choices" id="concerns"></div>
+      </fieldset>
+
+      <fieldset class="q" data-k="style" style="border:0;padding:0;margin:0">
+        <legend><h1>Ta routine idéale</h1></legend>
+        <p class="sub">Sois honnête, une routine qu'on ne suit pas ne sert à rien.</p>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="style" value="minimal"><span><b>Simple et rapide</b><small>3 produits, 15 minutes</small></span></label>
+          <label class="choice"><input type="radio" name="style" value="equilibre"><span><b>Complète</b><small>Toute ma routine, et je teste une nouveauté</small></span></label>
+          <label class="choice"><input type="radio" name="style" value="complet"><span><b>Le grand soin</b><small>Cuir chevelu, masque, accessoire satin</small></span></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="res" id="result" aria-live="polite">
+      <div class="res-card" id="res-card"></div>
+      <div class="save">
+        <h2 style="font-size:var(--t-h3)">Garde ton diagnostic</h2>
+        <p class="mute" style="margin:0">On te l'envoie par e-mail, avec les conseils de routine. Tu seras aussi prévenue de l'ouverture des abonnements.</p>
+        <form id="save" novalidate>
+          <div class="field"><label for="s-prenom">Prénom</label><input class="input" id="s-prenom" name="PRENOM" autocomplete="given-name"></div>
+          <div class="field"><label for="s-email">E-mail</label><input class="input" id="s-email" name="EMAIL" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="s-commune">Commune</label><select class="select" id="s-commune" name="COMMUNE"><option value="">Choisir</option></select></div>
+          <button class="btn" type="submit">Recevoir</button>
+          <label class="check"><input type="checkbox" name="OPT_IN" value="1" required><span>J'accepte de recevoir les e-mails de K-hair (diagnostic, ouverture, conseils). Désinscription en un clic.</span></label>
+          <input class="hp" type="text" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </form>
+        <p class="status" id="save-status" role="status"></p>
+      </div>
+    </section>
+  </div>
+</main>
+<!--FOOTER:start--><footer class="site-foot">
+  <div class="ribbon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-brand"><img src="../assets/logo/khair-logo-blanc.svg" alt="K-hair" width="220" height="44"><p>La box des cheveux texturés, pensée en Martinique pour le climat des Antilles.</p></div>
+    <div><p class="foot-h">La box</p><ul><li><a href="../box/">Les 4 box</a></li><li><a href="../diagnostic/" aria-current="page">Diagnostic</a></li><li><a href="../abonnement/">S'abonner</a></li></ul></div>
+    <div><p class="foot-h">Aide</p><ul><li><a href="../faq/">Questions fréquentes</a></li><li><a href="../faq/#livraison">Livraison</a></li><li><a href="../faq/#abonnement">Gérer mon abonnement</a></li></ul></div>
+    <div><p class="foot-h">K-hair</p><ul><li><a href="../liste-attente/">Liste d'attente</a></li><li><a href="../marque/">Charte de marque</a></li><li><a href="../mentions-legales/">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 K-hair · Martinique</span><span>Fait avec soin, pour nos chivé.</span></div>
+</footer><!--FOOTER:end-->
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+(function(){
+  const {CURLS,CONCERNS,COMMUNES,recommend,eur}=window.KHAIR;
+  const cfg=window.KHAIR_CONFIG||{};
+  // Boucles avec leur mèche dessinée
+  document.getElementById('curls').innerHTML=CURLS.map(c=>`<label class="choice"><input type="radio" name="curl" value="${c.v}"><span>${c.v==='?'?'<svg class="strand" viewBox="0 0 80 200" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><circle cx="40" cy="80" r="26"/><path d="M40 140v2"/></svg>':`<img class="strand" src="../assets/img/boucle-${c.v.toLowerCase()}.svg" alt="">`}<b>${c.label}</b><small>${c.hint}</small></span></label>`).join('');
+  document.getElementById('concerns').innerHTML=Object.entries(CONCERNS).map(([v,l])=>`<label class="choice"><input type="radio" name="concern" value="${v}"><span><b>${l}</b></span></label>`).join('');
+  const sel=document.getElementById('s-commune'); COMMUNES.forEach(c=>sel.add(new Option(c,c)));
+
+  const qs=[...document.querySelectorAll('.q')]; const answers={}; let i=0;
+  const back=document.getElementById('back'), count=document.getElementById('count'), bar=document.getElementById('bar');
+  function show(n){
+    i=n; qs.forEach((q,k)=>q.classList.toggle('is-on',k===n));
+    back.hidden=n===0; count.textContent=`Question ${n+1} sur ${qs.length}`;
+    bar.style.transform=`scaleX(${n/qs.length})`;
+    const first=qs[n].querySelector('input:checked')||qs[n].querySelector('input'); if(first && n>0) first.focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function next(){
+    // Enfant : on saute boucle/état/porosité affinés (Timoun couvre toutes textures) → on garde boucle, saute état
+    let n=i+1;
+    if(answers.who==='enfant' && qs[n] && qs[n].dataset.k==='state') n++;
+    if(n<qs.length) show(n); else finish();
+  }
+  document.getElementById('quiz').addEventListener('change',e=>{
+    const k=e.target.name; answers[k]=e.target.value;
+    setTimeout(next,260);
+  });
+  back.addEventListener('click',()=>{
+    if(document.getElementById('result').classList.contains('is-on')){document.getElementById('result').classList.remove('is-on');document.getElementById('quiz').hidden=false;show(qs.length-1);return}
+    let n=i-1; if(answers.who==='enfant' && qs[n] && qs[n].dataset.k==='state') n--; show(Math.max(0,n));
+  });
+
+  function finish(){
+    const r=recommend(answers); window.KH.store.set('khair-diagnostic',{answers,box:r.box.slug,plan:r.plan.slug,at:Date.now()});
+    document.getElementById('quiz').hidden=true; qs.forEach(q=>q.classList.remove('is-on'));
+    bar.style.transform='scaleX(1)'; count.textContent='Ton résultat';
+    const c=document.getElementById('res-card'); c.style.setProperty('--c',r.box.color);
+    c.innerHTML=`<div class="res-art"><img src="../assets/img/box-${r.box.slug}.svg" alt="Box ${r.box.name}" width="540" height="520"></div>
+      <div class="res-body"><p class="kicker-free">Ta box K-hair</p><h2>${r.box.name} <span class="mute" style="font-size:.4em;font-family:var(--f-body);font-weight:700;letter-spacing:.08em">${r.box.types}</span></h2>
+      <p>${r.box.pitch}</p>
+      <div class="res-plan"><div><b>Formule ${r.plan.name}</b><br><span class="mute" style="font-size:var(--t-sm)">${r.plan.items}</span></div><p class="price" style="margin:0">${eur(r.plan.price)} <small>/ box</small></p></div>
+      <ul class="res-tips">${r.tips.map(t=>`<li>${t}</li>`).join('')}<li>${r.box.ritual}</li></ul>
+      <div class="res-ctas"><a class="btn" href="../abonnement/?box=${r.box.slug}&plan=${r.plan.slug}">M'abonner à ${r.box.name}</a><a class="btn btn--ghost" href="../box/#${r.box.slug}">Voir le détail</a></div></div>`;
+    const res=document.getElementById('result'); res.classList.add('is-on'); back.hidden=false;
+    window.scrollTo({top:0,behavior:'smooth'});
+    res._r=r;
+  }
+
+  // Envoi du diagnostic vers Brevo
+  document.getElementById('save').addEventListener('submit',async e=>{
+    e.preventDefault(); const f=e.target, st=document.getElementById('save-status'), b=f.querySelector('button');
+    st.className='status'; st.textContent='';
+    if(f.email_address_check.value) return;
+    if(!window.KH.isEmail(f.EMAIL.value)){f.EMAIL.setAttribute('aria-invalid','true');st.classList.add('ko');st.textContent="Vérifie ton adresse e-mail, elle semble incomplète.";f.EMAIL.focus();return}
+    f.EMAIL.removeAttribute('aria-invalid');
+    if(!f.OPT_IN.checked){st.classList.add('ko');st.textContent="Coche la case d'accord pour recevoir ton diagnostic par e-mail.";return}
+    const r=document.getElementById('result')._r;
+    b.classList.add('is-loading');
+    const out=await window.KH.sendToBrevo(cfg.brevoWaitlistAction,{EMAIL:f.EMAIL.value.trim(),PRENOM:f.PRENOM.value.trim(),COMMUNE:f.COMMUNE.value,TYPE_CHEVEUX:answers.curl||'',POROSITE:answers.porosity||'',PREOCCUPATION:answers.concern||'',ETAT:answers.state||'',POUR:answers.who||'',BOX:r.box.name,FORMULE:r.plan.name,SOURCE:'diagnostic',OPT_IN:'1'});
+    b.classList.remove('is-loading');
+    if(out.ok){st.classList.add('ok');st.textContent=out.demo?"C'est noté (mode démo : Brevo n'est pas encore branché)." : "C'est envoyé ! Regarde ta boîte mail, et pense aux indésirables.";f.reset()}
+    else{st.classList.add('ko');st.textContent=`L'envoi n'a pas marché (${out.message}). Réessaie dans un instant.`}
+  });
+
+  show(0);
+})();
+</script>
+</body>
+</html>
