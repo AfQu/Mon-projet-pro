@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitch K-hair</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B1810">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/khair.css">
+<style>
+html,body{height:100%;overflow:hidden;background:var(--kako)}
+.deck{height:100%;position:relative}
+.slide{position:absolute;inset:0;display:grid;padding:clamp(1.5rem,5vw,5rem);opacity:0;visibility:hidden;transform:translateX(3%);transition:opacity .6s var(--ease),transform .6s var(--ease),visibility .6s}
+.slide.is-on{opacity:1;visibility:visible;transform:none}
+.slide.is-past{transform:translateX(-3%)}
+.s-koko{background:var(--koko);color:var(--kako)}
+.s-kako{background:var(--kako);color:var(--koko)}
+.s-sab{background:var(--sab);color:var(--kako)}
+.slide h2{font-size:clamp(2.2rem,1.4rem + 3.6vw,5rem);max-width:18ch}
+.slide .sub{font-size:clamp(1.05rem,.9rem + .6vw,1.5rem);max-width:46ch;margin-top:1.2rem;opacity:.85}
+.inner{display:flex;flex-direction:column;justify-content:center;max-width:1300px;width:100%;margin:auto}
+.num{position:absolute;top:clamp(1rem,3vw,2rem);right:clamp(1rem,3vw,2.5rem);font-size:var(--t-sm);font-variant-numeric:tabular-nums;opacity:.6}
+.logo-top{position:absolute;top:clamp(1rem,3vw,2rem);left:clamp(1.5rem,5vw,5rem);height:30px;width:auto}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,3vw,3rem);margin-top:clamp(1.5rem,4vw,3.5rem)}
+.cols b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.4rem,1.1rem + 1vw,2.1rem);display:block;margin-bottom:.5rem;line-height:1.1}
+.cols p{opacity:.85;margin:0}
+.cols>div{border-top:2px solid currentColor;padding-top:1rem}
+.s-kako .cols b{color:var(--safran)}
+.s-koko .cols b,.s-sab .cols b{color:var(--wouj)}
+@media (max-width:760px){.cols{grid-template-columns:1fr;gap:1rem}.cols p{font-size:var(--t-sm)}}
+.cover{grid-template-columns:1.2fr .8fr;align-items:center;gap:3rem}
+.cover h1{font-size:clamp(3rem,1.8rem + 6vw,8rem);max-width:9ch}
+.cover h1 em{font-style:normal;color:var(--safran)}
+.cover .art{align-self:stretch;border-radius:var(--r);display:grid;place-items:center}
+.cover .art img{width:min(60%,280px)}
+@media (max-width:760px){.cover{grid-template-columns:1fr}.cover .art{min-height:150px}.cover .art img{width:110px}}
+.boxrow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.boxrow figure{margin:0;text-align:center;font-weight:650}
+.boxrow small{display:block;opacity:.7;font-weight:600}
+.plansrow{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.plansrow span{padding:.6rem 1.1rem;border-radius:var(--r-pill);background:var(--koko);font-weight:650}
+.plansrow b{font-family:var(--f-display);font-weight:400;font-size:1.3rem;margin-left:.4rem}
+.funnel{display:grid;gap:.6rem;margin-top:2rem;max-width:900px}
+.funnel div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 1.25rem;border-radius:var(--r-sm);background:rgba(246,238,226,.07)}
+.funnel div:nth-child(2){margin-inline:4%}.funnel div:nth-child(3){margin-inline:8%;background:rgba(227,162,26,.2)}.funnel div:nth-child(4){margin-inline:12%;background:var(--safran);color:var(--kako)}
+.funnel b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.4rem,1rem + 1.4vw,2.2rem);font-variant-numeric:tabular-nums}
+.hyp{font-size:var(--t-xs);opacity:.65;margin-top:1.25rem;max-width:80ch}
+.ue{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);margin-top:2rem;align-items:start}
+.ue table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.ue td{padding:.7rem 0;border-bottom:1px solid var(--line-strong)}
+.ue td:last-child{text-align:right;font-weight:650}
+.ue tr.t td{border:0;font-family:var(--f-display);font-weight:400;font-size:1.6rem;padding-top:1rem;color:var(--kann)}
+.ue .big{font-family:var(--f-display);font-size:clamp(3rem,2rem + 4vw,6rem);line-height:1;color:var(--wouj)}
+@media (max-width:760px){.ue{grid-template-columns:1fr}.boxrow{grid-template-columns:repeat(2,1fr)}.boxrow img{max-height:110px;margin:auto}}
+.road{list-style:none;padding:0;margin:2.5rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;position:relative}
+.road li{padding-top:1.6rem;position:relative}
+.road li::before{content:"";position:absolute;top:0;left:0;width:16px;height:16px;border-radius:50%;background:var(--safran);box-shadow:0 0 0 5px rgba(227,162,26,.25)}
+.road li::after{content:"";position:absolute;top:7px;left:24px;right:-1rem;height:2px;background:rgba(246,238,226,.25)}
+.road li:last-child::after{display:none}
+.road b{font-family:var(--f-display);font-weight:400;font-size:1.5rem;color:var(--safran);display:block}
+.road span{opacity:.85;font-size:var(--t-sm)}
+@media (max-width:760px){.road{grid-template-columns:1fr 1fr;row-gap:1.5rem}.road li::after{display:none}}
+.ctrl{position:fixed;bottom:clamp(.8rem,2vw,1.5rem);right:clamp(.8rem,2vw,1.5rem);display:flex;gap:.5rem;z-index:10}
+.ctrl button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(128,100,80,.4);background:rgba(246,238,226,.85);color:var(--kako);cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.ctrl button:hover{background:var(--safran)}
+.ctrl svg{width:20px;height:20px}
+.prog{position:fixed;left:0;bottom:0;height:5px;width:100%;transform-origin:left;background:url("../assets/img/madras.svg") 0 0/40px 40px;transition:transform .5s var(--ease);z-index:10}
+.hint-keys{position:fixed;left:clamp(1rem,3vw,2rem);bottom:1.2rem;font-size:var(--t-xs);opacity:.5;color:#8C7464;z-index:10}
+@media (max-width:760px){.hint-keys{display:none}}
+@media print{
+  html,body{height:auto;overflow:visible}
+  .slide{position:relative;opacity:1;visibility:visible;transform:none;height:100vh;page-break-after:always;break-after:page}
+  .ctrl,.prog,.hint-keys{display:none}
+  @page{size:16in 9in;margin:0}
+}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <section class="slide s-kako cover">
+    <div>
+      <img src="../assets/logo/khair-logo-blanc.svg" alt="K-hair" style="height:44px;width:auto;margin-bottom:2.5rem">
+      <h1>La box faite pour <em>tes boucles.</em></h1>
+      <p class="sub">Box mensuelle de soins pour cheveux texturés 3B à 4C, pensée pour le climat des Antilles. Martinique, 2026.</p>
+      <p class="hyp" style="margin-top:2rem">Flèches ← → pour naviguer · touche P pour enregistrer en PDF</p>
+    </div>
+    <div class="art madras"><img src="../assets/logo/khair-pastille.svg" alt=""></div>
+  </section>
+
+  <section class="slide s-koko"><img class="logo-top" src="../assets/logo/khair-logo.svg" alt=""><div class="inner">
+    <h2>En Martinique, prendre soin de ses boucles reste un parcours du combattant</h2>
+    <div class="cols">
+      <div><b>On teste au hasard</b><p>Les rayons mélangent toutes les textures. On achète, on essaie, on jette. Une routine coûte cher avant de marcher.</p></div>
+      <div><b>On commande loin</b><p>Les marques spécialisées sont en métropole : délais, frais de port, octroi de mer, colis bloqués.</p></div>
+      <div><b>Le climat est oublié</b><p>Les routines viennent d'ailleurs. L'humidité, la chaleur, la mer et le soleil d'ici changent tout.</p></div>
+    </div></div></section>
+
+  <section class="slide s-kako"><div class="inner">
+    <h2>K-hair : un diagnostic, une box, une routine qui s'ajuste</h2>
+    <div class="cols">
+      <div><b>1 · Le diagnostic</b><p>Six questions en ligne : boucle (3B à 4C), porosité, état des cheveux, priorité. Deux minutes.</p></div>
+      <div><b>2 · La box chaque mois</b><p>Les produits de sa routine, choisis pour le climat tropical, avec une fiche routine claire. Livrée en Martinique.</p></div>
+      <div><b>3 · L'ajustement</b><p>Chaque abonnée note ses produits. La box suivante s'adapte. Pause et changement en un clic.</p></div>
+    </div></div></section>
+
+  <section class="slide s-sab"><img class="logo-top" src="../assets/logo/khair-logo.svg" alt=""><div class="inner">
+    <h2>Quatre box, trois formules</h2>
+    <div class="boxrow">
+      <figure><img src="../assets/img/box-boukl.svg" alt="" width="540" height="520">Boukl<small>3B · 3C</small></figure>
+      <figure><img src="../assets/img/box-ressort.svg" alt="" width="540" height="520">Ressort<small>4A · 4B</small></figure>
+      <figure><img src="../assets/img/box-zigzag.svg" alt="" width="540" height="520">Zigzag<small>4B · 4C</small></figure>
+      <figure><img src="../assets/img/box-timoun.svg" alt="" width="540" height="520">Timoun<small>Enfants</small></figure>
+    </div>
+    <div class="plansrow"><span>Essentiel<b>29 €</b></span><span>Rituel<b>42 €</b></span><span>Grand Rituel<b>59 €</b></span><span>Sans engagement · point relais offert</span></div>
+  </div></section>
+
+  <section class="slide s-kako"><div class="inner">
+    <h2>Un marché de proximité, que personne ne sert vraiment</h2>
+    <div class="funnel">
+      <div><span>Habitants en Martinique</span><b>≈ 350 000</b></div>
+      <div><span>Femmes de 18 à 50 ans</span><b>≈ 75 000</b></div>
+      <div><span>Objectif réaliste à 3 ans : 1 % abonnées</span><b>≈ 750</b></div>
+      <div><span>Chiffre d'affaires mensuel (Rituel 42 €)</span><b>≈ 31 500 €</b></div>
+    </div>
+    <p class="hyp">Hypothèses de travail à vérifier (INSEE, enquête liste d'attente). Puis extension Guadeloupe (≈ 380 000 hab.) et Guyane (≈ 290 000 hab.) avec le même modèle.</p>
+  </div></section>
+
+  <section class="slide s-koko"><img class="logo-top" src="../assets/logo/khair-logo.svg" alt=""><div class="inner">
+    <h2>Une box Rituel, ce que ça rapporte</h2>
+    <div class="ue">
+      <table>
+        <tr><td>Prix de vente TTC</td><td>42,00 €</td></tr>
+        <tr><td>TVA DOM (8,5 %)</td><td>− 3,29 €</td></tr>
+        <tr><td>Produits (achat pro + octroi de mer)</td><td>− 15,00 €</td></tr>
+        <tr><td>Packaging et fiche routine</td><td>− 2,50 €</td></tr>
+        <tr><td>Livraison point relais</td><td>− 4,00 €</td></tr>
+        <tr><td>Paiement (Stripe)</td><td>− 0,90 €</td></tr>
+        <tr class="t"><td>Marge brute</td><td>≈ 16,30 €</td></tr>
+      </table>
+      <div><p class="big">≈ 39 %</p><p class="sub" style="margin-top:.5rem">du prix payé reste en marge brute (42 % du prix HT), avant marketing. Elle augmente avec les volumes d'achat et les produits en marque propre (phase 2).</p><p class="hyp" style="opacity:.75">Coûts estimés, à remplacer par les devis fournisseurs. Le levier n°1 est la durée d'abonnement : 6 mois en moyenne = ≈ 98 € de marge par abonnée.</p></div>
+    </div>
+  </div></section>
+
+  <section class="slide s-kako"><div class="inner">
+    <h2>Lancer sans stock : la demande d'abord</h2>
+    <div class="cols">
+      <div><b>Liste d'attente</b><p>Page + diagnostic. Publicité Instagram et TikTok ciblée Martinique, petit budget. Objectif : 300 inscrites.</p></div>
+      <div><b>Créatrices et salons</b><p>Créatrices capillaires locales et salons de cheveux naturels comme prescripteurs, avec un code parrainage.</p></div>
+      <div><b>Le bouche-à-oreille WhatsApp</b><p>Partage en un clic après inscription et après chaque box. Une box offerte pour 3 amies abonnées.</p></div>
+    </div></div></section>
+
+  <section class="slide s-kako"><div class="inner">
+    <h2>Feuille de route</h2>
+    <ol class="road">
+      <li><b>Mois 0–2</b><span>Liste d'attente, diagnostic, devis fournisseurs, 300 inscrites</span></li>
+      <li><b>Mois 3</b><span>Première box pour 50 fondatrices, retours produit par produit</span></li>
+      <li><b>Mois 6</b><span>Paiement en ligne, 300 abonnées, partenariats salons</span></li>
+      <li><b>Mois 12</b><span>Guadeloupe et Guyane, premiers produits en marque propre</span></li>
+    </ol>
+  </div></section>
+
+  <section class="slide s-sab"><img class="logo-top" src="../assets/logo/khair-logo.svg" alt=""><div class="inner">
+    <h2>Pour démarrer, il nous faut</h2>
+    <div class="cols">
+      <div><b>≈ 5 000 €</b><p>Stock des 50 premières box, packaging, shooting photo, publicité de lancement. Estimation à affiner avec les devis.</p></div>
+      <div><b>Des fournisseurs</b><p>Marques spécialisées cheveux texturés, avec prix pro et livraison groupée vers la Martinique.</p></div>
+      <div><b>Des partenaires</b><p>Salons, créatrices de contenu, points relais, et l'accompagnement des réseaux d'entrepreneurs locaux.</p></div>
+    </div></div></section>
+
+  <section class="slide s-kako cover">
+    <div>
+      <h1 style="font-size:clamp(2.6rem,1.6rem + 4.6vw,6rem);max-width:12ch">Mèsi. <em>Chivé'w, rityèl ou.</em></h1>
+      <p class="sub">K-hair · La box faite pour tes boucles<br>Contact : à compléter</p>
+    </div>
+    <div class="art madras"><img src="../assets/logo/khair-pastille.svg" alt=""></div>
+  </section>
+</div>
+
+<div class="prog" id="prog"></div>
+<div class="ctrl"><button id="prev" aria-label="Diapositive précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button id="next" aria-label="Diapositive suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<script>
+(function(){
+  const S=[...document.querySelectorAll('.slide')]; let i=Math.min(S.length-1,Math.max(0,(parseInt(location.hash.slice(1))||1)-1));
+  S.forEach((s,k)=>{const n=document.createElement('span');n.className='num';n.textContent=`${k+1} / ${S.length}`;s.appendChild(n)});
+  function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>{s.classList.toggle('is-on',k===i);s.classList.toggle('is-past',k<i);s.setAttribute('aria-hidden',k!==i)});document.getElementById('prog').style.transform=`scaleX(${(i+1)/S.length})`;history.replaceState(null,'','#'+(i+1))}
+  document.getElementById('prev').onclick=()=>go(i-1); document.getElementById('next').onclick=()=>go(i+1);
+  addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)} if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(i-1)} if(e.key==='Home')go(0); if(e.key==='End')go(S.length-1); if(e.key.toLowerCase()==='p')print()});
+  let x0=null; addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true}); addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(i+(dx<0?1:-1));x0=null});
+  go(i);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mon abonnement · K-hair</title>
+<meta name="description" content="Compose ton abonnement K-hair : ta box, ta formule, ton rythme et ta livraison en Martinique.">
+<meta name="theme-color" content="#F6EEE2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/khair.css">
+<style>
+.sub-page{padding-block:clamp(2rem,5vw,4rem)}
+.sub-page h1{font-size:clamp(2.2rem,1.6rem + 2.8vw,3.8rem);margin-bottom:.6rem}
+.layout{display:grid;grid-template-columns:1fr 380px;gap:clamp(2rem,5vw,4rem);align-items:start;margin-top:clamp(2rem,4vw,3rem)}
+@media (max-width:960px){.layout{grid-template-columns:1fr}}
+.stepf{border:0;padding:0;margin:0 0 clamp(2rem,4vw,3rem)}
+.stepf legend{font-family:var(--f-display);font-size:var(--t-h3);margin-bottom:1rem;padding:0;display:flex;gap:.7rem;align-items:baseline}
+.stepf legend span{font:700 var(--t-sm)/1 var(--f-body);color:var(--wouj)}
+.boxpick{grid-template-columns:repeat(4,1fr)}
+.boxpick .choice span{padding:.6rem .6rem 1rem;align-items:center;text-align:center}
+.boxpick img{width:100%;max-width:150px;border-radius:10px;background:var(--c);padding:.6rem}
+@media (max-width:640px){.boxpick{grid-template-columns:repeat(2,1fr)}}
+.planpick .choice span{gap:.5rem}
+.planpick .price{font-size:1.9rem}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.contact .full{grid-column:1/-1}
+@media (max-width:560px){.contact{grid-template-columns:1fr}}
+/* Récap */
+.summary{position:sticky;top:90px;border-radius:var(--r);background:var(--kako);color:var(--koko);overflow:hidden;box-shadow:var(--shadow)}
+.summary .ribbon{height:12px}
+.sum-in{padding:1.5rem}
+.sum-in h2{font-size:1.7rem;margin-bottom:1rem}
+.sum-box{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.sum-box img{width:84px;border-radius:10px;background:var(--c);padding:.4rem;flex:none}
+.sum-box b{font-family:var(--f-display);font-weight:400;font-size:1.5rem;display:block;line-height:1.1}
+.sum-box small{color:#D9C9B6}
+.sum-lines{list-style:none;margin:0;padding:0;border-top:1px solid rgba(246,238,226,.16)}
+.sum-lines li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid rgba(246,238,226,.16);font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+.sum-lines li span:first-child{color:#D9C9B6}
+.sum-total{display:flex;justify-content:space-between;align-items:baseline;margin:1.1rem 0 1.25rem}
+.sum-total .price{color:var(--koko)}
+.summary .btn{width:100%;--bg:var(--koko);--fg:var(--kako)}
+.summary .btn:hover{--bg:var(--safran);border-color:var(--safran);color:var(--kako)}
+.sum-note{font-size:var(--t-xs);color:#D9C9B6;margin:1rem 0 0}
+.status{margin-top:.9rem;font-weight:600}
+.status.ko{color:#FFB4A8}
+@media (max-width:960px){.summary{position:static}}
+</style>
+</head>
+<body data-page="abonnement">
+<!--HEADER:start--><a class="skip" href="#main">Aller au contenu</a>
+<div class="ribbon" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="K-hair, accueil"><img src="../assets/logo/khair-logo.svg" alt="K-hair" width="190" height="38"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="../box/">Les box</a>
+      <a href="../diagnostic/">Diagnostic</a>
+      <a href="../faq/">Questions</a>
+      <a class="cart-link" href="../abonnement/" aria-current="page">Mon abonnement <span class="cart-count"></span></a>
+      <a class="btn btn--sm" href="../diagnostic/">Trouver ma box</a>
+    </nav>
+  </div>
+</header><!--HEADER:end-->
+<main id="main" class="sub-page">
+  <div class="wrap">
+    <h1>Compose ton abonnement</h1>
+    <p class="lead">Quatre choix, et c'est prêt. Tu pourras tout modifier ensuite : box, formule, rythme, pause.</p>
+    <p id="from-diag" class="tag" hidden style="margin-top:1rem">Pré-rempli d'après ton diagnostic</p>
+
+    <form class="layout" id="sub" novalidate>
+      <div>
+        <fieldset class="stepf"><legend><span>1</span>Ta box</legend><div class="choices boxpick" id="pick-box"></div>
+          <p class="hint" style="margin-top:.8rem">Pas sûre ? <a href="../diagnostic/">Fais le diagnostic en 2 minutes</a>.</p></fieldset>
+        <fieldset class="stepf"><legend><span>2</span>Ta formule</legend><div class="choices planpick" id="pick-plan"></div></fieldset>
+        <fieldset class="stepf"><legend><span>3</span>Ton rythme</legend><div class="choices" id="pick-freq"></div></fieldset>
+        <fieldset class="stepf"><legend><span>4</span>Ta livraison</legend>
+          <div class="choices" id="pick-del"></div>
+          <div class="field" style="margin-top:1rem;max-width:420px"><label for="commune">Ta commune</label><select class="select" id="commune" name="COMMUNE" required><option value="">Choisir ta commune</option></select></div>
+        </fieldset>
+        <fieldset class="stepf"><legend><span>5</span>Tes coordonnées</legend>
+          <div class="contact">
+            <div class="field"><label for="prenom">Prénom</label><input class="input" id="prenom" name="PRENOM" autocomplete="given-name" required></div>
+            <div class="field"><label for="nom">Nom</label><input class="input" id="nom" name="NOM" autocomplete="family-name" required></div>
+            <div class="field"><label for="email">E-mail</label><input class="input" id="email" name="EMAIL" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="tel">Téléphone <span class="mute">(pour le point relais)</span></label><input class="input" id="tel" name="SMS" type="tel" autocomplete="tel" inputmode="tel" placeholder="0696 00 00 00"></div>
+            <label class="check full"><input type="checkbox" name="CGV" value="1" required><span>J'accepte les <a href="../mentions-legales/#cgv">conditions générales de vente</a>. Abonnement sans engagement, résiliable à tout moment.</span></label>
+            <label class="check full"><input type="checkbox" name="OPT_IN" value="1"><span>Je veux recevoir les conseils et nouveautés K-hair par e-mail.</span></label>
+            <input class="hp" type="text" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="summary" aria-label="Récapitulatif">
+        <div class="ribbon" aria-hidden="true"></div>
+        <div class="sum-in">
+          <h2>Ton récap</h2>
+          <div class="sum-box" id="sum-box"></div>
+          <ul class="sum-lines" id="sum-lines"></ul>
+          <div class="sum-total"><span>Par box</span><span class="price" id="sum-total">—</span></div>
+          <button class="btn" type="submit" id="pay">Valider mon abonnement</button>
+          <p class="status" id="status" role="status"></p>
+          <p class="sum-note" id="sum-note"></p>
+        </div>
+      </aside>
+    </form>
+  </div>
+</main>
+<!--FOOTER:start--><footer class="site-foot">
+  <div class="ribbon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-brand"><img src="../assets/logo/khair-logo-blanc.svg" alt="K-hair" width="220" height="44"><p>La box des cheveux texturés, pensée en Martinique pour le climat des Antilles.</p></div>
+    <div><p class="foot-h">La box</p><ul><li><a href="../box/">Les 4 box</a></li><li><a href="../diagnostic/">Diagnostic</a></li><li><a href="../abonnement/" aria-current="page">S'abonner</a></li></ul></div>
+    <div><p class="foot-h">Aide</p><ul><li><a href="../faq/">Questions fréquentes</a></li><li><a href="../faq/#livraison">Livraison</a></li><li><a href="../faq/#abonnement">Gérer mon abonnement</a></li></ul></div>
+    <div><p class="foot-h">K-hair</p><ul><li><a href="../liste-attente/">Liste d'attente</a></li><li><a href="../marque/">Charte de marque</a></li><li><a href="../mentions-legales/">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 K-hair · Martinique</span><span>Fait avec soin, pour nos chivé.</span></div>
+</footer><!--FOOTER:end-->
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+(function(){
+  const {BOXES,PLANS,FREQUENCIES,DELIVERY,COMMUNES,priceFor,eur}=window.KHAIR; const cfg=window.KHAIR_CONFIG||{}; const KH=window.KH;
+  const $=id=>document.getElementById(id);
+  const radio=(name,v,inner,extra='')=>`<label class="choice"${extra}><input type="radio" name="${name}" value="${v}" required><span>${inner}</span></label>`;
+  $('pick-box').innerHTML=Object.values(BOXES).map(b=>radio('box',b.slug,`<img src="../assets/img/box-${b.slug}.svg" alt="" style="--c:${b.color}"><b>${b.name}</b><small>${b.types}</small>`)).join('');
+  $('pick-plan').innerHTML=Object.values(PLANS).map(p=>radio('plan',p.slug,`<b>${p.name}</b><span class="price">${eur(p.price)}</span><small>${p.items}</small>`)).join('');
+  $('pick-freq').innerHTML=Object.values(FREQUENCIES).map(f=>radio('freq',f.slug,`<b>${f.name}</b><small>${f.slug==='mensuel'?'Le rythme de la plupart des routines':'Si tu as les cheveux courts ou une petite routine'}</small>`)).join('');
+  $('pick-del').innerHTML=Object.values(DELIVERY).map(d=>radio('del',d.slug,`<b>${d.name}</b><small>${d.detail}</small>`)).join('');
+  COMMUNES.forEach(c=>$('commune').add(new Option(c,c)));
+
+  // Valeurs initiales : URL > diagnostic > panier > défauts
+  const url=new URLSearchParams(location.search); const diag=KH.store.get('khair-diagnostic',null); const cart=KH.store.get('khair-cart',null)||{};
+  const init={box:url.get('box')||(diag&&diag.box)||cart.box||'ressort',plan:url.get('plan')||(diag&&diag.plan)||cart.plan||'rituel',freq:cart.freq||'mensuel',del:cart.del||'relais'};
+  if(diag && !url.get('box')) $('from-diag').hidden=false;
+  const f=$('sub');
+  Object.entries(init).forEach(([k,v])=>{const el=f.querySelector(`input[name="${k}"][value="${v}"]`); if(el) el.checked=true});
+  ['COMMUNE','PRENOM','NOM','EMAIL','SMS'].forEach(k=>{ if(cart[k]) f.elements[k].value=cart[k] });
+
+  const val=n=>{const el=f.querySelector(`input[name="${n}"]:checked`); return el?el.value:null};
+  function stripeLink(){const L=cfg.stripeLinks||{}; const b=val('box'),p=val('plan'),q=val('freq'); return L[`${b}-${p}-${q}`]||L[`*-${p}-${q}`]||''}
+  function render(){
+    const b=BOXES[val('box')], p=PLANS[val('plan')], q=FREQUENCIES[val('freq')], d=DELIVERY[val('del')];
+    $('sum-box').innerHTML=b?`<img src="../assets/img/box-${b.slug}.svg" alt="" style="--c:${b.color}"><div><b>${b.name}</b><small>${b.types}</small></div>`:'';
+    $('sum-lines').innerHTML=[
+      ['Formule',p?`${p.name} · ${eur(p.price)}`:'—'],['Rythme',q?q.name:'—'],['Livraison',d?(d.price?eur(d.price):'Offerte'):'—'],['Commune',f.COMMUNE.value||'—']
+    ].map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('');
+    $('sum-total').textContent=p&&d?eur(priceFor(p.slug,d.slug)):'—';
+    const link=stripeLink();
+    $('pay').textContent=link?'Payer et m’abonner':'Pré-commander ma box';
+    $('sum-note').textContent=link?'Paiement sécurisé par Stripe. Prélèvement à chaque envoi, résiliable à tout moment.':'Les abonnements ouvrent bientôt : ta pré-commande réserve ta place, sans paiement aujourd’hui. On te prévient par e-mail avant le premier envoi.';
+    const data={box:val('box'),plan:val('plan'),freq:val('freq'),del:val('del'),COMMUNE:f.COMMUNE.value,PRENOM:f.PRENOM.value,NOM:f.NOM.value,EMAIL:f.EMAIL.value,SMS:f.SMS.value};
+    KH.store.set('khair-cart',data); KH.cartCount();
+  }
+  f.addEventListener('input',render); f.addEventListener('change',render); render();
+
+  f.addEventListener('submit',async e=>{
+    e.preventDefault(); const st=$('status'); st.className='status'; st.textContent='';
+    if(f.email_address_check.value) return;
+    const problems=[];
+    if(!val('box')) problems.push('choisis ta box');
+    if(!f.COMMUNE.value){problems.push('indique ta commune');f.COMMUNE.setAttribute('aria-invalid','true')} else f.COMMUNE.removeAttribute('aria-invalid');
+    if(!f.PRENOM.value.trim()){problems.push('ton prénom');f.PRENOM.setAttribute('aria-invalid','true')} else f.PRENOM.removeAttribute('aria-invalid');
+    if(!f.NOM.value.trim()){problems.push('ton nom');f.NOM.setAttribute('aria-invalid','true')} else f.NOM.removeAttribute('aria-invalid');
+    if(!KH.isEmail(f.EMAIL.value)){problems.push('une adresse e-mail valide');f.EMAIL.setAttribute('aria-invalid','true')} else f.EMAIL.removeAttribute('aria-invalid');
+    if(!f.CGV.checked) problems.push('accepter les conditions de vente');
+    if(problems.length){st.classList.add('ko');st.textContent='Il manque : '+problems.join(', ')+'.';const bad=f.querySelector('[aria-invalid="true"]');if(bad)bad.focus();return}
+    const b=BOXES[val('box')],p=PLANS[val('plan')];
+    const payload={EMAIL:f.EMAIL.value.trim(),PRENOM:f.PRENOM.value.trim(),NOM:f.NOM.value.trim(),SMS:f.SMS.value.trim(),COMMUNE:f.COMMUNE.value,BOX:b.name,FORMULE:p.name,RYTHME:FREQUENCIES[val('freq')].name,LIVRAISON:DELIVERY[val('del')].name,MONTANT:priceFor(p.slug,val('del')),SOURCE:'abonnement',OPT_IN:f.OPT_IN.checked?'1':'0'};
+    const btn=$('pay'); btn.classList.add('is-loading');
+    const out=await KH.sendToBrevo(cfg.brevoPreorderAction||cfg.brevoWaitlistAction,payload);
+    btn.classList.remove('is-loading');
+    if(!out.ok){st.classList.add('ko');st.textContent=`L'envoi n'a pas marché (${out.message}). Réessaie dans un instant.`;return}
+    KH.store.set('khair-order',{...payload,demo:!!out.demo,at:Date.now()});
+    const link=stripeLink();
+    if(link){location.href=link+(link.includes('?')?'&':'?')+'prefilled_email='+encodeURIComponent(payload.EMAIL)}
+    else location.href='../merci/';
+  });
+})();
+</script>
+</body>
+</html>

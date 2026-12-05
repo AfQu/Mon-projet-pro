@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charte de marque K-hair</title>
+<meta name="description" content="Charte graphique et plateforme de marque K-hair : logo, couleurs, typographies, motif madras, ton de voix, packaging et réseaux sociaux.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6EEE2">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/khair.css">
+<style>
+.cover{background:var(--kako);color:var(--koko);padding-block:clamp(3rem,8vw,7rem) clamp(2.5rem,6vw,5rem)}
+.cover .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:end}
+.cover img.lg{width:min(520px,100%)}
+.cover h1{font-size:clamp(2.6rem,1.8rem + 3.4vw,5rem);margin-top:2.5rem;max-width:14ch}
+.cover dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.5rem;font-size:var(--t-sm);color:#D9C9B6}
+.cover dt{color:var(--safran);font-weight:700}
+.cover dd{margin:0}
+@media (max-width:760px){.cover .wrap{grid-template-columns:1fr}}
+
+.doc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding-block:clamp(3rem,6vw,5rem)}
+.toc{position:sticky;top:90px;align-self:start;font-size:var(--t-sm)}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:.15rem;counter-reset:t}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:.6rem;padding:.35rem 0;text-decoration:none;color:var(--text-soft)}
+.toc a::before{content:counter(t,decimal-leading-zero);color:var(--text-mute);font-variant-numeric:tabular-nums;font-size:var(--t-xs);padding-top:.15em}
+.toc a:hover{color:var(--wouj)}
+@media (max-width:960px){.doc{grid-template-columns:1fr}.toc{position:static}.toc ol{grid-template-columns:repeat(2,1fr)}}
+
+.ch{padding-bottom:clamp(3rem,6vw,5rem);margin-bottom:clamp(3rem,6vw,5rem);border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.ch:last-child{border:0}
+.ch>h2{font-size:var(--t-h2);margin-bottom:1rem}
+.ch>.intro{font-size:var(--t-lg);color:var(--text-soft);max-width:60ch;margin-bottom:2.5rem}
+.ch h3{font-size:1.5rem;margin:2.5rem 0 1rem}
+.ch p,.ch li{max-width:68ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,2.5rem)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2vw,1.5rem)}
+@media (max-width:860px){.two,.three{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,1fr)}}
+
+/* Plateforme */
+.statement{font-family:var(--f-display);font-size:clamp(1.7rem,1.3rem + 1.6vw,2.6rem);line-height:1.15;max-width:24ch;margin:0 0 2rem}
+.kv{display:grid;grid-template-columns:200px 1fr;border-top:1px solid var(--line)}
+.kv>*{padding:1.1rem 0;border-bottom:1px solid var(--line);margin:0}
+.kv dt{font-weight:700;font-size:var(--t-sm);color:var(--wouj);padding-right:1rem}
+.kv dd{color:var(--text-soft)}
+@media (max-width:640px){.kv{grid-template-columns:1fr}.kv dt{border:0;padding-bottom:0}}
+.values{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 3rem}
+.values b{font-family:var(--f-display);font-weight:400;font-size:1.6rem;display:block;margin-bottom:.3rem}
+.values span{color:var(--text-soft)}
+@media (max-width:640px){.values{grid-template-columns:1fr}}
+.persona{background:var(--sab);border-radius:var(--r);padding:clamp(1.5rem,3vw,2.25rem);display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start}
+.persona .av{width:72px;height:72px;border-radius:50%;background:var(--wouj);display:grid;place-items:center;color:var(--koko);font-family:var(--f-display);font-size:2rem}
+.persona h3{font-family:var(--f-display);font-weight:400;font-size:1.6rem;margin:0 0 .2rem}
+.persona p{color:var(--text-soft);margin:.5rem 0 0}
+
+/* Logos */
+.tile{border-radius:var(--r);display:grid;place-items:center;padding:clamp(1.5rem,4vw,3rem);min-height:220px;position:relative}
+.tile img{max-height:120px;width:auto}
+.tile figcaption{position:absolute;left:1rem;bottom:.8rem;font-size:var(--t-xs);font-weight:650;opacity:.75}
+.t-koko{background:#FFFBF5;border:1.5px solid var(--line)}
+.t-kako{background:var(--kako);color:var(--koko)}
+.t-sab{background:var(--sab)}
+.t-safran{background:var(--safran)}
+figure{margin:0}
+.protect{background:#FFFBF5;border:1.5px solid var(--line);border-radius:var(--r);padding:2rem;display:grid;place-items:center}
+.protect-box{position:relative;padding:28px;outline:1.5px dashed var(--wouj);outline-offset:0}
+.protect-box img{height:84px;width:auto}
+.protect-box i{position:absolute;width:28px;height:28px;border-radius:50%;background:rgba(179,38,30,.15);display:grid;place-items:center;font:700 11px/1 var(--f-body);color:var(--wouj);font-style:normal}
+.dont{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.dont figure{background:#FFFBF5;border:1.5px solid var(--line);border-radius:var(--r);padding:1.25rem;display:grid;gap:.8rem;justify-items:center;text-align:center;font-size:var(--t-xs);color:var(--text-soft)}
+.dont .x{position:relative;height:70px;display:grid;place-items:center;width:100%}
+.dont .x::after{content:"";position:absolute;inset:-4px 10%;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--wouj) calc(50% - 1.5px),var(--wouj) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
+.dont img{max-height:56px;width:auto}
+@media (max-width:860px){.dont{grid-template-columns:repeat(2,1fr)}}
+
+/* Couleurs */
+.sw{border-radius:var(--r);overflow:hidden;background:#FFFBF5;border:1.5px solid var(--line)}
+.sw i{display:block;height:130px;background:var(--c)}
+.sw div{padding:1rem 1.1rem 1.2rem;font-size:var(--t-xs);color:var(--text-soft);display:grid;gap:.2rem;font-variant-numeric:tabular-nums}
+.sw b{font-family:var(--f-display);font-weight:400;font-size:1.35rem;color:var(--kako)}
+.sw em{font-style:normal;color:var(--kako);font-weight:650}
+.sw button{all:unset;cursor:pointer;color:var(--wouj);font-weight:650;justify-self:start;margin-top:.3rem}
+.sw button:focus-visible{outline:2px solid var(--wouj);outline-offset:2px}
+.ratio{display:flex;height:56px;border-radius:var(--r);overflow:hidden;margin-top:1rem}
+.ratio span{display:grid;place-items:center;font-size:var(--t-xs);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.7rem .5rem;border-bottom:1px solid var(--line)}
+th{font-size:var(--t-xs);letter-spacing:.06em;text-transform:uppercase;color:var(--text-mute)}
+.pair{display:inline-flex;align-items:center;justify-content:center;width:48px;height:30px;border-radius:6px;font-weight:700;font-size:.85rem}
+.table-wrap{overflow-x:auto}
+
+/* Typo */
+.spec{border-radius:var(--r);background:#FFFBF5;border:1.5px solid var(--line);padding:clamp(1.5rem,3vw,2.25rem)}
+.spec .big{font-size:clamp(4rem,3rem + 4vw,7rem);line-height:.9}
+.spec .meta{font-size:var(--t-sm);color:var(--text-soft);margin-top:1rem}
+.spec .glyphs{font-size:1.5rem;letter-spacing:.04em;margin-top:1rem;word-break:break-all}
+.scale{display:grid;gap:0;margin-top:1rem}
+.scale div{display:grid;grid-template-columns:140px 1fr;align-items:baseline;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.scale small{font-size:var(--t-xs);color:var(--text-mute);font-variant-numeric:tabular-nums}
+@media (max-width:640px){.scale div{grid-template-columns:1fr}}
+
+/* Motif & nuancier */
+.mot{border-radius:var(--r);min-height:260px;background-size:120px 120px}
+.do-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.do-list li{padding-left:1.6rem;position:relative;color:var(--text-soft)}
+.do-list li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--kann);border-bottom:2.5px solid var(--kann);transform:rotate(-45deg)}
+.do-list.no li::before{border:0;width:12px;height:2.5px;background:var(--wouj);top:.7em;transform:none}
+.strands{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;text-align:center}
+.strands figure{background:#FFFBF5;border:1.5px solid var(--line);border-radius:var(--r);padding:1.25rem .5rem 1rem}
+.strands img{height:110px;margin:0 auto .8rem}
+.strands b{font-family:var(--f-display);font-weight:400;font-size:1.4rem}
+.strands small{display:block;color:var(--text-mute);font-size:var(--t-xs)}
+@media (max-width:640px){.strands{grid-template-columns:repeat(3,1fr)}}
+
+/* Voix */
+.voice{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r);overflow:hidden;border:1.5px solid var(--line)}
+.voice>div{padding:1.5rem}
+.voice .vh{font-family:var(--f-body);font-weight:700;margin:0 0 1rem;font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase}
+.voice .yes{background:#FFFBF5}.voice .yes .vh{color:var(--kann)}
+.voice .no{background:var(--sab)}.voice .no .vh{color:var(--wouj)}
+.voice p{font-size:var(--t-sm);padding:.7rem 0;border-bottom:1px solid var(--line);margin:0}
+.voice p:last-child{border:0}
+@media (max-width:640px){.voice{grid-template-columns:1fr}}
+.lexique{columns:2;column-gap:3rem}
+.lexique div{break-inside:avoid;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.lexique b{font-family:var(--f-display);font-weight:400;font-size:1.25rem}
+.lexique span{color:var(--text-soft);font-size:var(--t-sm);display:block}
+@media (max-width:640px){.lexique{columns:1}}
+
+/* Social */
+.social{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:start}
+.social img{border-radius:10px;box-shadow:var(--shadow);width:100%}
+.social figcaption{font-size:var(--t-xs);color:var(--text-mute);margin-top:.6rem}
+@media (max-width:640px){.social{grid-template-columns:1fr 1fr}}
+.dl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+.dl a{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 1rem;border-radius:var(--r-sm);background:#FFFBF5;border:1.5px solid var(--line);text-decoration:none;font-weight:600;font-size:var(--t-sm)}
+.dl a span{color:var(--text-mute);font-weight:500}
+.dl a:hover{border-color:var(--kako)}
+@media (max-width:640px){.dl{grid-template-columns:1fr}}
+.callout{background:var(--sab);border-radius:var(--r);padding:1.1rem 1.25rem;font-size:var(--t-sm);color:var(--text-soft);margin-top:1.5rem}
+</style>
+</head>
+<body>
+<!--HEADER:start--><a class="skip" href="#main">Aller au contenu</a>
+<div class="ribbon" aria-hidden="true"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="K-hair, accueil"><img src="../assets/logo/khair-logo.svg" alt="K-hair" width="190" height="38"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="../box/">Les box</a>
+      <a href="../diagnostic/">Diagnostic</a>
+      <a href="../faq/">Questions</a>
+      <a class="cart-link" href="../abonnement/">Mon abonnement <span class="cart-count"></span></a>
+      <a class="btn btn--sm" href="../diagnostic/">Trouver ma box</a>
+    </nav>
+  </div>
+</header><!--HEADER:end-->
+<main id="main">
+  <section class="cover">
+    <div class="wrap">
+      <div>
+        <img class="lg" src="../assets/logo/khair-logo-blanc.svg" alt="K-hair" width="520" height="104">
+        <h1>Charte de marque et identité visuelle</h1>
+      </div>
+      <dl><dt>Version</dt><dd>1.0 · octobre 2026</dd><dt>Marque</dt><dd>K-hair, box de soins pour cheveux texturés</dd><dt>Marché</dt><dd>Martinique, puis Antilles-Guyane</dd><dt>Usage</dt><dd>Interne, prestataires, imprimeurs</dd></dl>
+    </div>
+  </section>
+
+  <div class="wrap doc">
+    <nav class="toc" aria-label="Sommaire">
+      <ol>
+        <li><a href="#plateforme">Plateforme de marque</a></li>
+        <li><a href="#nom">Nom et signature</a></li>
+        <li><a href="#logo">Logo</a></li>
+        <li><a href="#couleurs">Couleurs</a></li>
+        <li><a href="#typo">Typographies</a></li>
+        <li><a href="#madras">Motif madras</a></li>
+        <li><a href="#nuancier">Nuancier des boucles</a></li>
+        <li><a href="#packaging">Packaging</a></li>
+        <li><a href="#photo">Photographie</a></li>
+        <li><a href="#voix">Ton de voix</a></li>
+        <li><a href="#social">Réseaux sociaux</a></li>
+        <li><a href="#fichiers">Fichiers</a></li>
+      </ol>
+    </nav>
+
+    <div>
+      <!-- 01 -->
+      <section class="ch" id="plateforme">
+        <h2>Plateforme de marque</h2>
+        <p class="statement">On ne vend pas des produits. On rend aux femmes de Martinique une routine qui marche sur leurs boucles, dans leur climat.</p>
+        <dl class="kv">
+          <dt>Mission</dt><dd>Donner à chaque personne aux cheveux texturés une routine adaptée à sa boucle, à sa porosité et au climat des Antilles, sans avoir à tout tester au hasard ni à commander en métropole.</dd>
+          <dt>Vision</dt><dd>Devenir la référence du soin des cheveux texturés aux Antilles-Guyane, celle qu'on recommande à sa sœur, à sa cousine et à sa voisine.</dd>
+          <dt>Promesse</dt><dd>Ta boucle, ta porosité, ton climat : une box qui marche, livrée chaque mois en Martinique.</dd>
+          <dt>Preuve</dt><dd>Un diagnostic par texture et porosité, des produits choisis pour l'humidité tropicale, une box qui s'ajuste à chaque retour.</dd>
+          <dt>Positionnement</dt><dd>Premium accessible : plus expert qu'un rayon de supermarché, plus proche et plus local qu'une marque internationale.</dd>
+        </dl>
+
+        <h3>Valeurs</h3>
+        <ul class="values">
+          <li><b>Fierté</b><span>Nos boucles ne sont pas un problème à régler. Elles sont belles telles qu'elles sont, et on les soigne comme telles.</span></li>
+          <li><b>Expertise simple</b><span>On sait de quoi on parle (porosité, méthodes LOC et LCO), et on l'explique sans jargon.</span></li>
+          <li><b>Ancrage local</b><span>Le climat, les communes, le créole, le madras : K-hair est d'ici, et ça se voit.</span></li>
+          <li><b>Liberté</b><span>Sans engagement, pause en un clic. On veut des abonnées qui restent parce que ça marche.</span></li>
+        </ul>
+
+        <h3>Personnalité</h3>
+        <p>Si K-hair était une personne : <b>la grande cousine qui s'y connaît</b>. Chaleureuse, directe, un peu taquine, jamais condescendante. Elle te donne le bon conseil, en créole quand ça vient du cœur.</p>
+
+        <h3>Cible principale</h3>
+        <div class="persona">
+          <div class="av" aria-hidden="true">M</div>
+          <div>
+            <h3>Mélissa, 29 ans, Le Lamentin</h3>
+            <span class="mute" style="font-size:var(--t-sm)">Persona fictif, construit pour guider les choix de communication.</span>
+            <p>Cheveux 4A-4B, naturelle depuis trois ans après un défrisage. Elle achète ses produits sur Internet en métropole (délais, frais de port) ou au hasard en magasin. Elle suit des créatrices capillaires sur Instagram et TikTok, partage ses bons plans sur WhatsApp. Elle veut une routine fiable, sans y passer son dimanche.</p>
+            <p><b>Secondaire :</b> parents de jeunes enfants (box Timoun), femmes en transition après un défrisage.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="ch" id="nom">
+        <h2>Nom et signature</h2>
+        <p class="intro"><b>K-hair</b> : le K de Karayib, de Kréyòl et de Kalbas, et le K des boucles serrées. Court, international, facile à retenir et à taper.</p>
+        <dl class="kv">
+          <dt>Écriture</dt><dd>Toujours <b>K-hair</b> : K majuscule, trait d'union, « hair » en minuscules. Jamais « Khair », « K Hair » ni « KHAIR » dans un texte.</dd>
+          <dt>Signature</dt><dd><b>« La box faite pour tes boucles. »</b> Utilisée sous le logo, en fin de vidéo, en bio Instagram.</dd>
+          <dt>Signature créole</dt><dd><b>« Chivé'w, rityèl ou. »</b> (« Tes cheveux, ton rituel. ») Pour les moments de fierté et de proximité. <span class="mute">À faire valider par une personne créolophone avant impression.</span></dd>
+          <dt>Noms des box</dt><dd><b>Boukl</b> (boucle, en créole) · <b>Ressort</b> · <b>Zigzag</b> · <b>Timoun</b> (enfants, en créole). Les noms décrivent la forme de la boucle : on comprend sans lire l'étiquette.</dd>
+        </dl>
+      </section>
+
+      <!-- 03 -->
+      <section class="ch" id="logo">
+        <h2>Logo</h2>
+        <p class="intro">Le symbole est un K dont la jambe s'enroule en boucle : la boucle est dans le nom. Il vit seul dans la pastille safran, ou accompagné du mot-symbole K-hair, dessiné en Gloock avec un trait d'union rouge madras.</p>
+        <div class="two">
+          <figure class="tile t-koko"><img src="../assets/logo/khair-logo.svg" alt="Logo principal K-hair" width="420" height="84"><figcaption>Logo principal</figcaption></figure>
+          <figure class="tile t-kako"><img src="../assets/logo/khair-logo-blanc.svg" alt="Logo K-hair en version claire" width="420" height="84"><figcaption>Version sur fond sombre</figcaption></figure>
+        </div>
+        <div class="four" style="margin-top:1rem">
+          <figure class="tile t-koko"><img src="../assets/logo/khair-logo-empile.svg" alt="Logo empilé" width="180" height="140"><figcaption>Empilé</figcaption></figure>
+          <figure class="tile t-sab"><img src="../assets/logo/khair-pastille.svg" alt="Pastille" width="120" height="120"><figcaption>Pastille</figcaption></figure>
+          <figure class="tile t-safran"><img src="../assets/logo/khair-pastille-cacao.svg" alt="Pastille cacao" width="120" height="120"><figcaption>Pastille cacao</figcaption></figure>
+          <figure class="tile t-koko"><img src="../assets/logo/khair-symbole.svg" alt="Symbole seul" width="80" height="120"><figcaption>Symbole seul</figcaption></figure>
+        </div>
+
+        <h3>Quelle version, où ?</h3>
+        <dl class="kv">
+          <dt>Logo principal</dt><dd>Site, en-têtes, documents, signature d'e-mail. C'est la version par défaut.</dd>
+          <dt>Empilé</dt><dd>Formats carrés ou étroits : étiquettes, cartes, autocollants, packaging.</dd>
+          <dt>Pastille</dt><dd>Photo de profil, favicon, tampon, sceau du packaging, filigrane des visuels.</dd>
+          <dt>Symbole seul</dt><dd>Gravure, broderie (bonnet satin), petits marquages en une couleur.</dd>
+        </dl>
+
+        <h3>Zone de protection et tailles minimales</h3>
+        <div class="two">
+          <div class="protect"><div class="protect-box"><img src="../assets/logo/khair-logo.svg" alt="" width="420" height="84"><i style="top:0;left:50%;transform:translateX(-50%)">x</i><i style="bottom:0;left:50%;transform:translateX(-50%)">x</i><i style="left:0;top:50%;transform:translateY(-50%)">x</i><i style="right:0;top:50%;transform:translateY(-50%)">x</i></div></div>
+          <div>
+            <p><b>x = la moitié du diamètre de la pastille.</b> Aucun texte, aucun bord et aucune image ne pénètre dans cette zone.</p>
+            <ul class="do-list">
+              <li>Logo principal : 110 px de large à l'écran, 30 mm à l'impression, au minimum.</li>
+              <li>Pastille : 24 px à l'écran, 8 mm à l'impression, au minimum.</li>
+              <li>En dessous, utiliser la pastille seule.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>À ne pas faire</h3>
+        <div class="dont">
+          <figure><div class="x"><img src="../assets/logo/khair-logo.svg" alt="" style="transform:scaleX(1.5)"></div>Déformer ou étirer</figure>
+          <figure><div class="x"><img src="../assets/logo/khair-logo.svg" alt="" style="filter:hue-rotate(160deg)"></div>Changer les couleurs</figure>
+          <figure><div class="x" style="background:url('../assets/img/madras.svg') 0 0/60px 60px"><img src="../assets/logo/khair-wordmark.svg" alt=""></div>Poser le mot-symbole sur le madras</figure>
+          <figure><div class="x"><img src="../assets/logo/khair-logo.svg" alt="" style="filter:drop-shadow(4px 4px 3px rgba(0,0,0,.6));transform:rotate(-8deg)"></div>Ajouter ombre ou rotation</figure>
+        </div>
+        <p class="callout">Sur le madras ou sur une photo chargée, on utilise toujours la <b>pastille</b> : son disque safran garde le logo lisible.</p>
+      </section>
+
+      <!-- 04 -->
+      <section class="ch" id="couleurs">
+        <h2>Couleurs</h2>
+        <p class="intro">La palette « Madras moderne » : les couleurs du madras traditionnel, rendues plus profondes et posées sur une crème coco. Les noms sont en créole pour qu'on les retienne.</p>
+        <div class="four" id="swatches"></div>
+        <h3>Proportions</h3>
+        <p>Pour garder une marque élégante, le madras et les couleurs vives restent des accents.</p>
+        <div class="ratio" aria-label="Proportions des couleurs">
+          <span style="flex:60;background:var(--koko);border:1.5px solid var(--line);border-right:0;border-radius:var(--r) 0 0 var(--r)">Koko 60 %</span>
+          <span style="flex:20;background:var(--kako);color:var(--koko)">Kako 20 %</span>
+          <span style="flex:10;background:var(--sab)">Sab 10 %</span>
+          <span style="flex:6;background:var(--safran)">6 %</span>
+          <span style="flex:4;background:var(--wouj);color:var(--koko)">4 %</span>
+        </div>
+        <h3>Couleurs des box</h3>
+        <p>Chaque box a sa couleur, toujours la même partout (packaging, site, publications) : <b>Boukl = Safran</b>, <b>Ressort = Wouj</b>, <b>Zigzag = Kann</b>, <b>Timoun = Koral</b>.</p>
+        <h3>Associations lisibles (WCAG AA)</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Texte / fond</th><th>Exemple</th><th>Contraste</th><th>Usage</th></tr></thead>
+          <tbody>
+            <tr><td>Kako sur Koko</td><td><span class="pair" style="background:var(--koko);color:var(--kako);border:1px solid var(--line)">Aa</span></td><td>14,7 : 1</td><td>Texte courant</td></tr>
+            <tr><td>Koko sur Kako</td><td><span class="pair" style="background:var(--kako);color:var(--koko)">Aa</span></td><td>14,7 : 1</td><td>Sections sombres, boutons</td></tr>
+            <tr><td>Kako sur Safran</td><td><span class="pair" style="background:var(--safran);color:var(--kako)">Aa</span></td><td>7,6 : 1</td><td>Pastille, box Boukl</td></tr>
+            <tr><td>Wouj sur Koko</td><td><span class="pair" style="background:var(--koko);color:var(--wouj);border:1px solid var(--line)">Aa</span></td><td>5,7 : 1</td><td>Accents, titres courts</td></tr>
+            <tr><td>Koko sur Kann</td><td><span class="pair" style="background:var(--kann);color:var(--koko)">Aa</span></td><td>6,6 : 1</td><td>Box Zigzag</td></tr>
+            <tr><td>Kako sur Koral</td><td><span class="pair" style="background:var(--koral);color:var(--kako)">Aa</span></td><td>5,7 : 1</td><td>Box Timoun</td></tr>
+            <tr><td><b>À éviter :</b> Safran sur Koko</td><td><span class="pair" style="background:var(--koko);color:var(--safran);border:1px solid var(--line)">Aa</span></td><td>1,9 : 1</td><td>Jamais pour du texte</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <!-- 05 -->
+      <section class="ch" id="typo">
+        <h2>Typographies</h2>
+        <p class="intro">Deux familles, gratuites (licence SIL Open Font) et incluses dans le projet : une serif à fort contraste pour la voix de la marque, une sans-serif chaleureuse pour lire.</p>
+        <div class="two">
+          <div class="spec"><div class="big display">Aa</div><h3 style="margin:.6rem 0 0">Gloock</h3><p class="meta">Titres, prix, noms des box, citations. Une seule graisse (Regular). Interlettrage −2 %, interligne serré (1 à 1,15).</p><p class="glyphs display">ABCDEFGHIJKLM abcdefghijklm 0123456789 àéèêòç</p></div>
+          <div class="spec"><div class="big" style="font-weight:700">Aa</div><h3 style="margin:.6rem 0 0">Figtree</h3><p class="meta">Texte courant, boutons, formulaires, étiquettes. Regular 400, Semi-bold 650, Bold 700. Interligne 1,6.</p><p class="glyphs">ABCDEFGHIJKLM abcdefghijklm 0123456789 àéèêòç</p></div>
+        </div>
+        <h3>Échelle</h3>
+        <div class="scale">
+          <div><small>Titre 1 · Gloock · 56–90 px</small><span class="display" style="font-size:clamp(2.2rem,1.6rem + 2.6vw,4rem)">Ta boucle, ton climat</span></div>
+          <div><small>Titre 2 · Gloock · 32–54 px</small><span class="display" style="font-size:clamp(1.8rem,1.4rem + 1.4vw,2.8rem)">Quatre box, une par boucle</span></div>
+          <div><small>Titre 3 · Gloock · 22–30 px</small><span class="display" style="font-size:1.6rem">La méthode LOC</span></div>
+          <div><small>Chapeau · Figtree 400 · 20 px</small><span style="font-size:1.25rem;color:var(--text-soft)">Une routine qui marche, livrée chaque mois en Martinique.</span></div>
+          <div><small>Texte · Figtree 400 · 17 px</small><span>Applique ton leave-in sur cheveux trempés, section par section, puis scelle avec le beurre.</span></div>
+          <div><small>Étiquette · Figtree 700 · 13 px · capitales +10 %</small><span style="font-size:.8125rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--wouj)">Ta routine</span></div>
+        </div>
+        <p class="callout">Si Gloock et Figtree ne sont pas disponibles (Word, Canva sans import), utiliser <b>Georgia</b> pour les titres et <b>Arial</b> pour le texte. Les deux polices sont sur Google Fonts et s'importent dans Canva.</p>
+      </section>
+
+      <!-- 06 -->
+      <section class="ch" id="madras">
+        <h2>Motif madras</h2>
+        <p class="intro">Le madras est l'étoffe des grandes occasions aux Antilles. Chez K-hair, il devient un ruban : une bande qui signe chaque support, comme le ruban qu'on noue dans les cheveux.</p>
+        <div class="two">
+          <div class="mot madras" role="img" aria-label="Motif madras K-hair"></div>
+          <div>
+            <ul class="do-list">
+              <li>En ruban : bande fine en haut d'une page, d'un e-mail, d'une box.</li>
+              <li>En aplat sur une petite surface : fond d'une pastille, d'un visuel de story, d'un autocollant.</li>
+              <li>Toujours avec les couleurs de la palette, motif fourni (madras.svg).</li>
+            </ul>
+            <ul class="do-list no" style="margin-top:1.25rem">
+              <li>Jamais en fond de texte courant.</li>
+              <li>Jamais plus de 20 % d'une composition.</li>
+              <li>Pas d'autre tissu, pas de madras photo.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ribbon ribbon--thick" style="margin-top:2rem;border-radius:4px" aria-hidden="true"></div>
+      </section>
+
+      <!-- 07 -->
+      <section class="ch" id="nuancier">
+        <h2>Nuancier des boucles</h2>
+        <p class="intro">Notre élément le plus reconnaissable après le logo : chaque type de boucle dessiné d'un seul trait. Il sert d'illustration, d'icône et d'outil pédagogique.</p>
+        <div class="strands">
+          <figure><img src="../assets/img/boucle-3b.svg" alt="" width="40" height="110"><b>3B</b><small>Vague en S</small></figure>
+          <figure><img src="../assets/img/boucle-3c.svg" alt="" width="40" height="110"><b>3C</b><small>Spirale</small></figure>
+          <figure><img src="../assets/img/boucle-4a.svg" alt="" width="40" height="110"><b>4A</b><small>Ressort</small></figure>
+          <figure><img src="../assets/img/boucle-4b.svg" alt="" width="40" height="110"><b>4B</b><small>Z</small></figure>
+          <figure><img src="../assets/img/boucle-4c.svg" alt="" width="40" height="110"><b>4C</b><small>Z serré</small></figure>
+        </div>
+        <h3>Icônes</h3>
+        <p>Trait de 2 à 2,5 px, bouts arrondis, sans remplissage, dans la couleur du texte. Même famille de dessin que les mèches. Pas d'émoji à la place d'une icône sur le site ou le packaging.</p>
+      </section>
+
+      <!-- 08 -->
+      <section class="ch" id="packaging">
+        <h2>Packaging</h2>
+        <p class="intro">Une boîte en carton kraft teinté dans la couleur de la box, un ruban madras sur le haut, la pastille en sceau, le nom de la box en Gloock et ses types de boucles.</p>
+        <div class="four">
+          <figure class="tile t-sab"><img src="../assets/img/box-boukl.svg" alt="Box Boukl" width="200" height="190" style="max-height:170px"></figure>
+          <figure class="tile t-sab"><img src="../assets/img/box-ressort.svg" alt="Box Ressort" width="200" height="190" style="max-height:170px"></figure>
+          <figure class="tile t-sab"><img src="../assets/img/box-zigzag.svg" alt="Box Zigzag" width="200" height="190" style="max-height:170px"></figure>
+          <figure class="tile t-sab"><img src="../assets/img/box-timoun.svg" alt="Box Timoun" width="200" height="190" style="max-height:170px"></figure>
+        </div>
+        <h3>Dans chaque box</h3>
+        <ul class="do-list">
+          <li>Une <b>fiche routine</b> recto verso : les étapes du mois, illustrées avec le nuancier.</li>
+          <li>Une <b>carte « Ton avis »</b> avec QR code pour noter chaque produit (ça nourrit la box suivante).</li>
+          <li>Un <b>papier de soie</b> crème et un autocollant pastille pour fermer.</li>
+        </ul>
+        <p class="callout"><b>Conseil fournisseur :</b> boîtes postales 1 couleur (Pantone proche de la couleur de la box) avec une bande madras imprimée ou en masking tape personnalisé. C'est moins cher qu'une impression en quadrichromie complète, et suffisant au lancement.</p>
+      </section>
+
+      <!-- 09 -->
+      <section class="ch" id="photo">
+        <h2>Photographie</h2>
+        <p class="intro">K-hair n'a pas encore de photos : c'est le prochain chantier. Voici la direction pour le premier shooting.</p>
+        <div class="two">
+          <div>
+            <h3 style="margin-top:0">L'esprit</h3>
+            <ul class="do-list">
+              <li>De vraies Martiniquaises, de vraies textures, du 3B au 4C, de 6 à 60 ans.</li>
+              <li>Lumière naturelle, chaude, de fin de journée. Ombres douces.</li>
+              <li>Des lieux d'ici : véranda de case créole, marché, bord de mer, cuisine familiale.</li>
+              <li>Des gestes de routine : démêler, appliquer, tresser, entre mère et fille.</li>
+              <li>Des fonds koko, sable ou bois, qui laissent parler les couleurs des box.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-top:0">On évite</h3>
+            <ul class="do-list no">
+              <li>Les photos de banque d'images, les cheveux lissés par la retouche.</li>
+              <li>Les clichés de carte postale (cocotier, coucher de soleil en fond).</li>
+              <li>Les avant/après qui promettent un résultat qu'on ne peut pas garantir.</li>
+              <li>Les filtres froids ou très saturés.</li>
+            </ul>
+          </div>
+        </div>
+        <h3>Liste de prises pour le shooting de lancement</h3>
+        <ul class="do-list">
+          <li>Portrait de chaque texture (3B, 3C, 4A, 4B, 4C), cadré épaules, fond koko : visuels des box.</li>
+          <li>Mains qui ouvrent une box, vue de dessus : boutique et réseaux.</li>
+          <li>Une mère et sa fille, routine Timoun : page enfants.</li>
+          <li>Produits d'une box posés à plat, lumière rasante : fiche produit.</li>
+          <li>Détails macro de boucles : fonds de stories.</li>
+        </ul>
+      </section>
+
+      <!-- 10 -->
+      <section class="ch" id="voix">
+        <h2>Ton de voix</h2>
+        <p class="intro">On parle comme la grande cousine qui s'y connaît : on tutoie, on va droit au but, on explique sans jargon, et le créole vient naturellement, par touches.</p>
+        <div class="voice">
+          <div class="yes"><h3 class="vh">On dit</h3>
+            <p>« Tes boucles ont leur climat. Ta routine aussi. »</p>
+            <p>« Porosité forte : tes cheveux boivent tout. On scelle avec un beurre. »</p>
+            <p>« Pas sûre de ton type ? Pas grave, on affine ensemble. »</p>
+            <p>« Mèsi ! Ta place est réservée. »</p>
+          </div>
+          <div class="no"><h3 class="vh">On ne dit pas</h3>
+            <p>« Dompte enfin tes cheveux rebelles ! »</p>
+            <p>« Formule révolutionnaire aux actifs brevetés. »</p>
+            <p>« Cheveux difficiles », « crépus à problèmes ».</p>
+            <p>« Dernière chance ! Offre limitée ! »</p>
+          </div>
+        </div>
+        <h3>Règles</h3>
+        <ul class="do-list">
+          <li>Tutoiement partout, sauf documents légaux.</li>
+          <li>Phrases courtes. Un conseil = une action concrète.</li>
+          <li>On parle de la boucle comme d'une richesse, jamais comme d'un défaut à corriger.</li>
+          <li>Le créole : un mot ou une expression par message, pas plus, et toujours compréhensible dans le contexte.</li>
+          <li>Pas de promesse de résultat médical ou chiffré (pousse, chute) sans preuve.</li>
+        </ul>
+        <h3>Petit lexique</h3>
+        <div class="lexique">
+          <div><b>Chivé</b><span>Cheveux</span></div>
+          <div><b>Boukl</b><span>Boucle</span></div>
+          <div><b>Timoun</b><span>Enfant(s)</span></div>
+          <div><b>Mèsi</b><span>Merci</span></div>
+          <div><b>Bonjou</b><span>Bonjour</span></div>
+          <div><b>Rityèl</b><span>Rituel</span></div>
+        </div>
+        <p class="mute" style="font-size:var(--t-sm);margin-top:1rem">Orthographe à faire valider par une personne créolophone (graphie GEREC).</p>
+      </section>
+
+      <!-- 11 -->
+      <section class="ch" id="social">
+        <h2>Réseaux sociaux</h2>
+        <p class="intro">Instagram et TikTok pour se faire découvrir, WhatsApp pour se faire recommander. Les modèles ci-dessous sont prêts à publier pour la phase liste d'attente.</p>
+        <div class="social">
+          <figure><img src="../assets/visuels/post-teaser.png" alt="Publication teaser" loading="lazy" width="1080" height="1080"><figcaption>Teaser · 1080 × 1080</figcaption></figure>
+          <figure><img src="../assets/visuels/post-nuancier.png" alt="Publication nuancier" loading="lazy" width="1080" height="1080"><figcaption>Quelle est ta boucle ? · engagement</figcaption></figure>
+          <figure><img src="../assets/visuels/post-box.png" alt="Publication les 4 box" loading="lazy" width="1080" height="1080"><figcaption>Les 4 box</figcaption></figure>
+          <figure><img src="../assets/visuels/post-climat.png" alt="Publication climat" loading="lazy" width="1080" height="1350"><figcaption>Pensée ici · 1080 × 1350</figcaption></figure>
+          <figure><img src="../assets/visuels/story-liste-attente.png" alt="Story liste d'attente" loading="lazy" width="1080" height="1920"><figcaption>Story · 1080 × 1920</figcaption></figure>
+          <figure><img src="../assets/visuels/profil-instagram.png" alt="Photo de profil" loading="lazy" width="1080" height="1080"><figcaption>Photo de profil</figcaption></figure>
+        </div>
+        <h3>Bio Instagram proposée</h3>
+        <p style="background:#FFFBF5;border:1.5px solid var(--line);border-radius:var(--r);padding:1.1rem 1.25rem;max-width:44ch">K-hair · La box faite pour tes boucles<br>Soins 3B → 4C pensés pour le climat des Antilles<br>Livrée en Martinique · bientôt<br>Liste d'attente ↓</p>
+        <p class="mute" style="font-size:var(--t-sm)">Les modèles sont modifiables dans <code>marque/modeles/</code> puis ré-exportés avec <code>node outils/exporter-visuels.js</code>.</p>
+      </section>
+
+      <!-- 12 -->
+      <section class="ch" id="fichiers">
+        <h2>Fichiers</h2>
+        <p class="intro">Le SVG pour le web et l'impression (vectoriel, s'agrandit à l'infini), le PNG pour les réseaux et les outils comme Canva.</p>
+        <ul class="dl">
+          <li><a href="../assets/logo/khair-logo.svg" download>Logo principal <span>SVG</span></a></li>
+          <li><a href="../assets/visuels/khair-logo.png" download>Logo principal <span>PNG 1600 px</span></a></li>
+          <li><a href="../assets/logo/khair-logo-blanc.svg" download>Logo fond sombre <span>SVG</span></a></li>
+          <li><a href="../assets/visuels/khair-logo-blanc.png" download>Logo fond sombre <span>PNG</span></a></li>
+          <li><a href="../assets/logo/khair-logo-empile.svg" download>Logo empilé <span>SVG</span></a></li>
+          <li><a href="../assets/visuels/khair-logo-empile.png" download>Logo empilé <span>PNG</span></a></li>
+          <li><a href="../assets/logo/khair-pastille.svg" download>Pastille <span>SVG</span></a></li>
+          <li><a href="../assets/visuels/khair-pastille.png" download>Pastille <span>PNG 1024 px</span></a></li>
+          <li><a href="../assets/logo/khair-symbole.svg" download>Symbole seul <span>SVG</span></a></li>
+          <li><a href="../assets/img/madras.svg" download>Motif madras <span>SVG</span></a></li>
+          <li><a href="../assets/img/nuancier-boucles.svg" download>Nuancier des boucles <span>SVG</span></a></li>
+          <li><a href="../assets/fonts/gloock.woff2" download>Police Gloock <span>WOFF2</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</main>
+<!--FOOTER:start--><footer class="site-foot">
+  <div class="ribbon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-brand"><img src="../assets/logo/khair-logo-blanc.svg" alt="K-hair" width="220" height="44"><p>La box des cheveux texturés, pensée en Martinique pour le climat des Antilles.</p></div>
+    <div><p class="foot-h">La box</p><ul><li><a href="../box/">Les 4 box</a></li><li><a href="../diagnostic/">Diagnostic</a></li><li><a href="../abonnement/">S'abonner</a></li></ul></div>
+    <div><p class="foot-h">Aide</p><ul><li><a href="../faq/">Questions fréquentes</a></li><li><a href="../faq/#livraison">Livraison</a></li><li><a href="../faq/#abonnement">Gérer mon abonnement</a></li></ul></div>
+    <div><p class="foot-h">K-hair</p><ul><li><a href="../liste-attente/">Liste d'attente</a></li><li><a href="../marque/">Charte de marque</a></li><li><a href="../mentions-legales/">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base"><span>© 2026 K-hair · Martinique</span><span>Fait avec soin, pour nos chivé.</span></div>
+</footer><!--FOOTER:end-->
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+(function(){
+  const C=[
+    ['Koko','Crème coco','#F6EEE2','246 238 226','0 3 8 4','Fond principal'],
+    ['Kako','Cacao','#2B1810','43 24 16','0 44 63 83','Texte, sections sombres'],
+    ['Sab','Sable','#EADBC4','234 219 196','0 6 16 8','Surfaces secondaires'],
+    ['Safran','Or du madras','#E3A21A','227 162 26','0 29 89 11','Pastille, box Boukl'],
+    ['Wouj','Rouge madras','#B3261E','179 38 30','0 79 83 30','Accent, box Ressort'],
+    ['Kann','Vert canne','#2F5D3A','47 93 58','49 0 38 64','Box Zigzag, validation'],
+    ['Koral','Corail','#E07A5F','224 122 95','0 46 58 12','Box Timoun'],
+  ];
+  document.getElementById('swatches').innerHTML=C.map(([n,s,h,rgb,cmyk,u])=>`<div class="sw"><i style="--c:${h}${n==='Koko'?';box-shadow:inset 0 -1px 0 var(--line)':''}"></i><div><b>${n}</b><span>${s} · <em>${u}</em></span><span>HEX ${h}</span><span>RVB ${rgb}</span><span>CMJN ${cmyk}</span><button type="button" data-hex="${h}">Copier ${h}</button></div></div>`).join('');
+  document.getElementById('swatches').addEventListener('click',async e=>{const b=e.target.closest('button[data-hex]'); if(!b) return; try{await navigator.clipboard.writeText(b.dataset.hex); window.KH.toast(b.dataset.hex+' copié')}catch(err){window.KH.toast('Copie impossible, sélectionne le code à la main')}});
+})();
+</script>
+</body>
+</html>
