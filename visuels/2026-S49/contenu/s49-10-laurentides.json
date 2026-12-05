@@ -1,0 +1,66 @@
+{
+ "id": "s49-10-laurentides",
+ "titre": "Fiche région : Laurentides",
+ "format": "post",
+ "pilier": "Région · Laurentides — tutoiement",
+ "slides": [
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Fiche région · Laurentides",
+   "titre": "Entreprendre dans les Laurentides : par où commencer ?",
+   "sous_titre": "Le marché, les organismes, les premiers gestes."
+  },
+  {
+   "gabarit": "chiffre",
+   "centre": true,
+   "surtitre": "Le marché du travail",
+   "avant": "Taux de chômage dans les Laurentides en 2024",
+   "chiffre": "3,8 %",
+   "texte": "contre 5,3 % pour l'ensemble du Québec.",
+   "suite": "En 2025, c'est encore le taux le plus bas des régions du grand Montréal.",
+   "source": "Sources : ministère de l'Économie, portrait régional ; Services Québec, bulletin régional 2025."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "L'atout de la région",
+   "titre": "Entre la ville et la nature.",
+   "taille": "l",
+   "sous_titre": "Aux portes de Montréal, des visiteurs l'hiver comme l'été, et des entreprises qui cherchent du monde."
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Les organismes clés",
+   "titre": "Qui t'accompagne dans les Laurentides",
+   "items": [
+    {
+     "nom": "La SADC des Laurentides",
+     "texte": "La Société d'aide au développement des collectivités de la région."
+    },
+    {
+     "nom": "Laurentides International",
+     "texte": "Pour les entreprises qui veulent vendre hors du Québec."
+    },
+    {
+     "nom": "Le développement économique de ta MRC",
+     "texte": "La MRC (municipalité régionale de comté) : conseils et fonds local."
+    },
+    {
+     "nom": "Affaires Québec",
+     "texte": "On structure ton projet, on monte le financement et on t'ouvre le réseau."
+    }
+   ],
+   "source": "Sources : SADC et CAE ; Développement économique Canada ; gouvernement du Québec."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Ton projet dans les Laurentides",
+   "titre": "Prêt à démarrer dans les Laurentides ?<br>Contacte-nous.",
+   "taille": "m",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Affaires Québec : structurer, financer, démontrer."
+  }
+ ]
+}

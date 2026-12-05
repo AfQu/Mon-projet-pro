@@ -1,0 +1,11 @@
+[
+ {"type": "machine", "duree": 5.5, "surtitre": "CONCEPT À IMPORTER", "texte": "Une heure à attendre ta lessive ?", "reponse": "En Belgique, on en a fait un café."},
+ {"type": "picto", "duree": 4.8, "transition": "glisse", "icone": "laveuse", "surtitre": "LE CONCEPT · GAND, BELGIQUE", "titre": "La laverie-café", "texte": "Tu laves ton linge, tu prends un café, tu travailles ou tu discutes."},
+ {"type": "picto", "duree": 4.6, "transition": "coupe", "icone": "tasse", "surtitre": "LE CONCEPT", "titre": "Un lieu de quartier", "texte": "Les machines d'un côté, le comptoir et les tables de l'autre."},
+ {"type": "liste", "duree": 8, "transition": "volet", "titre": "Pourquoi ça marche", "rythme": 1.4, "items": ["Des clients qui reviennent chaque\u00a0semaine", "Deux revenus : la lessive et le café", "L'attente devient un bon moment", "Le concept s'est étendu à d'autres villes belges"]},
+ {"type": "picto", "duree": 6, "transition": "fondu", "icone": "document", "surtitre": "POUR LE QUÉBEC", "titre": "À vérifier avant d'ouvrir", "taille": 92, "texte": "Le permis du MAPAQ (ministère de l'Agriculture, des Pêcheries et de l'Alimentation) et le zonage de ta ville."},
+ {"type": "machine", "duree": 5, "transition": "coupe", "taille": 96, "texte": "Voilà ce que je veux que tu retiennes :", "reponse": "une attente peut devenir un service."},
+ {"type": "titre", "duree": 4, "transition": "cercle", "lignes": ["Et toi,", "tu ferais quoi ?"], "sous": ["Envoie ça à quelqu'un", "qui cherche une idée d'affaires."]},
+ {"type": "titre", "duree": 3.5, "transition": "coupe", "lignes": ["Tu veux le lancer ?"], "sous": ["Affaires Québec t'accompagne.", "affairesquebec.ca"]},
+ {"type": "logo", "duree": 2.5, "transition": "fondu", "accroche": "ON T'ACCOMPAGNE"}
+]

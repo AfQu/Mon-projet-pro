@@ -1,0 +1,73 @@
+{
+ "titre": "Reel vidéo « Fiche région : Laurentides »",
+ "plans": [
+  {
+   "clip": "visuels/2026-S49/clips/m3358.mp4",
+   "source": "Mixkit 3358",
+   "debut": 0.5,
+   "duree": 3.6,
+   "style": "accroche",
+   "voile": 1.8,
+   "texte": "Imagine la scène :\n*tes clients à une heure de Montréal.*"
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m3317.mp4",
+   "source": "Mixkit 3317",
+   "debut": 2.0,
+   "duree": 3.2,
+   "style": "fiche",
+   "transition": "slideleft",
+   "etiquette": "Fiche région",
+   "texte": "Les *Laurentides*"
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m3323.mp4",
+   "source": "Mixkit 3323",
+   "debut": 1.0,
+   "duree": 3.6,
+   "style": "fiche",
+   "transition": "slideup",
+   "etiquette": "Chômage en 2024",
+   "texte": "*3,8 %*, contre 5,3 % au Québec"
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m3351.mp4",
+   "source": "Mixkit 3351",
+   "debut": 3.0,
+   "duree": 3.4,
+   "style": "soustitre",
+   "transition": "wipeleft",
+   "texte": "Des visiteurs *l'hiver comme l'été*, et des entreprises qui cherchent du monde."
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m4742.mp4",
+   "source": "Mixkit 4742",
+   "debut": 1.0,
+   "duree": 3.4,
+   "style": "soustitre",
+   "transition": "fade",
+   "texte": "Ton commerce peut en profiter. *Encore faut-il le bon réseau.*"
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m3358.mp4",
+   "source": "Mixkit 3358",
+   "debut": 3.0,
+   "duree": 4.2,
+   "style": "accroche",
+   "transition": "circleopen",
+   "voile": 2.6,
+   "texte": "Qui appeler ?\n*SADC des Laurentides*\n*Laurentides International*\n*Affaires Québec*"
+  },
+  {
+   "clip": "visuels/2026-S49/clips/m3352.mp4",
+   "source": "Mixkit 3352",
+   "debut": 2.0,
+   "duree": 3.6,
+   "style": "accroche",
+   "transition": "slideleft",
+   "voile": 2.6,
+   "texte": "Et toi, tu ferais quoi ?\n*Dis-le-moi en commentaire.*"
+  }
+ ],
+ "outro": "visuels/outils/exemples/outro-video.json"
+}

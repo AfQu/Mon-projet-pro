@@ -20,7 +20,7 @@ Formes ajoutées pour varier : "compteur" (chiffre qui défile), "liste" (cases 
              {"type": "mythe", "mythe": "…", "realite": "…"}
   "messages" : conversation façon messagerie (style du Reel « problématique ») :
              {"type": "messages", "contact": "Ta banque", "messages": [{"de": "moi", "texte": "…"}, {"de": "eux", "texte": "…"}]}
-  "picto" : icône or tracée trait par trait (camion, carte, village, route, immeuble, feuille, document, recyclage, pave, flocon, cintre, boutique, sac, boite, tablette), puis surtitre, titre et texte.
+  "picto" : icône or tracée trait par trait (camion, carte, village, route, immeuble, feuille, document, recyclage, pave, flocon, cintre, boutique, sac, boite, tablette, laveuse, tasse), puis surtitre, titre et texte.
              {"type": "picto", "icone": "camion", "surtitre": "LE CONCEPT", "titre": "…", "texte": "…"}
 Transitions (clé "transition" de la scène qui arrive) : volet (défaut), fondu, glisse, cercle, coupe. Musique : musique.py (synthétisée, libre de droits).
 Dépendances : Pillow, ffmpeg. Toujours contrôler quelques images clés avant de livrer.
@@ -358,6 +358,20 @@ PICTOS = {
         ([(80, 60), (320, 60), (320, 360), (80, 360), (80, 60)], False),
         ([(200, 60), (200, 360)], False),
         ([(80, 135), (320, 135)], False), ([(80, 210), (320, 210)], False), ([(80, 285), (320, 285)], False),
+    ],
+    "laveuse": [
+        ([(80, 40), (320, 40), (320, 370), (80, 370), (80, 40)], False),
+        ([(80, 110), (320, 110)], False),
+        ([(132.0, 75.0), (130.8, 80.2), (127.5, 84.4), (122.7, 86.7), (117.3, 86.7), (112.5, 84.4), (109.2, 80.2), (108.0, 75.0), (109.2, 69.8), (112.5, 65.6), (117.3, 63.3), (122.7, 63.3), (127.5, 65.6), (130.8, 69.8), (132.0, 75.0)], False), ([(220, 75), (290, 75)], False),
+        ([(295.0, 240.0), (292.6, 261.1), (285.6, 281.2), (274.3, 299.2), (259.2, 314.3), (241.2, 325.6), (221.1, 332.6), (200.0, 335.0), (178.9, 332.6), (158.8, 325.6), (140.8, 314.3), (125.7, 299.2), (114.4, 281.2), (107.4, 261.1), (105.0, 240.0), (107.4, 218.9), (114.4, 198.8), (125.7, 180.8), (140.8, 165.7), (158.8, 154.4), (178.9, 147.4), (200.0, 145.0), (221.1, 147.4), (241.2, 154.4), (259.2, 165.7), (274.3, 180.8), (285.6, 198.8), (292.6, 218.9), (295.0, 240.0)], False), ([(262.0, 240.0), (260.4, 253.8), (255.9, 266.9), (248.5, 278.7), (238.7, 288.5), (226.9, 295.9), (213.8, 300.4), (200.0, 302.0), (186.2, 300.4), (173.1, 295.9), (161.3, 288.5), (151.5, 278.7), (144.1, 266.9), (139.6, 253.8), (138.0, 240.0), (139.6, 226.2), (144.1, 213.1), (151.5, 201.3), (161.3, 191.5), (173.1, 184.1), (186.2, 179.6), (200.0, 178.0), (213.8, 179.6), (226.9, 184.1), (238.7, 191.5), (248.5, 201.3), (255.9, 213.1), (260.4, 226.2), (262.0, 240.0)], False),
+        ([(160, 255), (180, 238), (200, 255), (220, 238), (240, 255)], False),
+    ],
+    "tasse": [
+        ([(90, 150), (290, 150), (270, 340), (110, 340), (90, 150)], False),
+        ([(290, 190), (330, 190), (340, 215), (330, 255), (280, 270)], False),
+        ([(60, 370), (340, 370)], False),
+        ([(150, 120), (140, 95), (155, 70), (145, 45)], False), ([(200, 120), (190, 95), (205, 70), (195, 45)], False),
+        ([(250, 120), (240, 95), (255, 70), (245, 45)], False),
     ],
 }
 
