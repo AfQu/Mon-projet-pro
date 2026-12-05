@@ -225,6 +225,34 @@ h2{font-size:clamp(30px,3.6vw,46px);letter-spacing:0.005em;line-height:1.02}
 .copy-btn:hover{background:var(--marigold-deep)}
 .copy-btn:active{transform:scale(.95)}
 
+.contact .wrap{align-items:flex-start}
+.contact-direct{display:flex;flex-direction:column;gap:6px;margin-top:28px;font-size:16px}
+.contact-direct a{color:var(--cream);font-weight:600;text-decoration:underline;text-decoration-color:var(--marigold);text-underline-offset:4px}
+.contact-direct a:hover{color:var(--marigold)}
+.lead-form{flex:0 1 440px;width:100%;background:var(--cream);color:var(--green);border-radius:var(--radius-card);padding:28px;display:grid;gap:14px;box-shadow:0 24px 60px rgba(0,0,0,0.25)}
+.lead-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px;color:var(--green)}
+.lead-form label small{font-weight:400;color:var(--ink-muted)}
+.lead-form input,.lead-form select{width:100%;font:inherit;font-size:16px;color:var(--green);background:var(--white);border:1px solid var(--line);border-radius:2px;padding:12px 14px;min-height:48px}
+.lead-form input:focus,.lead-form select:focus{outline:2px solid var(--marigold);outline-offset:1px;border-color:var(--marigold)}
+.lead-form button{width:100%;border:none;cursor:pointer}
+.lead-form button:disabled{opacity:.6;cursor:wait}
+.lead-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lead-form .form-status{font-size:14.5px;min-height:1.2em;margin:0}
+.lead-form .form-status.ok{color:#1F6B45;font-weight:600}
+.lead-form .form-status.err{color:#B3261E;font-weight:600}
+.lead-form .form-note{font-size:12.5px;color:var(--ink-muted);margin:0}
+.lead-form .form-note a{color:var(--green)}
+@media(max-width:520px){.lead-form{padding:20px}.lead-form .row2{grid-template-columns:1fr}}
+.cookie-consent{position:fixed;left:0;right:0;bottom:0;z-index:600;background:var(--green-deep);border-top:1px solid var(--line-deep);padding:18px 20px;color:var(--ink-on-green)}
+.cookie-consent[hidden]{display:none}
+.cc-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cc-inner p{font-size:13.5px;line-height:1.55;max-width:640px;margin:0}
+.cc-actions{display:flex;gap:10px}
+.cc-btn{padding:10px 18px;border-radius:2px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.cc-yes{background:var(--marigold);color:var(--white);border:1px solid var(--marigold)}
+.cc-no{background:transparent;color:var(--cream);border:1px solid var(--line-deep)}
+
 /* ---------- Footer ---------- */
 footer{background:var(--green-deep);color:#7C9185;font-size:13.5px;border-top:1px solid var(--line-deep)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:24px}
@@ -262,6 +290,7 @@ footer a:hover{color:var(--cream)}
   *{animation-duration:0.01ms!important;transition-duration:0.01ms!important}
 }
 </style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -463,25 +492,46 @@ footer a:hover{color:var(--cream)}
   <div class="wrap">
     <div class="contact-copy reveal">
       <h2>Voyez votre entreprise en publication avant de payer quoi que ce soit.</h2>
-      <p>Envoyez-nous le nom de votre page : on prépare 3 publications pour vous, gratuitement et sans engagement.</p>
+      <p>Laissez-nous le nom de votre page : on prépare 3 publications pour vous, gratuitement et sans engagement. On vous les envoie par texto sous 72 h.</p>
+      <p class="contact-direct">
+        <span>Vous préférez texter ? <a href="sms:+15819062102" data-track="Contact">581 906-2102</a></span>
+        <span>Par courriel : <a href="mailto:renald.rabathaly@affairesquebec.ca?subject=Vitrine%20Pro%20%E2%80%94%203%20exemples%20gratuits" data-track="Contact">renald.rabathaly@affairesquebec.ca</a></span>
+      </p>
     </div>
-    <div class="contact-actions reveal">
-      <a href="mailto:contact@vitrinepro.example" class="btn btn-marigold">Écrire à contact@vitrinepro.example</a>
-      <span class="btn btn-outline-light" aria-disabled="true" style="opacity:.55;pointer-events:none">Texter (numéro à venir)</span>
-      <p class="contact-note">Coordonnées provisoires — à remplacer par les vraies avant mise en ligne.</p>
-    </div>
+    <form class="lead-form reveal" id="leadForm" method="POST" action="https://c08289b3.sibforms.com/serve/MUIFAMiXP6qMkRapKIaKp4Uqy-F97iMKKuqgCWZdGya_ExqCHu9RUFV6YUSxXVMNgnKfQPJWzNV92coMGn3qwb25Ce4iU8TkaD_IRdo4M1qfS3LPXw84zn8BWrOAs6STZoO_Zse266VWfXCwj4QN9jHvBrKNwkSYaAO6hG5rPVnSX1wpRDq0fejhsgl9eGWUZWkD_3Ps9NmGs0AIVQ==" novalidate>
+      <div class="row2">
+        <div><label for="lf-nom">Votre nom</label><input id="lf-nom" name="nom" autocomplete="name" maxlength="200" required></div>
+        <div><label for="lf-ent">Entreprise</label><input id="lf-ent" name="entreprise" autocomplete="organization" maxlength="200" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="lf-tel">Cellulaire <small>(pour les textos)</small></label><input id="lf-tel" name="telephone" type="tel" autocomplete="tel" placeholder="514 555-0123" required></div>
+        <div><label for="lf-email">Courriel</label><input id="lf-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div><label for="lf-page">Votre page Instagram ou Facebook <small>(facultatif)</small></label><input id="lf-page" name="page" maxlength="200" placeholder="@monresto ou lien de la page"></div>
+      <div><label for="lf-type">Type d'entreprise</label>
+        <select id="lf-type" name="type" required>
+          <option value="">Choisir…</option>
+          <option>Restaurant ou café</option><option>Boutique</option><option>Salon de coiffure ou d'esthétique</option><option>Artisan ou métier</option><option>Coach ou travailleur autonome</option><option>Autre</option>
+        </select>
+      </div>
+      <input type="text" name="email_address_check" value="" class="lead-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAEx-yTN2Vj4r2-dn" data-theme="light" data-callback="vpTurnstileOk" data-expired-callback="vpTurnstileExpired" data-error-callback="vpTurnstileOk"></div>
+      <button type="submit" class="btn btn-marigold" disabled>Recevoir mes 3 exemples gratuits</button>
+      <p class="form-status" id="leadFormStatus" role="status" aria-live="polite"></p>
+      <p class="form-note">Vos coordonnées servent uniquement à vous envoyer vos exemples. Elles sont enregistrées dans nos outils de gestion des contacts (Brevo et Notion) et ne sont jamais revendues.</p>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <span>Vitrine Pro, une marque d'<a href="https://affairesquebec.ca">Affaires Québec</a></span>
-    <span>Prix en dollars canadiens, taxes en sus · <a href="#accueil">Mentions légales</a></span>
+    <span>Prix en dollars canadiens, taxes en sus · <a href="#" id="manageCookies">Cookies</a></span>
   </div>
 </footer>
 
 <div class="sticky-cta" id="stickyCta">
-  <a href="sms:" class="sticky-cta-btn">Texte-nous pour 3 exemples gratuits</a>
+  <a href="sms:+15819062102?&amp;body=Bonjour%20Vitrine%20Pro%2C%20je%20veux%20mes%203%20exemples%20gratuits.%20Mon%20entreprise%20%3A%20" class="sticky-cta-btn" data-track="Contact">Texte-nous pour 3 exemples gratuits</a>
 </div>
 
 <script>
@@ -583,6 +633,83 @@ footer a:hover{color:var(--cream)}
     entries.forEach(e=>bar.classList.toggle('hide',e.isIntersecting));
   },{threshold:0.01});
   io.observe(contact);
+})();
+</script>
+<div id="cookieConsent" class="cookie-consent" hidden>
+  <div class="cc-inner">
+    <p>Nous aimerions utiliser un cookie de mesure (Meta Pixel) pour savoir quelles publicités vous ont amené ici. Rien d'obligatoire : la page fonctionne pareil si vous refusez.</p>
+    <div class="cc-actions"><button type="button" class="cc-btn cc-no" id="cookieRefuse">Refuser</button><button type="button" class="cc-btn cc-yes" id="cookieAccept">Accepter</button></div>
+  </div>
+</div>
+<script>
+// Meta Pixel (même compte et même choix de cookies que affairesquebec.ca) : chargé
+// seulement après consentement (Loi 25).
+function vpLoadPixel(){
+  if(window._aqPixelLoaded)return;window._aqPixelLoaded=true;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1939801970512131');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Vitrine Pro'});
+}
+function vpTrack(ev){try{if(localStorage.getItem('aq_cookie_consent')==='accepted'&&typeof fbq==='function')fbq('track',ev,{content_name:'Vitrine Pro'})}catch(e){}}
+(function(){
+  var KEY='aq_cookie_consent',banner=document.getElementById('cookieConsent'),saved=null;
+  try{saved=localStorage.getItem(KEY)}catch(e){}
+  if(saved==='accepted')vpLoadPixel();else if(!saved)banner.hidden=false;
+  function choose(c){try{localStorage.setItem(KEY,c)}catch(e){}if(c==='accepted')vpLoadPixel();banner.hidden=true}
+  document.getElementById('cookieAccept').onclick=function(){choose('accepted')};
+  document.getElementById('cookieRefuse').onclick=function(){choose('refused')};
+  document.getElementById('manageCookies').onclick=function(e){e.preventDefault();banner.hidden=false};
+  document.querySelectorAll('[data-track]').forEach(function(a){a.addEventListener('click',function(){vpTrack(a.dataset.track)})});
+})();
+
+// Formulaire : envoie la demande à n8n (fiche Notion + alerte Telegram) et dans Brevo
+// (même liste que le formulaire de diagnostic d'affairesquebec.ca, filet de sécurité). Le sujet « Vitrine Pro » et la source de la pub (utm_*) sont
+// ajoutés pour retrouver les demandes venant des publicités.
+function vpTurnstileOk(){var b=document.querySelector('#leadForm button');if(b)b.disabled=false}
+function vpTurnstileExpired(){var b=document.querySelector('#leadForm button');if(b)b.disabled=true}
+setTimeout(function(){if(typeof turnstile==='undefined')vpTurnstileOk()},4000);
+(function(){
+  var form=document.getElementById('leadForm');if(!form)return;
+  var statusEl=document.getElementById('leadFormStatus'),btn=form.querySelector('button');
+  var q=new URLSearchParams(location.search),src=['utm_source','utm_campaign','utm_content'].map(function(k){return q.get(k)}).filter(Boolean).join(' / ');
+  try{if(src)sessionStorage.setItem('vp_src',src);else src=sessionStorage.getItem('vp_src')||''}catch(e){}
+  function setStatus(m,c){statusEl.textContent=m;statusEl.className='form-status'+(c?' '+c:'')}
+  function splitPhone(raw){var t=(raw||'').trim(),d=t.replace(/\D/g,'');
+    if(t.charAt(0)==='+'||d.indexOf('00')===0){if(d.indexOf('00')===0)d=d.slice(2);if(d.charAt(0)==='1'&&d.length===11)return{code:'+1',number:d.slice(1)};if(d.length>=8)return{code:'+'+d.slice(0,2),number:d.slice(2)};return null}
+    if(d.length===11&&d.charAt(0)==='1')d=d.slice(1);return d.length===10?{code:'+1',number:d}:null}
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){form.reportValidity();return}
+    var phone=splitPhone(form.telephone.value);
+    if(!phone){setStatus('Vérifiez votre numéro : 10 chiffres, par exemple 514 555-0123.','err');form.telephone.focus();return}
+    var fd=new FormData();
+    fd.append('NOM',form.nom.value.trim());
+    fd.append('SMS__COUNTRY_CODE',phone.code);fd.append('SMS',phone.number);
+    fd.append('EMAIL',form.email.value.trim());
+    fd.append('COMPANY:name',form.entreprise.value.trim());
+    fd.append('LINKEDIN','Vitrine Pro — 3 exemples gratuits');
+    fd.append('JOB_TITLE',('Type : '+form.type.value+' | Page : '+(form.page.value.trim()||'—')+' | Source : '+(src||'direct')).slice(0,500));
+    fd.append('email_address_check',form.email_address_check.value);
+    fd.append('locale','fr');
+    btn.disabled=true;setStatus('Envoi en cours…','');
+    // Copie vers n8n → base Notion « Vitrine Pro — Prospects » + alerte Telegram.
+    var n8=new FormData();
+    ['nom','entreprise','telephone','email','page','type','email_address_check'].forEach(function(k){n8.append(k,form[k].value.trim())});
+    n8.append('source',src||'direct');
+    try{fetch('https://n8n.srv1057446.hstgr.cloud/webhook/vitrine-pro-lead',{method:'POST',body:n8,mode:'no-cors',keepalive:true}).catch(function(){})}catch(e){}
+    var refused=false;
+    try{var ctrl=new AbortController(),t=setTimeout(function(){ctrl.abort()},8000);
+      var res=await fetch(form.action+'?isAjax=1',{method:'POST',body:fd,signal:ctrl.signal});clearTimeout(t);
+      var j=await res.json().catch(function(){return null});refused=!!(j&&j.success===false);
+    }catch(err){
+      var fr=document.getElementById('vpFrame');if(!fr){fr=document.createElement('iframe');fr.id=fr.name='vpFrame';fr.hidden=true;document.body.appendChild(fr)}
+      var f=document.createElement('form');f.method='POST';f.action=form.action;f.target='vpFrame';f.hidden=true;
+      fd.forEach(function(v,k){var i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;f.appendChild(i)});
+      document.body.appendChild(f);f.submit();f.remove();
+    }
+    if(refused){setStatus("Votre demande n'a pas été acceptée : vérifiez votre courriel et votre numéro, puis réessayez.",'err');btn.disabled=false;return}
+    setStatus('Merci ! On prépare vos 3 exemples et on vous texte sous 72 h.','ok');
+    vpTrack('Lead');form.reset();btn.disabled=false;
+  });
 })();
 </script>
 </body>
