@@ -52,3 +52,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-05 | AQ Croissance (session visuels) | Production | Fait | Lot semaine du 7 déc. | Rattrapage de la routine du 3 déc. : carrousel Laurentides (lun. 7), Reel problématique « crédit » (mar. 8), Reel concept laverie-café (mer. 9), Reel vidéo Laurentides (jeu. 10), tous à 18 h 30. Programme : visuels/semaines/2026-12-07/programme.json
 2026-12-06 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Valider son concept de projet au Québec : 6 façons de tester » (IG-reel:18119119133115574)
 2026-12-07 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 73 publications (35 IG + 38 FB) ; fichier aq/stats/2026-12-07.csv
+2026-12-07 | AQ Croissance | Publication | Fait | Région | Carrousel « Entreprendre dans les Laurentides : par où commencer ? » (IG:17970626808248458)
