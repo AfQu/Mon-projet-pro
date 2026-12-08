@@ -53,3 +53,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-06 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Valider son concept de projet au Québec : 6 façons de tester » (IG-reel:18119119133115574)
 2026-12-07 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 73 publications (35 IG + 38 FB) ; fichier aq/stats/2026-12-07.csv
 2026-12-07 | AQ Croissance | Publication | Fait | Région | Carrousel « Entreprendre dans les Laurentides : par où commencer ? » (IG:17970626808248458)
+2026-12-08 | AQ Croissance | Publication | Fait | Autre | Reel « Pas d'historique de crédit au Canada » (problématique, style conversation) (IG-reel:18115784864179784)
