@@ -1,0 +1,55 @@
+{
+  "semaine": "2026-12-14",
+  "fuseau": "America/Montreal",
+  "publications": [
+    {
+      "date": "2026-12-14",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Entreprendre en Montérégie : par où commencer ? »",
+      "fichiers": [
+        "visuels/semaines/2026-12-07/region/01.png",
+        "visuels/semaines/2026-12-07/region/02.png",
+        "visuels/semaines/2026-12-07/region/03.png",
+        "visuels/semaines/2026-12-07/region/04.png",
+        "visuels/semaines/2026-12-07/region/05.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-07/region/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-15",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Aucun réseau en arrivant » (problématique, style conversation)",
+      "fichiers": [
+        "visuels/semaines/2026-12-07/probleme/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-07/probleme/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-16",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel vidéo « Entreprendre en Montérégie »",
+      "fichiers": [
+        "visuels/semaines/2026-12-07/region/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-07/region/legendes.md",
+      "statut": "à publier"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "s50-01-fournisseur-diversite",
+ "titre": "Devenir fournisseur certifié « diversité »",
+ "format": "post",
+ "pilier": "Valeur ajoutée · accès au marché — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Accès au marché",
+   "titre": "Vendre aux grandes entreprises : la certification « diversité »",
+   "sous_titre": "Ce qu'elle exige, qui la délivre, par où commencer."},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Le principe",
+   "titre": "Des acheteurs cherchent des fournisseurs comme toi.", "taille": "m",
+   "sous_titre": "Des grandes entreprises et des acheteurs publics ont des programmes de diversité des fournisseurs. La certification t'aide à y entrer."},
+  {"gabarit": "chiffre", "centre": true, "surtitre": "La règle de base",
+   "avant": "Ton entreprise doit être détenue à au moins",
+   "chiffre": "51 %",
+   "texte": "par des personnes autochtones ou de minorités visibles.",
+   "suite": "Elles doivent aussi la gérer et la contrôler.",
+   "source": "Source : Chambre de commerce du Canada, d'après le CAMSC (Canadian Aboriginal and Minority Supplier Council)."},
+  {"gabarit": "ressources", "surtitre": "Par où commencer", "titre": "Tes 4 premiers pas",
+   "items": [
+    {"nom": "Vérifie ton admissibilité", "texte": "Propriété, gestion et contrôle : les trois comptent."},
+    {"nom": "Prépare ton dossier", "texte": "Demande, examen de tes documents, puis visite de ton entreprise."},
+    {"nom": "Le Service des délégués commerciaux du Canada", "texte": "Un appui aux entreprises de la diversité qui veulent exporter."},
+    {"nom": "Affaires Québec", "texte": "On structure ton offre, on monte ton dossier et on t'ouvre le réseau."}
+   ],
+   "source": "Sources : Chambre de commerce du Canada ; Service des délégués commerciaux du Canada."},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ton entreprise",
+   "titre": "Prêt à vendre aux grands comptes ?<br>Parlons-en.", "taille": "m",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Affaires Québec : structurer, financer, démontrer."}
+ ]
+}

@@ -1,0 +1,15 @@
+[
+ {"type": "messages", "duree": 12.5, "surtitre": "ÇA T'EST DÉJÀ ARRIVÉ ?", "contact": "Un client potentiel", "statut": "Restaurant du quartier",
+  "messages": [
+   {"de": "moi", "texte": "Bonjour ! Je fabrique des sauces maison. Je peux passer vous faire goûter ?", "t": 0.2},
+   {"de": "eux", "texte": "Merci, mais on travaille avec des fournisseurs qu'on connaît."},
+   {"de": "moi", "texte": "Je comprends. Mon produit est bon, je vous assure."},
+   {"de": "eux", "texte": "Peut-être. Mais personne ne m'a parlé de vous."}
+  ]},
+ {"type": "titre", "duree": 4.2, "transition": "coupe", "lignes": ["Ton produit est bon.", "Personne ne te connaît."], "sous": ["Ici, beaucoup d'affaires commencent", "par une recommandation."]},
+ {"type": "machine", "duree": 5.2, "transition": "fondu", "taille": 96, "texte": "Voilà ce que je veux que tu retiennes :", "reponse": "un réseau, ça se construit. Et ça commence cette semaine."},
+ {"type": "liste", "duree": 7.5, "transition": "glisse", "titre": "Tes premiers pas", "taille": 88, "rythme": 1.5, "items": ["Va à un 5 à 7 de ta chambre de commerce", "Demande un mentor au Réseau Mentorat", "Présente-toi aux commerces voisins"]},
+ {"type": "titre", "duree": 4.4, "transition": "volet", "lignes": ["Les bonnes portes,", "on te les ouvre."], "sous": ["Mises en relation, partenaires, prêteurs :", "c'est le métier d'Affaires Québec."]},
+ {"type": "titre", "duree": 3.4, "transition": "coupe", "lignes": ["Et toi,", "tu ferais quoi ?"], "sous": ["Envoie ça à quelqu'un", "qui lance son entreprise ici."]},
+ {"type": "logo", "duree": 3.2, "transition": "cercle", "accroche": "ON T'ACCOMPAGNE", "note": "affairesquebec.ca"}
+]

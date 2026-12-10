@@ -1,0 +1,11 @@
+[
+ {"type": "machine", "duree": 5.5, "surtitre": "CONCEPT À IMPORTER", "texte": "Et si l'écocentre devenait un centre commercial ?", "reponse": "En Suède, une ville l'a fait."},
+ {"type": "picto", "duree": 4.8, "transition": "glisse", "icone": "recyclage", "surtitre": "LE CONCEPT · ESKILSTUNA, SUÈDE", "titre": "Tout est de seconde main", "texte": "Les citoyens déposent ce qu'ils ne veulent plus. Rien n'est neuf dans les boutiques."},
+ {"type": "picto", "duree": 4.8, "transition": "coupe", "icone": "boutique", "surtitre": "LE CONCEPT", "titre": "Des boutiques qui réparent", "texte": "Chaque commerçant choisit les objets, les répare ou les transforme, puis les revend."},
+ {"type": "liste", "duree": 8, "transition": "volet", "titre": "Pourquoi ça marche", "rythme": 1.4, "items": ["Une marchandise qui arrive chaque jour", "La ville réduit ses déchets", "Des commerces indépendants sous un même toit", "On y vient pour fouiller et pour apprendre à réparer"]},
+ {"type": "picto", "duree": 6, "transition": "fondu", "icone": "document", "surtitre": "POUR LE QUÉBEC", "titre": "À prévoir avant d'ouvrir", "taille": 92, "texte": "Une entente avec ta municipalité et son écocentre, un grand local et les règles de vente d'objets usagés."},
+ {"type": "machine", "duree": 5, "transition": "coupe", "taille": 96, "texte": "Voilà ce que je veux que tu retiennes :", "reponse": "un déchet peut devenir un stock."},
+ {"type": "titre", "duree": 4, "transition": "cercle", "lignes": ["Et toi,", "tu ferais quoi ?"], "sous": ["Envoie ça à quelqu'un", "qui répare tout ce qu'il touche."]},
+ {"type": "titre", "duree": 3.5, "transition": "coupe", "lignes": ["Tu veux le lancer ?"], "sous": ["Affaires Québec t'accompagne.", "affairesquebec.ca"]},
+ {"type": "logo", "duree": 2.5, "transition": "fondu", "accroche": "ON T'ACCOMPAGNE"}
+]
