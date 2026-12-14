@@ -56,3 +56,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-08 | AQ Croissance | Publication | Fait | Autre | Reel « Pas d'historique de crédit au Canada » (problématique, style conversation) (IG-reel:18115784864179784)
 2026-12-09 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Concept à importer : la laverie-café » (IG-reel:17888389386628202)
 2026-12-10 | AQ Croissance | Publication | Fait | Région | Reel vidéo « Entreprendre dans les Laurentides » (IG-reel:18109350926633473)
+2026-12-14 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 77 publications (39 IG + 38 FB) ; fichier aq/stats/2026-12-14.csv
