@@ -1,0 +1,73 @@
+{
+ "titre": "Reel vidéo « Fiche région : Montérégie »",
+ "plans": [
+  {
+   "clip": "visuels/2026-S50/clips/m41397.mp4",
+   "source": "Mixkit 41397",
+   "debut": 0.5,
+   "duree": 3.6,
+   "style": "accroche",
+   "voile": 1.8,
+   "texte": "Ton projet doit-il vraiment\n*être à Montréal ?*"
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m43609.mp4",
+   "source": "Mixkit 43609",
+   "debut": 1.0,
+   "duree": 3.2,
+   "style": "fiche",
+   "transition": "slideleft",
+   "etiquette": "Fiche région",
+   "texte": "La *Montérégie*"
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m3874.mp4",
+   "source": "Mixkit 3874",
+   "debut": 2.0,
+   "duree": 3.6,
+   "style": "fiche",
+   "transition": "slideup",
+   "etiquette": "Chômage en 2024",
+   "texte": "*4,5 %*, contre 5,3\u00a0% au\u00a0Québec"
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m1947.mp4",
+   "source": "Mixkit 1947",
+   "debut": 4.0,
+   "duree": 3.6,
+   "style": "soustitre",
+   "transition": "wipeleft",
+   "texte": "Le *deuxième moteur économique* du Québec : usines, chantiers, commerce."
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m42946.mp4",
+   "source": "Mixkit 42946",
+   "debut": 2.0,
+   "duree": 3.6,
+   "style": "soustitre",
+   "transition": "fade",
+   "texte": "Voilà pourquoi ça te concerne : *des clients juste au sud de Montréal.*"
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m41397.mp4",
+   "source": "Mixkit 41397",
+   "debut": 6.0,
+   "duree": 4.2,
+   "style": "accroche",
+   "transition": "circleopen",
+   "voile": 2.6,
+   "texte": "Qui appeler ?\n*L'organisme économique de ta ville*\n*Affaires Québec*"
+  },
+  {
+   "clip": "visuels/2026-S50/clips/m43605.mp4",
+   "source": "Mixkit 43605",
+   "debut": 2.0,
+   "duree": 3.8,
+   "style": "accroche",
+   "transition": "slideleft",
+   "voile": 2.6,
+   "texte": "Dis-moi ce que tu as retenu,\n*en commentaire.*"
+  }
+ ],
+ "outro": "visuels/outils/exemples/outro-video.json"
+}

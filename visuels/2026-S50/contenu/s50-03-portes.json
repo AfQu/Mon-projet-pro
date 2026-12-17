@@ -1,0 +1,28 @@
+{
+ "id": "s50-03-portes",
+ "titre": "Nous ouvrons les bonnes portes",
+ "format": "post",
+ "pilier": "Cabinet — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Le cabinet",
+   "titre": "Nous ouvrons les bonnes portes.",
+   "sous_titre": "Le pont entre ta vision et la réalité locale."},
+  {"gabarit": "ressources", "surtitre": "Concrètement", "titre": "Les portes qu'on t'ouvre",
+   "items": [
+    {"nom": "Les programmes et les prêteurs adaptés", "texte": "Pour ton montage financier."},
+    {"nom": "La banque", "texte": "Avec un dossier solide, prêt à défendre."},
+    {"nom": "Les bons professionnels", "texte": "Pour ton plan d'affaires et ton modèle."},
+    {"nom": "Les organismes publics", "texte": "Des portes d'entrée gratuites, qu'on t'aide à utiliser."}
+   ]},
+  {"gabarit": "ressources", "surtitre": "L'équipe", "titre": "Une équipe qui connaît le terrain",
+   "items": [
+    {"nom": "Rouba Hamadi, cofondatrice et présidente", "texte": "Ancienne conseillère, puis directrice générale d'Entreprendre\u00a0ici."},
+    {"nom": "Rénald Rabathaly, cofondateur", "texte": "Directeur des opérations, ancien commissaire industriel à\u00a0IDÉ\u00a0Trois-Rivières."},
+    {"nom": "Des collaborations publiques", "texte": "Avec le ministère de l'Économie du Québec, la Ville de Montréal et le ministère de l'Immigration."}
+   ]},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ton projet",
+   "titre": "Parlons de ton projet.", "taille": "l",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Structurer · Financer · Démontrer"}
+ ]
+}

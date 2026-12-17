@@ -182,7 +182,9 @@ def plan(p, i, tmp):
           "huesaturation=colors=c+b:saturation=-1:strength=6,unsharp=5:5:0.6,"  # charte : jamais de bleu
           "eq=saturation=0.82:contrast=1.06:brightness=-0.02,colorbalance=rs=0.05:gs=0.01:bs=-0.06,"
           "vignette=PI/5[v];"
-          f"[1:v]format=rgba,fade=in:st=0.15:d=0.45:alpha=1[t];[v][t]overlay=0:0,format=yuv420p[o]")
+          # 1er plan : accroche lisible dès la 1re image (pas de fondu du texte)
+          + ("[1:v]format=rgba[t];" if i == 0 else "[1:v]format=rgba,fade=in:st=0.15:d=0.45:alpha=1[t];")
+          + "[v][t]overlay=0:0,format=yuv420p[o]")
     sh("ffmpeg", "-y", "-v", "error", "-i", p["clip"], "-loop", "1", "-t", str(dur), "-i", png,
        "-filter_complex", vf, "-map", "[o]", "-an", "-c:v", "libx264", "-crf", "18", "-r", str(FPS), out)
     return out

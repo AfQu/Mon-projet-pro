@@ -1,0 +1,67 @@
+{
+ "id": "s50-05-monteregie",
+ "titre": "Fiche région : Montérégie",
+ "format": "post",
+ "pilier": "Région · Montérégie — tutoiement",
+ "slides": [
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Fiche région · Montérégie",
+   "titre": "Entreprendre en Montérégie\u00a0:<br>par où commencer ?",
+   "sous_titre": "Le marché, les organismes, les premiers gestes."
+  },
+  {
+   "gabarit": "chiffre",
+   "centre": true,
+   "surtitre": "Le marché du travail",
+   "avant": "Taux de chômage en Montérégie en 2024",
+   "chiffre": "4,5 %",
+   "texte": "contre 5,3 % pour l'ensemble du Québec.",
+   "suite": "Année après année, la région reste sous la moyenne québécoise.",
+   "source": "Source : Services Québec, bulletin régional Montérégie 2024."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "L'atout de la région",
+   "titre": "Le deuxième moteur économique du Québec.",
+   "taille": "l",
+   "sous_titre": "Juste au sud de Montréal : la fabrication, la construction et le commerce de gros tirent la croissance.",
+   "note": "Source : Institut de la statistique du Québec."
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Les organismes clés",
+   "titre": "Qui t'accompagne en Montérégie",
+   "items": [
+    {
+     "nom": "La SADC (Société d'aide au développement des collectivités)",
+     "texte": "Celle de ton secteur, hors des grandes villes."
+    },
+    {
+     "nom": "DEL (Développement économique de l'agglomération de Longueuil)",
+     "texte": "Un accompagnement surtout sans frais."
+    },
+    {
+     "nom": "Le développement économique de ta MRC",
+     "texte": "La MRC (municipalité régionale de comté) : conseils et fonds local."
+    },
+    {
+     "nom": "Affaires Québec",
+     "texte": "On structure ton projet, on monte le financement et on t'ouvre le réseau."
+    }
+   ],
+   "source": "Sources : SADC et CAE ; DEL ; gouvernement du Québec."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Ton projet en Montérégie",
+   "titre": "Prêt à démarrer en Montérégie ?<br>Contacte-nous.",
+   "taille": "m",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Affaires Québec : structurer, financer, démontrer."
+  }
+ ]
+}
