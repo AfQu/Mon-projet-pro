@@ -1,0 +1,89 @@
+[
+ {
+  "type": "machine",
+  "duree": 5.5,
+  "surtitre": "CONCEPT À IMPORTER",
+  "texte": "Ton lunch maison, livré au bureau ?",
+  "reponse": "En Inde, ça marche depuis plus d'un siècle."
+ },
+ {
+  "type": "picto",
+  "duree": 4.8,
+  "transition": "glisse",
+  "icone": "sac",
+  "surtitre": "LE CONCEPT · MUMBAI, INDE",
+  "titre": "Le dabbawala",
+  "texte": "Le matin, il prend la boîte à lunch à la maison. À midi, elle est sur ton bureau."
+ },
+ {
+  "type": "picto",
+  "duree": 4.8,
+  "transition": "coupe",
+  "icone": "carte",
+  "surtitre": "LE SECRET",
+  "titre": "Un code sur chaque boîte",
+  "texte": "Quelques lettres et chiffres peints disent d'où vient la boîte et où elle va."
+ },
+ {
+  "type": "liste",
+  "duree": 8,
+  "transition": "volet",
+  "titre": "Pourquoi ça marche",
+  "rythme": 1.4,
+  "items": [
+   "Un repas fait maison, pas un plat de livraison",
+   "Des tournées fixes, tous les jours",
+   "Des boîtes qu'on réutilise",
+   "Des livreurs qui se relaient, en train et à vélo"
+  ]
+ },
+ {
+  "type": "picto",
+  "duree": 6,
+  "transition": "fondu",
+  "icone": "document",
+  "surtitre": "POUR LE QUÉBEC",
+  "titre": "À prévoir avant de lancer",
+  "taille": 92,
+  "texte": "Le permis du MAPAQ (ministère de l'Agriculture, des Pêcheries et de l'Alimentation) et des boîtes gardées au froid."
+ },
+ {
+  "type": "machine",
+  "duree": 5,
+  "transition": "coupe",
+  "taille": 96,
+  "texte": "Voilà ce que je veux que tu retiennes :",
+  "reponse": "une idée simple peut nourrir toute une ville."
+ },
+ {
+  "type": "titre",
+  "duree": 4,
+  "transition": "cercle",
+  "lignes": [
+   "Et toi,",
+   "tu ferais quoi ?"
+  ],
+  "sous": [
+   "Envoie ça à quelqu'un",
+   "qui cuisine trop bien pour garder ça pour lui."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.5,
+  "transition": "coupe",
+  "lignes": [
+   "Tu veux le lancer ?"
+  ],
+  "sous": [
+   "Affaires Québec t'accompagne.",
+   "affairesquebec.ca"
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 2.5,
+  "transition": "fondu",
+  "accroche": "ON T'ACCOMPAGNE"
+ }
+]

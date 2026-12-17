@@ -50,6 +50,88 @@
       ],
       "legendes": "visuels/semaines/2026-12-07/region/legendes.md",
       "statut": "publié"
+    },
+    {
+      "date": "2026-12-18",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Un conseiller sans frais près de chez toi : le Réseau accès PME »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/valeur-ajoutee/01.png",
+        "visuels/semaines/2026-12-14/valeur-ajoutee/02.png",
+        "visuels/semaines/2026-12-14/valeur-ajoutee/03.png",
+        "visuels/semaines/2026-12-14/valeur-ajoutee/04.png",
+        "visuels/semaines/2026-12-14/valeur-ajoutee/05.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-18",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Un conseiller sans frais dans ta région ? »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/valeur-ajoutee/06-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-19",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Concept à importer : le dabbawala »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/concept/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/concept/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-20",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Chacun son métier » (Cabinet)",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/cabinet/01.png",
+        "visuels/semaines/2026-12-14/cabinet/02.png",
+        "visuels/semaines/2026-12-14/cabinet/03.png",
+        "visuels/semaines/2026-12-14/cabinet/04.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/cabinet/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-20",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Chacun son métier »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/cabinet/05-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/cabinet/legendes.md",
+      "statut": "à publier"
     }
   ]
 }
