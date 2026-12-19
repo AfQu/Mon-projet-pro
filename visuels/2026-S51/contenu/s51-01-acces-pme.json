@@ -1,0 +1,31 @@
+{
+ "id": "s51-01-acces-pme",
+ "titre": "Réseau accès PME",
+ "format": "post",
+ "pilier": "Valeur ajoutée · ressources institutionnelles — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ressources",
+   "titre": "Un conseiller sans frais près de chez toi : le Réseau accès PME",
+   "sous_titre": "Ce qu'il fait, où le trouver, comment bien l'utiliser."},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Le principe",
+   "titre": "Une porte d'entrée dans chaque région.", "taille": "m",
+   "sous_titre": "Le Réseau accès PME, c'est l'ancien Accès entreprise Québec. Ses conseillers travaillent dans les MRC (municipalités régionales de comté)."},
+  {"gabarit": "ressources", "surtitre": "Ce qu'il t'offre", "titre": "Des services sans frais",
+   "items": [
+    {"nom": "Un accompagnement personnalisé", "texte": "Un conseiller suit ton projet."},
+    {"nom": "Du financement accessible", "texte": "Les aides et les fonds de ton territoire."},
+    {"nom": "Des références", "texte": "Vers des professionnels spécialisés, au besoin."}
+   ],
+   "source": "Sources : ministère de l'Économie ; gouvernement du Québec."},
+  {"gabarit": "ressources", "surtitre": "Comment bien l'utiliser", "titre": "Tes 3 premiers pas",
+   "items": [
+    {"nom": "Trouve ton point de service", "texte": "Sur Québec.ca, cherche « Réseau accès PME »."},
+    {"nom": "Arrive avec ton projet sur une page", "texte": "Ton idée, tes clients, ce qu'il te faut."},
+    {"nom": "Affaires Québec", "texte": "On structure ton dossier avant le rendez-vous et on t'ouvre le réseau."}
+   ]},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ton projet",
+   "titre": "Prêt pour ton premier rendez-vous ?<br>Parlons-en.", "taille": "m",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Affaires Québec : structurer, financer, démontrer."}
+ ]
+}

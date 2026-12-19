@@ -1,0 +1,20 @@
+{
+ "titre": "Reel vidéo « Fiche région : Chaudière-Appalaches »",
+ "plans": [
+  {"clip": "visuels/2026-S51/clips/m3404.mp4", "source": "Mixkit 3404", "debut": 0.5, "duree": 3.6, "style": "accroche", "voile": 1.8,
+   "texte": "Et si ton projet\n*traversait le fleuve ?*"},
+  {"clip": "visuels/2026-S51/clips/m3371.mp4", "source": "Mixkit 3371", "debut": 1.0, "duree": 3.2, "style": "fiche", "transition": "slideleft",
+   "etiquette": "Fiche région", "texte": "La *Chaudière-Appalaches*"},
+  {"clip": "visuels/2026-S51/clips/m44284.mp4", "source": "Mixkit 44284", "debut": 1.0, "duree": 3.8, "style": "fiche", "transition": "slideup",
+   "etiquette": "Chômage en 2024, 15 à 64 ans", "texte": "*2,9 %*, l'un des plus bas du\u00a0Québec"},
+  {"clip": "visuels/2026-S51/clips/m41389.mp4", "source": "Mixkit 41389", "debut": 1.0, "duree": 3.8, "style": "soustitre", "transition": "wipeleft",
+   "texte": "Imagine la scène : *de Lévis à la Beauce*, jusqu'à la frontière américaine."},
+  {"clip": "visuels/2026-S51/clips/m3827.mp4", "source": "Mixkit 3827", "debut": 2.0, "duree": 3.4, "style": "soustitre", "transition": "fade",
+   "texte": "Des entreprises qui cherchent du monde. *Et des clients à servir.*"},
+  {"clip": "visuels/2026-S51/clips/m3404.mp4", "source": "Mixkit 3404", "debut": 7.0, "duree": 4.0, "style": "accroche", "transition": "circleopen", "voile": 2.6,
+   "texte": "Pour résumer :\n*un marché, des contacts,*\n*et Affaires Québec avec toi.*"},
+  {"clip": "visuels/2026-S51/clips/m3371.mp4", "source": "Mixkit 3371", "debut": 8.0, "duree": 3.6, "style": "accroche", "transition": "slideleft", "voile": 2.6,
+   "texte": "Envoie ça à quelqu'un\n*qui vit à Lévis ou en Beauce.*"}
+ ],
+ "outro": "visuels/outils/exemples/outro-video.json"
+}

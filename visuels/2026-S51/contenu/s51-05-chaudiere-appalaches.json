@@ -1,0 +1,62 @@
+{
+ "id": "s51-05-chaudiere-appalaches",
+ "titre": "Fiche région : Chaudière-Appalaches",
+ "format": "post",
+ "pilier": "Région · Chaudière-Appalaches — tutoiement",
+ "slides": [
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Fiche région · Chaudière-Appalaches",
+   "titre": "Entreprendre en<br>Chaudière-Appalaches :<br>par où commencer ?",
+   "sous_titre": "Le marché, les organismes, les premiers gestes.",
+   "taille": "m"
+  },
+  {
+   "gabarit": "chiffre",
+   "centre": true,
+   "surtitre": "Le marché du travail",
+   "avant": "Taux de chômage en 2024 chez les adultes en âge de travailler",
+   "chiffre": "2,9 %",
+   "texte": "l'un des plus bas du Québec.",
+   "source": "Source : Institut de la statistique du Québec, Coup d'œil sur Chaudière-Appalaches (15 à 64 ans)."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "L'atout de la région",
+   "titre": "Face à Québec, jusqu'à la frontière américaine.",
+   "taille": "l",
+   "sous_titre": "De Lévis à la Beauce : la ville d'un côté du fleuve, les entreprises de région de l'autre."
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Les organismes clés",
+   "titre": "Qui t'accompagne dans la région",
+   "items": [
+    {
+     "nom": "La SADC (Société d'aide au développement des collectivités)",
+     "texte": "Celle de ton secteur, hors des grandes villes."
+    },
+    {
+     "nom": "Le Réseau accès PME de ta MRC",
+     "texte": "La MRC (municipalité régionale de comté) : un conseiller sans frais."
+    },
+    {
+     "nom": "Affaires Québec",
+     "texte": "On structure ton projet, on monte le financement et on t'ouvre le réseau."
+    }
+   ],
+   "source": "Sources : SADC et CAE ; gouvernement du Québec."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Ton projet en Chaudière-Appalaches",
+   "titre": "Prêt à démarrer en Chaudière-Appalaches ?<br>Contacte-nous.",
+   "taille": "m",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Affaires Québec : structurer, financer, démontrer."
+  }
+ ]
+}

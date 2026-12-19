@@ -1,0 +1,27 @@
+{
+ "id": "s51-03-metier",
+ "titre": "Chacun son métier",
+ "format": "post",
+ "pilier": "Cabinet — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Le cabinet",
+   "titre": "Chacun son métier.",
+   "sous_titre": "Ce qu'Affaires Québec fait pour toi, et qui fait le reste."},
+  {"gabarit": "ressources", "surtitre": "Ton projet au Québec", "titre": "Trois métiers, trois experts",
+   "items": [
+    {"nom": "Ton projet d'affaires", "texte": "C'est notre métier : structure, financement, réseau."},
+    {"nom": "Ton dossier d'immigration", "texte": "Un avocat ou un consultant réglementé en immigration s'en charge."},
+    {"nom": "Ta comptabilité", "texte": "Un comptable professionnel agréé (CPA) tient tes comptes et tes impôts."}
+   ]},
+  {"gabarit": "ressources", "surtitre": "Notre métier", "titre": "Ce qu'on fait avec toi",
+   "items": [
+    {"nom": "Structurer", "texte": "Ton plan d'affaires, ton modèle et les bons professionnels."},
+    {"nom": "Financer", "texte": "Ton montage financier, avec les programmes et les prêteurs adaptés."},
+    {"nom": "Démontrer", "texte": "Un dossier solide pour la banque, puis des mises en relation."}
+   ]},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ton projet",
+   "titre": "Parlons de ton projet.", "taille": "l",
+   "sous_titre": "Premier appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Depuis le Québec, la Martinique, l'Europe ou l'Afrique francophone."}
+ ]
+}

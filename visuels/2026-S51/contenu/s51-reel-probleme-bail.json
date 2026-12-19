@@ -1,0 +1,99 @@
+[
+ {
+  "type": "messages",
+  "duree": 14.5,
+  "surtitre": "AVANT DE SIGNER…",
+  "contact": "Le propriétaire du local",
+  "statut": "Local commercial à louer",
+  "messages": [
+   {
+    "de": "eux",
+    "texte": "Le bail est prêt. 5 ans, et vous signez aussi comme caution personnelle.",
+    "t": 0.2
+   },
+   {
+    "de": "moi",
+    "texte": "Pas de souci. Et si ça va mal, je vais au Tribunal du logement ?"
+   },
+   {
+    "de": "eux",
+    "texte": "Non, ici c'est un bail commercial."
+   },
+   {
+    "de": "moi",
+    "texte": "Ah… Je peux ouvrir mon restaurant dans ce local, au moins ?"
+   },
+   {
+    "de": "eux",
+    "texte": "Ça, il faut voir avec la ville."
+   }
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.2,
+  "transition": "coupe",
+  "lignes": [
+   "Un bail commercial",
+   "n'est pas un bail de logement."
+  ],
+  "sous": [
+   "Pas de Tribunal administratif du logement,",
+   "pas de renouvellement automatique."
+  ]
+ },
+ {
+  "type": "machine",
+  "duree": 5.2,
+  "transition": "fondu",
+  "taille": 96,
+  "texte": "Voilà pourquoi ça te concerne :",
+  "reponse": "comme caution, c'est toi qui paies si ton entreprise ne peut plus payer."
+ },
+ {
+  "type": "liste",
+  "duree": 7.5,
+  "transition": "glisse",
+  "titre": "Avant de signer",
+  "taille": 88,
+  "rythme": 1.5,
+  "items": [
+   "Vérifie le zonage auprès de ta ville",
+   "Fais lire le bail par un avocat ou un notaire",
+   "Calcule si ton chiffre d'affaires couvre le loyer"
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.4,
+  "transition": "volet",
+  "lignes": [
+   "Le plan et le budget,",
+   "on les monte avec toi."
+  ],
+  "sous": [
+   "Avant de t'engager pour 5 ans :",
+   "c'est le métier d'Affaires Québec."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.4,
+  "transition": "coupe",
+  "lignes": [
+   "Et toi,",
+   "tu ferais quoi ?"
+  ],
+  "sous": [
+   "Envoie ça à quelqu'un",
+   "qui cherche un local."
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 3.2,
+  "transition": "cercle",
+  "accroche": "ON T'ACCOMPAGNE",
+  "note": "affairesquebec.ca"
+ }
+]
