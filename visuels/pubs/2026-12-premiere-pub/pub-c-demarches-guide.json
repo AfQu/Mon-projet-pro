@@ -1,0 +1,57 @@
+[
+ {
+  "type": "titre",
+  "duree": 2.4,
+  "lignes": [
+   "Tu veux démarrer",
+   "ton entreprise",
+   "au Québec ?"
+  ],
+  "avance": 2.5
+ },
+ {
+  "type": "pile",
+  "duree": 4.0,
+  "transition": "coupe",
+  "mots": [
+   "Plan d'affaires ?",
+   "Financement ?",
+   "Formulaires ?"
+  ],
+  "pied": "Par où commencer ?"
+ },
+ {
+  "type": "titre",
+  "duree": 4.4,
+  "transition": "coupe",
+  "lignes": [
+   "Notre spécialité :",
+   "les entrepreneurs",
+   "immigrants."
+  ],
+  "sous": [
+   "Structurer, financer, démontrer :",
+   "on le fait avec toi."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.8,
+  "transition": "glisse",
+  "lignes": [
+   "Télécharge",
+   "le guide gratuit."
+  ],
+  "sous": [
+   "Le guide de l'entrepreneur",
+   "immigrant au Canada"
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 1.8,
+  "transition": "fondu",
+  "accroche": "ON T'ACCOMPAGNE",
+  "note": "affairesquebec.ca"
+ }
+]
