@@ -1,0 +1,27 @@
+[
+ {"fond": "noir", "duree": 1.7, "lignes": [
+   {"t": "Tu veux lancer", "taille": "s"},
+   {"t": "ton entreprise", "taille": "l"},
+   {"t": "au Québec ?", "taille": "xl", "accent": true}]},
+ {"fond": "or", "duree": 1.7, "lignes": [
+   {"t": "La banque te demande", "taille": "s"},
+   {"t": "ton historique", "taille": "l"},
+   {"t": "de crédit…", "taille": "l", "surligne": true}],
+  "pictos": [{"nom": "document", "x": 840, "y": 420, "taille": 170, "rot": -14, "t": 0.2}]},
+ {"fond": "noir", "duree": 1.5, "lignes": [
+   {"t": "…mais tu viens", "taille": "m"},
+   {"t": "d'arriver.", "taille": "xl", "accent": true, "delai": 0.25}]},
+ {"fond": "or", "duree": 2.0, "lignes": [
+   {"t": "Notre spécialité :", "taille": "s"},
+   {"t": "les entrepreneurs", "taille": "l"},
+   {"t": "immigrants.", "taille": "xl", "delai": 0.35}]},
+ {"fond": "noir", "duree": 2.0, "lignes": [
+   {"t": "On monte avec toi", "taille": "s"},
+   {"t": "un dossier que", "taille": "m"},
+   {"t": "la banque", "taille": "l"},
+   {"t": "comprend.", "taille": "l", "surligne": true}]},
+ {"fond": "noir", "duree": 3.2, "logo": true, "centre": 820, "lignes": [
+   {"t": "Écris-nous", "taille": "m"},
+   {"t": "PROJET", "taille": "xl", "accent": true, "delai": 0.2}],
+  "bouton": "Envoyer un message", "t_bouton": 0.6, "note": "On te répond en privé.", "y_bouton": 1220}
+]
