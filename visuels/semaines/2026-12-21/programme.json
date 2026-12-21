@@ -36,6 +36,21 @@
       "statut": "à publier"
     },
     {
+      "date": "2026-12-23",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Ton bilan avant de fermer l'année » (spécial Fêtes)",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-bilan/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-bilan/legendes.md",
+      "statut": "à publier"
+    },
+    {
       "date": "2026-12-24",
       "heure": "18:30",
       "plateformes": [

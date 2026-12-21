@@ -63,3 +63,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Story « Chacun son métier » (IG-story:18117181190238354)
 2026-12-21 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 80 publications (42 IG + 38 FB) ; fichier aq/stats/2026-12-21.csv
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Chacun son métier » (Cabinet) (FB:1426525663871518_122131044423498743)
+2026-12-21 | AQ Croissance (routine visuels) | Publication | Fait | Visuels de la semaine du 21 décembre (spécial Fêtes) | Demande de Rénald : contenus de saison, « Bonnes fêtes », sans terme religieux ; réseau des Fêtes (21), Reel bilan (23), vœux (24) ; Chaudière-Appalaches et bail reportés du 5 au 7 janvier 2027 ; règle des fêtes ajoutée à ROUTINE.md (section 3 sexies)
