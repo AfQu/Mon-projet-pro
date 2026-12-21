@@ -87,3 +87,15 @@ Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien d
 - **Son projet :** un service traiteur pour les bureaux du quartier, avec des recettes prêtes et des premiers clients.
 - **Ses dessins :** 3 illustrations au trait or sur noir, générées avec vidIQ (36 crédits) et rangées dans `v5/illustrations/` : en cuisine, à la banque, sûre d'elle avec son dossier. La mention « Personnage fictif » est à l'écran.
 - **Retour au spectateur :** « Structurer. Financer. Démontrer. », puis « Et toi ? C'est quoi ton projet ? », et la fin « Commente PROJET ».
+
+**Pub B v5 (`v5/pub-b-reseau-reserver.mp4`, 24 s) :** c'est l'épisode 2 d'Amina, sur le thème « personne ne la connaît ».
+- **Images :** 1 nouveau dessin vidIQ (12 crédits), `illustrations/amina-4-telephone.jpg`. Les deux autres viennent de la pub A.
+- **Déroulé :**
+  - « Ton produit est bon, mais personne ne te connaît ? » ;
+  - Amina et son traiteur prêt ;
+  - « Pas de réseau. Pas de contacts. Pas de clients. » ;
+  - « On lui ouvre les bonnes portes » ;
+  - « Et toi ? Qui doit te connaître ? » ;
+  - « Le premier appel est offert » ;
+  - RÉSERVER MON APPEL.
+- **Ce qu'on ne promet pas :** aucun résultat client inventé, on s'en tient à ce qu'AQ fait vraiment.
