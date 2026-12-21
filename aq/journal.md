@@ -63,3 +63,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Story « Chacun son métier » (IG-story:18117181190238354)
 2026-12-21 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 80 publications (42 IG + 38 FB) ; fichier aq/stats/2026-12-21.csv
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Chacun son métier » (Cabinet) (FB:1426525663871518_122131044423498743)
+2026-12-21 | AQ Croissance | Publication | Fait | Région | Carrousel « Entreprendre en Chaudière-Appalaches : par où commencer ? » (IG:18080240531589934, FB:1426525663871518_122131128687498743)
