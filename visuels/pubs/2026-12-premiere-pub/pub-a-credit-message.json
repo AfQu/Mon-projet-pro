@@ -1,0 +1,68 @@
+[
+ {
+  "type": "titre",
+  "duree": 2.4,
+  "lignes": [
+   "Tu veux démarrer",
+   "ton entreprise",
+   "au Québec ?"
+  ],
+  "avance": 2.5
+ },
+ {
+  "type": "messages",
+  "duree": 5.0,
+  "transition": "coupe",
+  "surtitre": "ÇA TE PARLE ?",
+  "contact": "Ta banque",
+  "statut": "Conseiller entreprises",
+  "messages": [
+   {
+    "de": "moi",
+    "texte": "Je voudrais un prêt pour lancer mon entreprise.",
+    "t": 0.1
+   },
+   {
+    "de": "eux",
+    "texte": "Votre historique de crédit au Canada ?"
+   },
+   {
+    "de": "moi",
+    "texte": "Je viens d'arriver…"
+   }
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 4.4,
+  "transition": "coupe",
+  "lignes": [
+   "Notre spécialité :",
+   "les entrepreneurs",
+   "immigrants."
+  ],
+  "sous": [
+   "Affaires Québec monte un dossier",
+   "que la banque comprend."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.6,
+  "transition": "glisse",
+  "lignes": [
+   "Écris-nous",
+   "PROJET"
+  ],
+  "sous": [
+   "en message privé."
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 1.8,
+  "transition": "fondu",
+  "accroche": "ON T'ACCOMPAGNE",
+  "note": "affairesquebec.ca"
+ }
+]

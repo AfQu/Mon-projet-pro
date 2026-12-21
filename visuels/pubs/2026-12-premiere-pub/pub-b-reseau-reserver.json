@@ -1,0 +1,55 @@
+[
+ {
+  "type": "titre",
+  "duree": 2.4,
+  "lignes": [
+   "Tu veux démarrer",
+   "ton entreprise",
+   "au Québec ?"
+  ],
+  "avance": 2.5
+ },
+ {
+  "type": "machine",
+  "duree": 4.4,
+  "transition": "coupe",
+  "surtitre": "ÇA TE PARLE ?",
+  "taille": 96,
+  "texte": "Bon produit, bonne idée…",
+  "reponse": "mais personne ne te connaît encore ici."
+ },
+ {
+  "type": "titre",
+  "duree": 4.4,
+  "transition": "coupe",
+  "lignes": [
+   "Notre spécialité :",
+   "les entrepreneurs",
+   "immigrants."
+  ],
+  "sous": [
+   "On t'ouvre les bonnes portes :",
+   "prêteurs, partenaires, organismes."
+  ]
+ },
+ {
+  "type": "titre",
+  "duree": 3.6,
+  "transition": "glisse",
+  "lignes": [
+   "Parle-nous",
+   "de ton projet."
+  ],
+  "sous": [
+   "Le premier appel est offert.",
+   "Réserve ton moment."
+  ]
+ },
+ {
+  "type": "logo",
+  "duree": 1.8,
+  "transition": "fondu",
+  "accroche": "ON T'ACCOMPAGNE",
+  "note": "affairesquebec.ca"
+ }
+]
