@@ -1,0 +1,140 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Tu veux lancer",
+    "taille": "m"
+   },
+   {
+    "t": "ton entreprise",
+    "taille": "l"
+   },
+   {
+    "t": "au Québec ?",
+    "taille": "xl",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Plan d'affaires ?",
+    "taille": "l",
+    "delai": 0.05
+   },
+   {
+    "t": "Financement ?",
+    "taille": "l",
+    "delai": 0.4
+   },
+   {
+    "t": "Formulaires ?",
+    "taille": "l",
+    "delai": 0.75
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Par où",
+    "taille": "m"
+   },
+   {
+    "t": "commencer ?",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "picto": "document",
+  "y_picto": 500,
+  "centre": 1030,
+  "lignes": [
+   {
+    "t": "Le guide de l'entrepreneur",
+    "taille": "m"
+   },
+   {
+    "t": "immigrant au Canada",
+    "taille": "m"
+   },
+   {
+    "t": "gratuit.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.5
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Ce que personne",
+    "taille": "l"
+   },
+   {
+    "t": "ne te dit avant",
+    "taille": "l"
+   },
+   {
+    "t": "de te lancer.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.4
+   }
+  ]
+ },
+ {
+  "duree": 3.0,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Ton guide",
+    "taille": "m"
+   },
+   {
+    "t": "t'attend.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "TÉLÉCHARGER LE GUIDE",
+  "t_action": 0.6,
+  "note": "Gratuit, en PDF."
+ }
+]

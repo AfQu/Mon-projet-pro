@@ -57,3 +57,23 @@ La v2 (aplats or façon Futurpreneur) a été écartée : elle copiait leur styl
 | C — Guide | `v3/pub-c-demarches-guide.mp4` | 13 s | TÉLÉCHARGER LE GUIDE (gratuit, PDF) |
 
 Outil : `visuels/outils/pub.py` (cartes en JSON, voir l'en-tête du script).
+
+## Version 4 : leçons de la veille vidIQ (21 déc.) — version à lancer
+
+Source des leçons : `aq/veille/2026-12-21-vidiq-reels-qui-cartonnent.md`. Même identité et même rythme que la v3. Ce qui change :
+
+**Accroche ciblée (pubs B et C) :** « Tu viens d'immigrer ? Tu veux lancer ton entreprise au Québec ? ». La cible est nommée dès la 1re image, avec une formulation neutre (ni « immigrant » ni « immigrante »).
+
+**Pub A, crédit :**
+- mise en garde dès la 1re carte : « Tu viens d'immigrer ? Avant de demander un prêt, regarde ça. » ;
+- personnage : « Voici Amina. Elle veut ouvrir son traiteur à Montréal », avec la mention « Personnage fictif » à l'écran. Ce n'est pas un témoignage.
+
+**Fin de la pub A :** « Commente PROJET », avec un cadre « OU ÉCRIS-NOUS EN PRIVÉ ». Les commentaires renforcent la diffusion.
+- **Réponse en commentaire :** « Merci ! On t'écrit en privé. »
+- **Puis en message privé :** la réponse type et les 3 questions ci-dessus.
+
+| Pub | Fichier | Durée |
+|---|---|---|
+| A — Crédit | `v4/pub-a-credit-message.mp4` | 14 s |
+| B — Réseau | `v4/pub-b-reseau-reserver.mp4` | 13 s |
+| C — Guide | `v4/pub-c-demarches-guide.mp4` | 13 s |

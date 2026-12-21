@@ -14,7 +14,7 @@ cartes.json = liste de cartes :
   {"duree": 1.5, "transition": "coupe" | "volet",
    "surtitre": "ÇA TE PARLE ?",
    "lignes": [{"t": "Tu veux lancer", "taille": "s|m|l|xl", "cle": true, "delai": 0.2}],
-   "logo": true, "action": "ÉCRIS-NOUS « PROJET »", "note": "en message privé"}
+   "logo": true, "action": "ÉCRIS-NOUS « PROJET »", "note": "en message privé", "mention": "Personnage fictif"}
 - taille : s = DM Sans clair ; m / l / xl = serif or de plus en plus grand.
 - cle : mot clé (filet or qui se trace dessous, petite pulsation sur le temps).
 - La 1re carte est entièrement visible dès la 1re image (accroche).
@@ -121,6 +121,8 @@ def carte(img, c, lt, t):
             _colle(img, box, W / 2, yb, a=a, sc=sc)
             if c.get("note"):
                 _colle(img, _tuile(c["note"], font("n", 42), CLAIR), W / 2, yb + 130, a=cl((lt - ta - 0.3) / 0.3))
+    if c.get("mention"):  # petite mention (ex. « Personnage fictif »)
+        _colle(img, _tuile(c["mention"], font("n", 30), OR_ATT), W / 2, 1470, a=cl(lt / 0.3))
     if not c.get("logo"): signature(img)
 
 

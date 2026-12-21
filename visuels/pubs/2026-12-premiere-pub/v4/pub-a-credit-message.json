@@ -1,0 +1,147 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Avant de demander",
+    "taille": "m"
+   },
+   {
+    "t": "un prêt,",
+    "taille": "l"
+   },
+   {
+    "t": "regarde ça.",
+    "taille": "xl",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "mention": "Personnage fictif",
+  "lignes": [
+   {
+    "t": "Voici Amina.",
+    "taille": "l",
+    "cle": true
+   },
+   {
+    "t": "Elle veut ouvrir",
+    "taille": "s",
+    "delai": 0.5
+   },
+   {
+    "t": "son traiteur",
+    "taille": "m",
+    "delai": 0.65
+   },
+   {
+    "t": "à Montréal.",
+    "taille": "m",
+    "delai": 0.8
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "La banque lui demande",
+    "taille": "s"
+   },
+   {
+    "t": "son historique",
+    "taille": "l"
+   },
+   {
+    "t": "de crédit.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "…mais elle vient",
+    "taille": "m"
+   },
+   {
+    "t": "d'arriver.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "On monte avec toi",
+    "taille": "s"
+   },
+   {
+    "t": "un dossier que",
+    "taille": "m"
+   },
+   {
+    "t": "la banque",
+    "taille": "l"
+   },
+   {
+    "t": "comprend.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.55
+   }
+  ]
+ },
+ {
+  "duree": 3.5,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Commente",
+    "taille": "m"
+   },
+   {
+    "t": "PROJET",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "OU ÉCRIS-NOUS EN PRIVÉ",
+  "t_action": 0.6,
+  "note": "On te répond personnellement."
+ }
+]
