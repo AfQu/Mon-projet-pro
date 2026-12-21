@@ -31,21 +31,29 @@ Ensuite, on te propose un premier appel, offert, pour faire le point ensemble.
 ## Formulaire Meta (pub C)
 Champs : prénom, courriel, pays de résidence, étape du projet (idée / plan / financement). Message de remerciement : « Merci ! Voici ton guide. L'équipe d'Affaires Québec te contactera pour faire le point sur ton projet, si tu le souhaites. »
 
-## Version 2 : cartes cinétiques (20 déc.) — à tester en priorité
+## Version 3 : identité AQ, rythme publicitaire (21 déc.) — à tester
 
-Retour : la v1 « manquait d'impact ». La v2 reprend ce qui marche dans les pubs Futurpreneur et Evol, dans la charte AQ :
-- des aplats pleins qui alternent : noir, puis or ;
-- un mot géant par carte : « d'arriver. », « personne », « immigrants. », « gratuit » ;
-- des mots surlignés ;
-- des coupes d'environ 1,5 s, poussées de droite à gauche ;
-- un gros bouton d'action en pilule ;
-- une musique 128 BPM présente dès la 1re seconde ;
-- une durée de 12 à 13 s, faite pour boucler.
+La v2 (aplats or façon Futurpreneur) a été écartée : elle copiait leur style visuel. La v3 garde l'identité AQ et ne reprend que le rythme des pubs de référence.
 
-| Pub | Fichier | Durée | Bouton |
+**Identité AQ :**
+- fond noir #231F20 avec l'arche en filigrane ;
+- titres serif or, textes DM Sans ;
+- filet or et signature « A F F A I R E S  Q U É B E C » ;
+- volet or de nos Reels ;
+- logo officiel en fin.
+
+**Rythme des pubs de référence :**
+- une idée par carte, de 1,5 à 2 s, calée sur le tempo (120 BPM) ;
+- coupes franches sur le temps ;
+- mot clé souligné d'un filet or qui pulse au rythme ;
+- musique présente dès la 1re seconde ;
+- appel à l'action encadré en fin ;
+- 12 à 13 s, pour boucler.
+
+| Pub | Fichier | Durée | Appel à l'action |
 |---|---|---|---|
-| A — Crédit | `v2/pub-a-credit-message.mp4` | 12,1 s | « Envoyer un message » (mot-clé PROJET) |
-| B — Réseau | `v2/pub-b-reseau-reserver.mp4` | 13,4 s | « Réserver mon appel » (1er appel offert) |
-| C — Guide | `v2/pub-c-demarches-guide.mp4` | 13,4 s | « Télécharger le guide » (gratuit, PDF) |
+| A — Crédit | `v3/pub-a-credit-message.mp4` | 12 s | « Écris-nous PROJET » / ENVOIE-NOUS UN MESSAGE |
+| B — Réseau | `v3/pub-b-reseau-reserver.mp4` | 13 s | RÉSERVER MON APPEL (1er appel offert) |
+| C — Guide | `v3/pub-c-demarches-guide.mp4` | 13 s | TÉLÉCHARGER LE GUIDE (gratuit, PDF) |
 
 Outil : `visuels/outils/pub.py` (cartes en JSON, voir l'en-tête du script).

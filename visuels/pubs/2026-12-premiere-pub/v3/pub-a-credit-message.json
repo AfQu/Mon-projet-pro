@@ -1,0 +1,118 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu veux lancer",
+    "taille": "s"
+   },
+   {
+    "t": "ton entreprise",
+    "taille": "l"
+   },
+   {
+    "t": "au Québec ?",
+    "taille": "xl",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "surtitre": "ÇA TE PARLE ?",
+  "lignes": [
+   {
+    "t": "La banque te demande",
+    "taille": "s"
+   },
+   {
+    "t": "ton historique",
+    "taille": "l"
+   },
+   {
+    "t": "de crédit…",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "…mais tu viens",
+    "taille": "m"
+   },
+   {
+    "t": "d'arriver.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "On monte avec toi",
+    "taille": "s"
+   },
+   {
+    "t": "un dossier que",
+    "taille": "m"
+   },
+   {
+    "t": "la banque",
+    "taille": "l"
+   },
+   {
+    "t": "comprend.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.55
+   }
+  ]
+ },
+ {
+  "duree": 3.5,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Écris-nous",
+    "taille": "m"
+   },
+   {
+    "t": "PROJET",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "ENVOIE-NOUS UN MESSAGE",
+  "t_action": 0.6,
+  "note": "On te répond en privé."
+ }
+]
