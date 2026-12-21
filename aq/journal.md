@@ -61,3 +61,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-19 | AQ Croissance | Publication | Fait | Concept à importer | Reel « Concept à importer : le dabbawala » (IG-reel:17955812943056325)
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Carrousel « Chacun son métier » (Cabinet) (IG:18149363668721707)
 2026-12-20 | AQ Croissance | Publication | Fait | Cabinet | Story « Chacun son métier » (IG-story:18117181190238354)
+2026-12-21 | AQ Croissance | Stats | Fait | Relevé hebdo publications IG+FB | 80 publications (42 IG + 38 FB) ; fichier aq/stats/2026-12-21.csv
