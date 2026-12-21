@@ -1,0 +1,17 @@
+[
+ {"type": "machine", "duree": 5.0, "surtitre": "AVANT DE FERMER L'ANNÉE", "taille": 96,
+  "texte": "Ton projet a avancé cette année ?",
+  "reponse": "Prends 10 minutes pour faire le bilan."},
+ {"type": "titre", "duree": 4.2, "transition": "coupe",
+  "lignes": ["Imagine la scène…"],
+  "sous": ["Début janvier, tu sais déjà", "par où recommencer."]},
+ {"type": "liste", "duree": 8.0, "transition": "glisse", "titre": "4 questions à te poser", "taille": 80, "rythme": 1.5,
+  "items": ["Qu'est-ce qui a avancé ?", "Qu'est-ce qui m'a bloqué ?", "Qui m'a aidé ?", "Ma priorité de janvier ?"]},
+ {"type": "pile", "duree": 4.2, "transition": "fondu",
+  "mots": ["Structurer.", "Financer.", "Démontrer."], "pied": "Affaires Québec t'accompagne en janvier."},
+ {"type": "titre", "duree": 4.0, "transition": "cercle",
+  "lignes": ["Et toi ?"],
+  "sous": ["Ta priorité de janvier,", "dis-la en commentaire."]},
+ {"type": "logo", "duree": 4.5, "transition": "volet", "accroche": "BONNES FÊTES",
+  "petit": "APPEL DE CADRAGE SANS FRAIS", "grand": "JANVIER", "note": "affairesquebec.ca"}
+]
