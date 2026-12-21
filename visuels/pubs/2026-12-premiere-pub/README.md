@@ -99,3 +99,17 @@ Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien d
   - « Le premier appel est offert » ;
   - RÉSERVER MON APPEL.
 - **Ce qu'on ne promet pas :** aucun résultat client inventé, on s'en tient à ce qu'AQ fait vraiment.
+
+**Pub C v5 (`v5/pub-c-demarches-guide.mp4`, 22,5 s) :** c'est l'épisode « par où commencer ? » d'Amina. Elle réutilise les dessins existants, sans crédit vidIQ.
+- **Déroulé :**
+  - « Tu veux te lancer, mais par où commencer ? » ;
+  - Amina rêve d'ouvrir son traiteur ;
+  - elle cherche en ligne : plan d'affaires ? financement ? permis ? ;
+  - « Mille sites. Mille réponses. Aucun plan clair. » ;
+  - notre spécialité ;
+  - « On a tout réuni dans un guide gratuit » ;
+  - le titre du guide ;
+  - « Ton guide t'attend » ;
+  - TÉLÉCHARGER LE GUIDE.
+
+**Campagne v5 complète :** A (crédit), B (réseau) et C (guide), toutes avec Amina, personnage fictif.
