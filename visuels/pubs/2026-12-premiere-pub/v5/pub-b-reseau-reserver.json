@@ -205,8 +205,8 @@
     "delai": 0.2
    }
   ],
-  "action": "RÉSERVER MON APPEL",
+  "action": "DEMANDER MON APPEL",
   "t_action": 0.6,
-  "note": "Choisis ton moment en ligne."
+  "note": "Remplis le formulaire, on te rappelle."
  }
 ]

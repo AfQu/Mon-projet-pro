@@ -36,9 +36,9 @@ Envoyer un message
 
 ---
 
-## Pub B, réseau : « Réserver mon appel »
+## Pub B, réseau : « Demander mon appel »
 
-Fichier : `pub-b-reseau-reserver.mp4`. Objectif Meta : Trafic ou Prospects, avec le lien de réservation (à fournir).
+Fichier : `pub-b-reseau-reserver.mp4`. Objectif Meta : Trafic, vers le formulaire « Demande de diagnostic » du site : https://affairesquebec.ca/#contact
 
 ### Texte principal
 
@@ -48,7 +48,7 @@ Amina a lancé son traiteur à Montréal. Ses plats sont bons, ses prix sont jus
 
 Chez Affaires Québec, notre spécialité, c'est d'accompagner les entrepreneurs immigrants. On t'ouvre les bonnes portes : prêteurs, partenaires, organismes.
 
-📞 Le premier appel est offert. Parle-nous de ton projet et choisis ton moment en ligne.
+📞 Le premier appel est offert. Remplis le formulaire sur notre site : on te rappelle pour parler de ton projet.
 
 Amina est un personnage fictif.
 
@@ -62,7 +62,7 @@ Affaires Québec ouvre les bonnes portes aux entrepreneurs immigrants
 
 ### Bouton
 
-Réserver
+Nous contacter (lien : https://affairesquebec.ca/#contact)
 
 ---
 

@@ -53,7 +53,7 @@ La v2 (aplats or façon Futurpreneur) a été écartée : elle copiait leur styl
 | Pub | Fichier | Durée | Appel à l'action |
 |---|---|---|---|
 | A — Crédit | `v3/pub-a-credit-message.mp4` | 12 s | « Écris-nous PROJET » / ENVOIE-NOUS UN MESSAGE |
-| B — Réseau | `v3/pub-b-reseau-reserver.mp4` | 13 s | RÉSERVER MON APPEL (1er appel offert) |
+| B — Réseau | `v3/pub-b-reseau-reserver.mp4` | 13 s | DEMANDER MON APPEL (1er appel offert, formulaire du site) |
 | C — Guide | `v3/pub-c-demarches-guide.mp4` | 13 s | TÉLÉCHARGER LE GUIDE (gratuit, PDF) |
 
 Outil : `visuels/outils/pub.py` (cartes en JSON, voir l'en-tête du script).
@@ -117,3 +117,5 @@ Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien d
 **Pub C, fin modifiée :** « Commente GUIDE », avec le cadre « ON TE L'ENVOIE EN PRIVÉ » et « Gratuit, en PDF ». Il n'y a plus besoin de page de téléchargement : le PDF (`assets/guide-entrepreneur-immigrant.pdf`) part en message privé.
 - **Réponse en commentaire :** « Merci ! On t'envoie le guide en privé. »
 - **Message privé type :** « Bonjour ! Voici ton guide gratuit : Le guide de l'entrepreneur immigrant au Canada [PDF]. Tu as un projet en tête ? Dis-nous en deux lignes ce que tu veux lancer, on pourra t'orienter. »
+
+**Pub B, fin modifiée :** le lien mène au formulaire « Demande de diagnostic » du site (https://affairesquebec.ca/#contact), pas à un agenda. La fin devient « DEMANDER MON APPEL » avec « Remplis le formulaire, on te rappelle. ». Bouton Meta : « Nous contacter ».
