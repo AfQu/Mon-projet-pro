@@ -5,7 +5,7 @@ Identité (références/marque.md) : fond noir chaud #231F20 et arche AQ en fili
 logo officiel en fin (jamais redessiné), beaucoup d'espace, jamais de bleu.
 Rythme (inspiré des pubs qui performent) : une idée par carte, cartes de 1 à 2 s calées sur le tempo
 (120 BPM, 1 temps = 0,5 s), coupes franches sur le temps, un mot clé plus grand souligné d'un filet or,
-musique présente dès la 1re seconde, appel à l'action répété à la fin, 12 s environ pour boucler.
+musique présente dès la 1re seconde, effets sonores vidIQ (visuels/outils/sons), appel à l'action répété à la fin, 12 s environ pour boucler.
 
 Usage :
   python3 visuels/outils/pub.py cartes.json sortie.mp4
@@ -124,7 +124,19 @@ def carte(img, c, lt, t):
     if not c.get("logo"): signature(img)
 
 
-def musique(T, cuts, out):
+SONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sons")
+
+
+def _son(nom, SR=44100):
+    """Effet de la bibliothèque vidIQ (visuels/outils/sons), en mono 44,1 kHz."""
+    with wave.open(os.path.join(SONS, nom + ".wav")) as w:
+        sr, ch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype={2: np.int16, 4: np.int32}[sw]).astype(float)
+    x = x.reshape(-1, ch).mean(axis=1) / (2 ** (8 * sw - 1))
+    return np.interp(np.arange(0, len(x) * SR / sr) * sr / SR, np.arange(len(x)), x)
+
+
+def musique(T, cuts, out, cartes=None, starts=None):
     """Pulsation 120 BPM dès la 1re seconde (grosse caisse, charleston, basse, arpège), accent sur chaque coupe."""
     SR = 44100; N = int(SR * T); o = np.zeros(N); b_ = TEMPS
     def add(sig, s):
@@ -147,10 +159,19 @@ def musique(T, cuts, out):
         for k in range(2):
             tq = np.arange(int(0.2 * SR)) / SR; m = ch[(b * 2 + k) % 3] + 12
             add(0.05 * (np.sin(2 * np.pi * nf(m) * tq) + 0.4 * np.sin(4 * np.pi * nf(m) * tq)) * np.exp(-tq * 16), s + k * b_ / 2)
-    for c in cuts:  # petit impact grave + souffle bref sur chaque coupe
-        ti = np.arange(int(0.4 * SR)) / SR; add(0.35 * np.sin(2 * np.pi * 55 * ti) * np.exp(-ti * 6), c)
-        tw = np.arange(int(0.2 * SR)) / SR; nz = np.convolve(rng.standard_normal(len(tw)), np.ones(8) / 8, "same")
-        add(0.12 * nz * (tw / 0.2) ** 2, c - 0.2)
+    if os.path.isdir(SONS) and cartes:  # effets vidIQ : whoosh sur les coupes, impact sur le mot clé, pop sur l'appel à l'action
+        wh, sw_, im, po = _son("whoosh"), _son("swish"), _son("impact"), _son("pop")
+        for k, c in enumerate(cuts, 1):
+            add(0.5 * (wh if cartes[k].get("transition") == "volet" else sw_), c - 0.18)
+        for c, st in zip(cartes, starts):
+            for j, l in enumerate(c.get("lignes", [])):
+                if l.get("cle") and st > 0: add(0.45 * im, st + l.get("delai", 0.05 + 0.15 * j))
+            if c.get("action"): add(0.4 * po, st + c.get("t_action", 0.5))
+    else:
+        for c in cuts:  # petit impact grave + souffle bref sur chaque coupe
+            ti = np.arange(int(0.4 * SR)) / SR; add(0.35 * np.sin(2 * np.pi * 55 * ti) * np.exp(-ti * 6), c)
+            tw = np.arange(int(0.2 * SR)) / SR; nz = np.convolve(rng.standard_normal(len(tw)), np.ones(8) / 8, "same")
+            add(0.12 * nz * (tw / 0.2) ** 2, c - 0.2)
     o[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR))
     o = o / (np.abs(o).max() + 1e-9) * 0.85
     with wave.open(out, "wb") as w:
@@ -171,7 +192,7 @@ def main(path, out):
             if cartes[k].get("transition") == "volet" and 0 <= u <= 1: reel.transition(img, "volet", u)
         if t > T - 0.4: img.alpha_composite(Image.new("RGBA", (W, H), NOIR + (int(255 * cl((t - (T - 0.4)) / 0.4)),)))
         img.convert("RGB").save(f"{tmp}/{fr:04d}.png")
-    wav = os.path.join(tmp, "m.wav"); musique(T, cuts, wav)
+    wav = os.path.join(tmp, "m.wav"); musique(T, cuts, wav, cartes, starts)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/%04d.png", "-i", wav,
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-b:v", "2200k", "-maxrate", "2600k", "-bufsize", "4400k",
                     "-preset", "slow", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out], check=True)
