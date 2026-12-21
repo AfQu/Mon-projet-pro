@@ -1,5 +1,70 @@
 {
   "semaine": "2026-12-21",
   "fuseau": "America/Montreal",
-  "publications": []
+  "publications": [
+    {
+      "date": "2026-12-21",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Les Fêtes, un bon moment pour ton réseau » (spécial Fêtes)",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-reseau/01.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/02.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/03.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/04.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-reseau/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-21",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Ton réseau pendant les Fêtes »",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-reseau/05-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-reseau/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-24",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Bonnes fêtes » (Cabinet)",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-voeux/01.png",
+        "visuels/semaines/2026-12-21/fetes-voeux/02.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-voeux/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-24",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Bonnes fêtes »",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-voeux/03-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-voeux/legendes.md",
+      "statut": "à publier"
+    }
+  ]
 }

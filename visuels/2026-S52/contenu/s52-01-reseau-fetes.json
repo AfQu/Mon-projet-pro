@@ -1,0 +1,28 @@
+{
+ "id": "s52-01-reseau-fetes",
+ "titre": "Les Fêtes, un bon moment pour ton réseau",
+ "format": "post",
+ "pilier": "Valeur ajoutée — réseau — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Spécial Fêtes",
+   "titre": "Les Fêtes, un bon moment pour ton réseau.",
+   "sous_titre": "4 gestes simples à faire avant janvier."},
+  {"gabarit": "ressources", "surtitre": "Avant janvier", "titre": "4 gestes pour ton réseau",
+   "items": [
+    {"nom": "Envoie tes vœux", "texte": "Un message personnel à chaque personne qui t'a aidé cette année."},
+    {"nom": "Dis merci", "texte": "À la conseillère, au banquier ou au client qui t'a ouvert une porte."},
+    {"nom": "Sors un peu", "texte": "Les rencontres de fin d'année des organismes et des chambres de commerce sont faites pour ça."},
+    {"nom": "Prépare la rentrée", "texte": "Note 3 personnes à rappeler dès la première semaine de janvier."}
+   ]},
+  {"gabarit": "ressources", "surtitre": "Bon à savoir", "titre": "Pendant les Fêtes, tout ralentit",
+   "items": [
+    {"nom": "Les horaires", "texte": "Beaucoup de bureaux et d'organismes réduisent leurs horaires. Vérifie avant de te déplacer."},
+    {"nom": "Le bon message", "texte": "Un vœu court et personnel marque plus qu'une carte toute faite."},
+    {"nom": "Affaires Québec", "texte": "On t'ouvre notre réseau : organismes, prêteurs et partenaires d'affaires."}
+   ]},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Affaires Québec",
+   "titre": "Bonnes fêtes !", "taille": "l",
+   "sous_titre": "Réserve ton appel de cadrage sans frais pour janvier<br>sur affairesquebec.ca",
+   "note": "Toute l'équipe te souhaite une belle fin d'année."}
+ ]
+}

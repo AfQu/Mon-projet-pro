@@ -1,0 +1,26 @@
+{
+ "id": "s52-03-bonnes-fetes",
+ "titre": "Bonnes fêtes",
+ "format": "post",
+ "pilier": "Cabinet — vœux — tutoiement",
+ "slides": [
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Affaires Québec",
+   "titre": "Bonnes fêtes !",
+   "taille": "l",
+   "sous_titre": "Merci aux entrepreneurs, aux organismes et aux partenaires qui ont avancé avec nous cette année.",
+   "note": "Rouba, Rénald et toute l'équipe. On se retrouve en janvier."
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "En janvier",
+   "titre": "On reprend ensemble.",
+   "taille": "l",
+   "sous_titre": "Structurer. Financer. Démontrer.<br>Appel de cadrage sans frais sur affairesquebec.ca",
+   "note": "Bonnes fêtes de toute l'équipe d'Affaires Québec."
+  }
+ ]
+}
