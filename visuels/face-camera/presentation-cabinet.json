@@ -1,0 +1,107 @@
+{
+ "source": "sources/presentation-cabinet.mp4",
+ "garder": [
+  [
+   0.0,
+   28.0
+  ],
+  [
+   29.0,
+   35.9
+  ],
+  [
+   36.9,
+   45.6
+  ]
+ ],
+ "titre": [
+  "De l'idée",
+  "à l'exécution"
+ ],
+ "sous_titres": [
+  [
+   0.0,
+   2.3,
+   "Vous avez un *projet*,"
+  ],
+  [
+   2.3,
+   3.9,
+   "mais il vous manque le chemin"
+  ],
+  [
+   3.9,
+   6.5,
+   "entre *l'idée et l'exécution* ?"
+  ],
+  [
+   6.5,
+   8.9,
+   "Bienvenue chez *Affaires Québec*."
+  ],
+  [
+   8.9,
+   12.2,
+   "Notre métier, c'est de rendre *l'ambition opérable*."
+  ],
+  [
+   12.2,
+   14.9,
+   "Avec une approche *humaine et pédagogique*,"
+  ],
+  [
+   14.9,
+   17.8,
+   "nous *clarifions* votre cap, nous vous *outillons*"
+  ],
+  [
+   17.8,
+   21.4,
+   "et surtout nous vous *connectons* avec les bons interlocuteurs."
+  ],
+  [
+   21.4,
+   25.9,
+   "Que vous soyez au *Québec*, en *Afrique*, en *Europe* et aux *Caraïbes*,"
+  ],
+  [
+   25.9,
+   28.0,
+   "partout où votre projet doit avancer."
+  ],
+  [
+   28.0,
+   30.3,
+   "*Affaires Québec*, c'est un cabinet"
+  ],
+  [
+   30.3,
+   34.9,
+   "qui relie *compétences, stratégies et écosystèmes*."
+  ],
+  [
+   34.9,
+   38.2,
+   "Concrètement, vous gagnez un *plan actionnable*,"
+  ],
+  [
+   38.2,
+   39.9,
+   "un *dossier crédible*,"
+  ],
+  [
+   39.9,
+   43.6,
+   "des *rencontres mieux préparées* et des *alliances pertinentes*."
+  ]
+ ],
+ "fin": {
+  "duree": 3.0,
+  "lignes": [
+   "Parlez-nous de",
+   "votre projet."
+  ],
+  "action": "AFFAIRESQUEBEC.CA",
+  "note": "Ou écrivez-nous en message privé."
+ }
+}
