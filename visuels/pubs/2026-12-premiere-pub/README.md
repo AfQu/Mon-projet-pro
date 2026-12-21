@@ -113,3 +113,7 @@ Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien d
   - TÉLÉCHARGER LE GUIDE.
 
 **Campagne v5 complète :** A (crédit), B (réseau) et C (guide), toutes avec Amina, personnage fictif.
+
+**Pub C, fin modifiée :** « Commente GUIDE », avec le cadre « ON TE L'ENVOIE EN PRIVÉ » et « Gratuit, en PDF ». Il n'y a plus besoin de page de téléchargement : le PDF (`assets/guide-entrepreneur-immigrant.pdf`) part en message privé.
+- **Réponse en commentaire :** « Merci ! On t'envoie le guide en privé. »
+- **Message privé type :** « Bonjour ! Voici ton guide gratuit : Le guide de l'entrepreneur immigrant au Canada [PDF]. Tu as un projet en tête ? Dis-nous en deux lignes ce que tu veux lancer, on pourra t'orienter. »

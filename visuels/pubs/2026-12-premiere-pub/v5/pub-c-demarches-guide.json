@@ -187,17 +187,17 @@
   "logo": true,
   "lignes": [
    {
-    "t": "Télécharge",
+    "t": "Commente",
     "taille": "m"
    },
    {
-    "t": "le guide.",
-    "taille": "l",
+    "t": "GUIDE",
+    "taille": "xl",
     "cle": true,
     "delai": 0.2
    }
   ],
-  "action": "TÉLÉCHARGER LE GUIDE",
+  "action": "ON TE L'ENVOIE EN PRIVÉ",
   "t_action": 0.6,
   "note": "Gratuit, en PDF."
  }
