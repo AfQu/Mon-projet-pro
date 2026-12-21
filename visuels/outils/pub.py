@@ -76,8 +76,27 @@ def signature(img):
     _colle(img, _tuile("AFFAIRES QUÉBEC", font("n", 34), OR, espace=14), W / 2, 1600)
 
 
+_IMG = {}
+def _illustration(img, c, lt):
+    """Illustration (dessin or sur noir) en haut de carte : bords fondus dans le fond, zoom lent, apparition douce.
+    Clés : "image" (chemin relatif au JSON), "y_image" (centre, 640), "l_image" (largeur, 860),
+    "fondu_image" (false pour enchaîner sans fondu quand la carte précédente montre la même image), "zoom_depart"."""
+    k = (c["image"], c.get("l_image", 860))
+    if k not in _IMG:
+        im = Image.open(c["image"]).convert("RGBA"); lw = k[1]
+        im = im.resize((lw, int(im.height * lw / im.width)), Image.LANCZOS)
+        m = Image.new("L", im.size, 0); dm = ImageDraw.Draw(m); b = 90
+        for i in range(b):  # masque : bords progressivement transparents
+            dm.rectangle([i, i, im.width - 1 - i, im.height - 1 - i], fill=int(255 * (i / b) ** 1.5))
+        im.putalpha(m); _IMG[k] = im
+    im = _IMG[k]; z = c.get("zoom_depart", 1.0) + 0.025 * lt
+    a = 1.0 if c.get("fondu_image") is False else cl(lt / 0.45)
+    _colle(img, im.copy(), W / 2, c.get("y_image", 640), a=a, sc=z)
+
+
 def carte(img, c, lt, t):
     fond(img, t)
+    if c.get("image"): _illustration(img, c, lt)
     d = ImageDraw.Draw(img)
     y0 = c.get("haut", None)
     if c.get("logo"):
@@ -122,7 +141,7 @@ def carte(img, c, lt, t):
             if c.get("note"):
                 _colle(img, _tuile(c["note"], font("n", 42), CLAIR), W / 2, yb + 130, a=cl((lt - ta - 0.3) / 0.3))
     if c.get("mention"):  # petite mention (ex. « Personnage fictif »)
-        _colle(img, _tuile(c["mention"], font("n", 30), OR_ATT), W / 2, 1470, a=cl(lt / 0.3))
+        _colle(img, _tuile(c["mention"], font("n", 30), OR_ATT), W / 2, 1500, a=cl(lt / 0.3))
     if not c.get("logo"): signature(img)
 
 
@@ -181,7 +200,9 @@ def musique(T, cuts, out, cartes=None, starts=None):
 
 
 def main(path, out):
-    cartes = json.load(open(path))
+    cartes = json.load(open(path)); base = os.path.dirname(os.path.abspath(path))
+    for c in cartes:
+        if c.get("image"): c["image"] = os.path.join(base, c["image"])
     starts, t = [], 0.0
     for c in cartes: starts.append(t); t += float(c.get("duree", 1.5))
     T = t; cuts = starts[1:]; tmp = tempfile.mkdtemp()

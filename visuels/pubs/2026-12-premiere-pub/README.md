@@ -77,3 +77,13 @@ Source des leçons : `aq/veille/2026-12-21-vidiq-reels-qui-cartonnent.md`. Même
 | A — Crédit | `v4/pub-a-credit-message.mp4` | 14 s |
 | B — Réseau | `v4/pub-b-reseau-reserver.mp4` | 13 s |
 | C — Guide | `v4/pub-c-demarches-guide.mp4` | 13 s |
+
+## Version 5 : pub A centrée sur Amina (21 déc.)
+
+Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien de son projet.
+
+**Ce qui change dans `v5/pub-a-credit-message.mp4` (25 s) :**
+- **Rythme :** les cartes d'Amina durent 2,5 à 3 s.
+- **Son projet :** un service traiteur pour les bureaux du quartier, avec des recettes prêtes et des premiers clients.
+- **Ses dessins :** 3 illustrations au trait or sur noir, générées avec vidIQ (36 crédits) et rangées dans `v5/illustrations/` : en cuisine, à la banque, sûre d'elle avec son dossier. La mention « Personnage fictif » est à l'écran.
+- **Retour au spectateur :** « Structurer. Financer. Démontrer. », puis « Et toi ? C'est quoi ton projet ? », et la fin « Commente PROJET ».

@@ -1,0 +1,236 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Avant de demander",
+    "taille": "m"
+   },
+   {
+    "t": "un prêt,",
+    "taille": "l"
+   },
+   {
+    "t": "regarde ça.",
+    "taille": "xl",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-1-cuisine-cadre.jpg",
+  "mention": "Personnage fictif",
+  "lignes": [
+   {
+    "t": "Voici Amina.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.5
+   },
+   {
+    "t": "Arrivée à Montréal il y a un an.",
+    "taille": "s",
+    "delai": 1.1
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 2.5,
+  "transition": "coupe",
+  "image": "illustrations/amina-1-cuisine-cadre.jpg",
+  "fondu_image": false,
+  "zoom_depart": 1.075,
+  "lignes": [
+   {
+    "t": "Sa passion : la cuisine.",
+    "taille": "s"
+   },
+   {
+    "t": "Son projet : un traiteur",
+    "taille": "m",
+    "cle": true,
+    "delai": 0.4
+   },
+   {
+    "t": "pour les bureaux du quartier.",
+    "taille": "s",
+    "delai": 0.9
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Ses recettes sont prêtes.",
+    "taille": "s"
+   },
+   {
+    "t": "Ses premiers clients",
+    "taille": "l",
+    "delai": 0.4
+   },
+   {
+    "t": "aussi.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.7
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 2.5,
+  "image": "illustrations/amina-2-banque-cadre.jpg",
+  "lignes": [
+   {
+    "t": "Pour s'équiper, elle demande un prêt.",
+    "taille": "s"
+   },
+   {
+    "t": "La banque veut",
+    "taille": "s",
+    "delai": 0.6
+   },
+   {
+    "t": "son historique de crédit.",
+    "taille": "m",
+    "cle": true,
+    "delai": 0.8
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "…mais elle vient",
+    "taille": "m"
+   },
+   {
+    "t": "d'arriver.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-3-dossier-cadre.jpg",
+  "lignes": [
+   {
+    "t": "Avec elle, on monte un dossier",
+    "taille": "s"
+   },
+   {
+    "t": "que la banque",
+    "taille": "m",
+    "delai": 0.4
+   },
+   {
+    "t": "comprend.",
+    "taille": "m",
+    "cle": true,
+    "delai": 0.7
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Structurer.",
+    "taille": "m",
+    "delai": 0.05
+   },
+   {
+    "t": "Financer.",
+    "taille": "m",
+    "delai": 0.4
+   },
+   {
+    "t": "Démontrer.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.75
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Et toi ?",
+    "taille": "s"
+   },
+   {
+    "t": "C'est quoi",
+    "taille": "l",
+    "delai": 0.3
+   },
+   {
+    "t": "ton projet ?",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.6
+   }
+  ]
+ },
+ {
+  "duree": 3.5,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Commente",
+    "taille": "m"
+   },
+   {
+    "t": "PROJET",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "OU ÉCRIS-NOUS EN PRIVÉ",
+  "t_action": 0.6,
+  "note": "On te répond personnellement."
+ }
+]
