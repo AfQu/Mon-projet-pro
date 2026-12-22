@@ -3,37 +3,36 @@
   "fuseau": "America/Montreal",
   "publications": [
     {
-      "date": "2026-12-21",
-      "heure": "18:30",
-      "plateformes": [
-        "instagram",
-        "facebook"
-      ],
-      "type": "carrousel",
-      "titre": "Carrousel « Entreprendre en Chaudière-Appalaches : par où commencer ? »",
-      "fichiers": [
-        "visuels/semaines/2026-12-14/region/01.png",
-        "visuels/semaines/2026-12-14/region/02.png",
-        "visuels/semaines/2026-12-14/region/03.png",
-        "visuels/semaines/2026-12-14/region/04.png",
-        "visuels/semaines/2026-12-14/region/05.png"
-      ],
-      "legendes": "visuels/semaines/2026-12-14/region/legendes.md",
-      "statut": "publié"
-    },
-    {
       "date": "2026-12-22",
       "heure": "18:30",
       "plateformes": [
         "instagram",
         "facebook"
       ],
-      "type": "reel",
-      "titre": "Reel « Signer son premier bail commercial » (problématique, style conversation)",
+      "type": "carrousel",
+      "titre": "Carrousel « Les Fêtes, un bon moment pour ton réseau » (spécial Fêtes)",
       "fichiers": [
-        "visuels/semaines/2026-12-14/probleme/reel.mp4"
+        "visuels/semaines/2026-12-21/fetes-reseau/01.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/02.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/03.png",
+        "visuels/semaines/2026-12-21/fetes-reseau/04.png"
       ],
-      "legendes": "visuels/semaines/2026-12-14/probleme/legendes.md",
+      "legendes": "visuels/semaines/2026-12-21/fetes-reseau/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-22",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Ton réseau pendant les Fêtes »",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-reseau/05-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-reseau/legendes.md",
       "statut": "à publier"
     },
     {
@@ -44,11 +43,42 @@
         "facebook"
       ],
       "type": "reel",
-      "titre": "Reel vidéo « Entreprendre en Chaudière-Appalaches »",
+      "titre": "Reel « Ton bilan avant de fermer l'année » (spécial Fêtes)",
       "fichiers": [
-        "visuels/semaines/2026-12-14/region/reel.mp4"
+        "visuels/semaines/2026-12-21/fetes-bilan/reel.mp4"
       ],
-      "legendes": "visuels/semaines/2026-12-14/region/legendes.md",
+      "legendes": "visuels/semaines/2026-12-21/fetes-bilan/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-24",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Bonnes fêtes » (Cabinet)",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-voeux/01.png",
+        "visuels/semaines/2026-12-21/fetes-voeux/02.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-voeux/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-24",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Bonnes fêtes »",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/fetes-voeux/03-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/fetes-voeux/legendes.md",
       "statut": "à publier"
     }
   ]

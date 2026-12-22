@@ -1,0 +1,204 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Tu veux te lancer,",
+    "taille": "m"
+   },
+   {
+    "t": "mais par où",
+    "taille": "l"
+   },
+   {
+    "t": "commencer ?",
+    "taille": "l",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-1-cuisine-cadre.jpg",
+  "mention": "Personnage fictif",
+  "lignes": [
+   {
+    "t": "Voici Amina.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.5
+   },
+   {
+    "t": "Elle rêve d'ouvrir son traiteur.",
+    "taille": "s",
+    "delai": 1.1
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-4-telephone-cadre.jpg",
+  "lignes": [
+   {
+    "t": "Elle cherche en ligne :",
+    "taille": "s",
+    "delai": 0.2
+   },
+   {
+    "t": "plan d'affaires ? financement ?",
+    "taille": "m",
+    "delai": 0.6
+   },
+   {
+    "t": "permis ?",
+    "taille": "m",
+    "cle": true,
+    "delai": 1.1
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Mille sites.",
+    "taille": "m",
+    "delai": 0.05
+   },
+   {
+    "t": "Mille réponses.",
+    "taille": "m",
+    "delai": 0.45
+   },
+   {
+    "t": "Aucun plan clair.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.85
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 2.5,
+  "picto": "document",
+  "y_picto": 560,
+  "centre": 1080,
+  "lignes": [
+   {
+    "t": "On a tout réuni",
+    "taille": "s",
+    "delai": 0.4
+   },
+   {
+    "t": "dans un guide",
+    "taille": "m",
+    "delai": 0.6
+   },
+   {
+    "t": "gratuit.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.9
+   }
+  ]
+ },
+ {
+  "l_image": 700,
+  "y_image": 555,
+  "centre": 1225,
+  "duree": 3.0,
+  "image": "illustrations/amina-3-dossier-cadre.jpg",
+  "lignes": [
+   {
+    "t": "Le guide de l'entrepreneur",
+    "taille": "s"
+   },
+   {
+    "t": "immigrant au Canada :",
+    "taille": "s",
+    "delai": 0.2
+   },
+   {
+    "t": "ce que personne ne te dit",
+    "taille": "m",
+    "cle": true,
+    "delai": 0.6
+   },
+   {
+    "t": "avant de te lancer.",
+    "taille": "m",
+    "delai": 1.0
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Et toi ?",
+    "taille": "s"
+   },
+   {
+    "t": "Ton guide",
+    "taille": "l",
+    "delai": 0.3
+   },
+   {
+    "t": "t'attend.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.6
+   }
+  ]
+ },
+ {
+  "duree": 3.5,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Commente",
+    "taille": "m"
+   },
+   {
+    "t": "GUIDE",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "ON TE L'ENVOIE EN PRIVÉ",
+  "t_action": 0.6,
+  "note": "Gratuit, en PDF."
+ }
+]

@@ -1,0 +1,139 @@
+{
+ "source": "sources/methode-3-etapes.mp4",
+ "garder": [
+  [
+   0.55,
+   16.0
+  ],
+  [
+   18.0,
+   58.6
+  ],
+  [
+   61.9,
+   65.6
+  ]
+ ],
+ "titre": [
+  "Notre méthode",
+  "en 3 étapes"
+ ],
+ "sous_titres": [
+  [
+   0.0,
+   2.3,
+   "Dans un marché mondial *exigeant*,"
+  ],
+  [
+   2.3,
+   4.6,
+   "beaucoup d'entrepreneurs se heurtent aux *mêmes obstacles*."
+  ],
+  [
+   4.6,
+   6.6,
+   "Des *dossiers de financement* complexes,"
+  ],
+  [
+   6.6,
+   8.75,
+   "un *réseau* qui n'ouvre pas les bonnes portes,"
+  ],
+  [
+   8.75,
+   11.05,
+   "des *codes d'affaires* qui changent d'un pays à l'autre,"
+  ],
+  [
+   11.05,
+   12.6,
+   "la *charge mentale*,"
+  ],
+  [
+   12.6,
+   15.45,
+   "et surtout beaucoup d'informations, mais *peu de méthodes*."
+  ],
+  [
+   15.45,
+   19.8,
+   "Notre démarche tient en *3 étapes simples*."
+  ],
+  [
+   19.8,
+   23.3,
+   "*Clarifier* : on établit un diagnostic 360 de votre projet."
+  ],
+  [
+   23.3,
+   25.9,
+   "On précise votre *positionnement*."
+  ],
+  [
+   25.9,
+   30.4,
+   "On vous équipe avec une *feuille de route 30-60-90*"
+  ],
+  [
+   30.4,
+   32.6,
+   "pour *décider vite et bien*."
+  ],
+  [
+   32.6,
+   36.9,
+   "*Outiller* : on vous équipe avec des modèles prêts à l'emploi,"
+  ],
+  [
+   36.9,
+   41.6,
+   "des listes de financement, des pitchs et la préparation de vos *rendez-vous clés*."
+  ],
+  [
+   41.6,
+   46.1,
+   "*Connecter* : on vous met en relation avec les *bons partenaires* au bon moment."
+  ],
+  [
+   46.1,
+   51.6,
+   "Bailleurs, partenaires financiers, incubateurs, banquiers,"
+  ],
+  [
+   51.6,
+   56.05,
+   "en lisant avec vous les *codes interculturels* qui font parfois la différence en affaires."
+  ],
+  [
+   56.05,
+   59.75,
+   "On vous écoute, on clarifie et *on avance ensemble*."
+  ]
+ ],
+ "chapitres": [
+  [
+   19.8,
+   32.6,
+   "1 · Clarifier"
+  ],
+  [
+   32.6,
+   41.6,
+   "2 · Outiller"
+  ],
+  [
+   41.6,
+   56.05,
+   "3 · Connecter"
+  ]
+ ],
+ "fin": {
+  "duree": 3.0,
+  "lignes": [
+   "Parlez-nous de",
+   "votre projet."
+  ],
+  "action": "AFFAIRESQUEBEC.CA",
+  "note": "Ou écrivez-nous en message privé."
+ }
+}

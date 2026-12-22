@@ -5,7 +5,7 @@ Identité (références/marque.md) : fond noir chaud #231F20 et arche AQ en fili
 logo officiel en fin (jamais redessiné), beaucoup d'espace, jamais de bleu.
 Rythme (inspiré des pubs qui performent) : une idée par carte, cartes de 1 à 2 s calées sur le tempo
 (120 BPM, 1 temps = 0,5 s), coupes franches sur le temps, un mot clé plus grand souligné d'un filet or,
-musique présente dès la 1re seconde, appel à l'action répété à la fin, 12 s environ pour boucler.
+musique présente dès la 1re seconde, effets sonores vidIQ (visuels/outils/sons), appel à l'action répété à la fin, 12 s environ pour boucler.
 
 Usage :
   python3 visuels/outils/pub.py cartes.json sortie.mp4
@@ -14,7 +14,7 @@ cartes.json = liste de cartes :
   {"duree": 1.5, "transition": "coupe" | "volet",
    "surtitre": "ÇA TE PARLE ?",
    "lignes": [{"t": "Tu veux lancer", "taille": "s|m|l|xl", "cle": true, "delai": 0.2}],
-   "logo": true, "action": "ÉCRIS-NOUS « PROJET »", "note": "en message privé"}
+   "logo": true, "action": "ÉCRIS-NOUS « PROJET »", "note": "en message privé", "mention": "Personnage fictif"}
 - taille : s = DM Sans clair ; m / l / xl = serif or de plus en plus grand.
 - cle : mot clé (filet or qui se trace dessous, petite pulsation sur le temps).
 - La 1re carte est entièrement visible dès la 1re image (accroche).
@@ -76,8 +76,27 @@ def signature(img):
     _colle(img, _tuile("AFFAIRES QUÉBEC", font("n", 34), OR, espace=14), W / 2, 1600)
 
 
+_IMG = {}
+def _illustration(img, c, lt):
+    """Illustration (dessin or sur noir) en haut de carte : bords fondus dans le fond, zoom lent, apparition douce.
+    Clés : "image" (chemin relatif au JSON), "y_image" (centre, 640), "l_image" (largeur, 860),
+    "fondu_image" (false pour enchaîner sans fondu quand la carte précédente montre la même image), "zoom_depart"."""
+    k = (c["image"], c.get("l_image", 860))
+    if k not in _IMG:
+        im = Image.open(c["image"]).convert("RGBA"); lw = k[1]
+        im = im.resize((lw, int(im.height * lw / im.width)), Image.LANCZOS)
+        m = Image.new("L", im.size, 0); dm = ImageDraw.Draw(m); b = 90
+        for i in range(b):  # masque : bords progressivement transparents
+            dm.rectangle([i, i, im.width - 1 - i, im.height - 1 - i], fill=int(255 * (i / b) ** 1.5))
+        im.putalpha(m); _IMG[k] = im
+    im = _IMG[k]; z = c.get("zoom_depart", 1.0) + 0.025 * lt
+    a = 1.0 if c.get("fondu_image") is False else cl(lt / 0.45)
+    _colle(img, im.copy(), W / 2, c.get("y_image", 640), a=a, sc=z)
+
+
 def carte(img, c, lt, t):
     fond(img, t)
+    if c.get("image"): _illustration(img, c, lt)
     d = ImageDraw.Draw(img)
     y0 = c.get("haut", None)
     if c.get("logo"):
@@ -121,10 +140,24 @@ def carte(img, c, lt, t):
             _colle(img, box, W / 2, yb, a=a, sc=sc)
             if c.get("note"):
                 _colle(img, _tuile(c["note"], font("n", 42), CLAIR), W / 2, yb + 130, a=cl((lt - ta - 0.3) / 0.3))
+    if c.get("mention"):  # petite mention (ex. « Personnage fictif »)
+        _colle(img, _tuile(c["mention"], font("n", 30), OR_ATT), W / 2, 1500, a=cl(lt / 0.3))
     if not c.get("logo"): signature(img)
 
 
-def musique(T, cuts, out):
+SONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sons")
+
+
+def _son(nom, SR=44100):
+    """Effet de la bibliothèque vidIQ (visuels/outils/sons), en mono 44,1 kHz."""
+    with wave.open(os.path.join(SONS, nom + ".wav")) as w:
+        sr, ch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype={2: np.int16, 4: np.int32}[sw]).astype(float)
+    x = x.reshape(-1, ch).mean(axis=1) / (2 ** (8 * sw - 1))
+    return np.interp(np.arange(0, len(x) * SR / sr) * sr / SR, np.arange(len(x)), x)
+
+
+def musique(T, cuts, out, cartes=None, starts=None):
     """Pulsation 120 BPM dès la 1re seconde (grosse caisse, charleston, basse, arpège), accent sur chaque coupe."""
     SR = 44100; N = int(SR * T); o = np.zeros(N); b_ = TEMPS
     def add(sig, s):
@@ -147,10 +180,19 @@ def musique(T, cuts, out):
         for k in range(2):
             tq = np.arange(int(0.2 * SR)) / SR; m = ch[(b * 2 + k) % 3] + 12
             add(0.05 * (np.sin(2 * np.pi * nf(m) * tq) + 0.4 * np.sin(4 * np.pi * nf(m) * tq)) * np.exp(-tq * 16), s + k * b_ / 2)
-    for c in cuts:  # petit impact grave + souffle bref sur chaque coupe
-        ti = np.arange(int(0.4 * SR)) / SR; add(0.35 * np.sin(2 * np.pi * 55 * ti) * np.exp(-ti * 6), c)
-        tw = np.arange(int(0.2 * SR)) / SR; nz = np.convolve(rng.standard_normal(len(tw)), np.ones(8) / 8, "same")
-        add(0.12 * nz * (tw / 0.2) ** 2, c - 0.2)
+    if os.path.isdir(SONS) and cartes:  # effets vidIQ : whoosh sur les coupes, impact sur le mot clé, pop sur l'appel à l'action
+        wh, sw_, im, po = _son("whoosh"), _son("swish"), _son("impact"), _son("pop")
+        for k, c in enumerate(cuts, 1):
+            add(0.5 * (wh if cartes[k].get("transition") == "volet" else sw_), c - 0.18)
+        for c, st in zip(cartes, starts):
+            for j, l in enumerate(c.get("lignes", [])):
+                if l.get("cle") and st > 0: add(0.45 * im, st + l.get("delai", 0.05 + 0.15 * j))
+            if c.get("action"): add(0.4 * po, st + c.get("t_action", 0.5))
+    else:
+        for c in cuts:  # petit impact grave + souffle bref sur chaque coupe
+            ti = np.arange(int(0.4 * SR)) / SR; add(0.35 * np.sin(2 * np.pi * 55 * ti) * np.exp(-ti * 6), c)
+            tw = np.arange(int(0.2 * SR)) / SR; nz = np.convolve(rng.standard_normal(len(tw)), np.ones(8) / 8, "same")
+            add(0.12 * nz * (tw / 0.2) ** 2, c - 0.2)
     o[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR))
     o = o / (np.abs(o).max() + 1e-9) * 0.85
     with wave.open(out, "wb") as w:
@@ -158,7 +200,9 @@ def musique(T, cuts, out):
 
 
 def main(path, out):
-    cartes = json.load(open(path))
+    cartes = json.load(open(path)); base = os.path.dirname(os.path.abspath(path))
+    for c in cartes:
+        if c.get("image"): c["image"] = os.path.join(base, c["image"])
     starts, t = [], 0.0
     for c in cartes: starts.append(t); t += float(c.get("duree", 1.5))
     T = t; cuts = starts[1:]; tmp = tempfile.mkdtemp()
@@ -171,7 +215,7 @@ def main(path, out):
             if cartes[k].get("transition") == "volet" and 0 <= u <= 1: reel.transition(img, "volet", u)
         if t > T - 0.4: img.alpha_composite(Image.new("RGBA", (W, H), NOIR + (int(255 * cl((t - (T - 0.4)) / 0.4)),)))
         img.convert("RGB").save(f"{tmp}/{fr:04d}.png")
-    wav = os.path.join(tmp, "m.wav"); musique(T, cuts, wav)
+    wav = os.path.join(tmp, "m.wav"); musique(T, cuts, wav, cartes, starts)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{tmp}/%04d.png", "-i", wav,
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-b:v", "2200k", "-maxrate", "2600k", "-bufsize", "4400k",
                     "-preset", "slow", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out], check=True)

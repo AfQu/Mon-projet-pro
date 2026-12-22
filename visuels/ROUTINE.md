@@ -11,6 +11,7 @@ Entrée : `aq/thematiques/AAAA-MM-JJ.md` (date du lundi de la semaine ; format d
 **Depuis le 21 novembre 2026 (décision de Rénald), c'est cette routine qui choisit les thématiques** ; AQ Croissance (Hermès) ne les propose plus, il publie seulement.
 
 Chaque semaine, **avant de créer quoi que ce soit** :
+0. **Vérifier si la période couvre une fête ou un congé au Québec (section 3 sexies)** : si oui, adapter les thématiques à la période, sans terme religieux (« Bonnes fêtes »), et reporter les sujets prévus.
 1. Ouvrir `aq/thematiques/AAAA-MM-JJ.md` (lundi de la semaine en cours) ; le créer s'il n'existe pas. Si Rénald y a écrit des thématiques « Proposée » **remplies** (angle et pistes), les produire telles quelles. Sinon (fichier absent, vide ou squelettes « À définir »), **choisir 3 thématiques** et les écrire dans le fichier au format de `aq/thematiques/README.md`, avec la mention « Thématique choisie par la routine visuels » :
    - **Région** : une région pas encore couverte (voir `visuels/reels-journal.md`, `visuels/semaines/*/README.md` ; déjà faites : Mauricie, Lanaudière, Montréal, Capitale-Nationale, Estrie), avec chiffres officiels trouvables par recherche web ;
    - **Valeur ajoutée** : un guide concret tiré des 6 sujets de `PLAN.md` (priorité réseau et accès au marché ; financement au plus 1 fois par semaine), vérifiable sur des sources officielles ;
@@ -124,6 +125,23 @@ Chaque contenu qui liste des ressources ou des organismes (« qui contacter », 
 - la légende contient une phrase sur ce qu'AQ fait pour ce sujet, en plus du renvoi au webinaire ou à l'appel de cadrage ;
 - appuis de crédibilité autorisés (faits validés du skill) : Rénald, ancien commissaire industriel à IDÉ Trois-Rivières (utile pour la Mauricie) ; Rouba, ancienne conseillère puis directrice générale d'Entreprendre ici ; collaborations avec le MEIE, la Ville de Montréal et le MIFI. Jamais de nombre d'années ni de nom de client sans accord noté dans PLAN.md.
 Les organismes publics restent présentés comme des portes d'entrée gratuites : AQ s'ajoute, il ne les remplace pas.
+
+## 3 sexies. Périodes de fêtes au Québec (consigne de Rénald, 21 déc. 2026)
+
+Avant de choisir les thématiques, regarder si la période couvre une fête ou un congé au Québec. Si oui, **les contenus de cette période s'adaptent à la fête** : le sujet Affaires Québec reste (réseau, méthode, cabinet), mais l'angle, l'accroche et la fin parlent de la période. Les sujets « froids » prévus (fiche région, problématique) sont reportés à la semaine suivante, sans être perdus : les noter dans le `programme.json` de la semaine de report.
+
+Ton : **jamais de terme religieux**. On écrit « Bonnes fêtes », « le temps des Fêtes », « Bonne année », jamais « Joyeux Noël » ni « Pâques ». Pas de sapin, d'étoile, de crèche ni de symbole religieux dans les visuels.
+
+Repères (vérifier les dates exactes chaque année) :
+- **Temps des Fêtes** (du 24 décembre au 2 janvier) : réseau et vœux, bilan de l'année, « Bonnes fêtes », puis « Bonne année » le 31 décembre ou le 1er janvier ; reprise des sujets habituels la première semaine de janvier.
+- **Long congé du printemps** (vendredi et lundi autour de Pâques) : parler de « long congé », sans terme religieux.
+- **Journée nationale des patriotes** (lundi qui précède le 25 mai) : long congé, sans prise de position politique.
+- **Fête nationale du Québec** (24 juin) : fierté d'entreprendre au Québec, « Bonne Fête nationale ».
+- **Fête du Canada** (1er juillet) : souvent jour de déménagement au Québec ; angle local (bail, local commercial) possible.
+- **Fête du Travail** (premier lundi de septembre) : rentrée, relance des projets.
+- **Action de grâce** (deuxième lundi d'octobre) : remerciements aux partenaires.
+
+Report en cours : **Chaudière-Appalaches** (carrousel et Reel vidéo) et le Reel **« Signer son premier bail commercial »** sont programmés du 5 au 7 janvier 2027 (`visuels/semaines/2027-01-04/programme.json`) ; ne pas les refaire.
 
 ## 4. Produire
 - Contenu en JSON dans `visuels/<semaine>/contenu/`, rendu avec `python3 visuels/outils/aq.py rendre <json>` ; Reels avec `visuels/outils/reel.py`.

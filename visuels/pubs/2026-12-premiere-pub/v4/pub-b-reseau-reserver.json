@@ -1,0 +1,136 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Tu veux lancer",
+    "taille": "m"
+   },
+   {
+    "t": "ton entreprise",
+    "taille": "l"
+   },
+   {
+    "t": "au Québec ?",
+    "taille": "xl",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "picto": "boutique",
+  "y_picto": 560,
+  "centre": 1020,
+  "lignes": [
+   {
+    "t": "Bonne idée.",
+    "taille": "l"
+   },
+   {
+    "t": "Bon produit.",
+    "taille": "l",
+    "delai": 0.4
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "…mais ici,",
+    "taille": "m"
+   },
+   {
+    "t": "personne",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   },
+   {
+    "t": "ne te connaît.",
+    "taille": "m",
+    "delai": 0.5
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "On t'ouvre",
+    "taille": "m"
+   },
+   {
+    "t": "les bonnes portes.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.3
+   },
+   {
+    "t": "Prêteurs · partenaires · organismes",
+    "taille": "s",
+    "delai": 0.7
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Le premier appel",
+    "taille": "m"
+   },
+   {
+    "t": "est offert.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 3.0,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Parle-nous de",
+    "taille": "m"
+   },
+   {
+    "t": "ton projet.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "RÉSERVER MON APPEL",
+  "t_action": 0.6,
+  "note": "Choisis ton moment en ligne."
+ }
+]

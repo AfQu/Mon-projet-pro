@@ -1,0 +1,212 @@
+[
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Tu viens d'immigrer ?",
+    "taille": "s"
+   },
+   {
+    "t": "Ton produit est bon,",
+    "taille": "m"
+   },
+   {
+    "t": "mais personne",
+    "taille": "l"
+   },
+   {
+    "t": "ne te connaît ?",
+    "taille": "l",
+    "cle": true
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-1-cuisine-cadre.jpg",
+  "mention": "Personnage fictif",
+  "lignes": [
+   {
+    "t": "Voici Amina.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.5
+   },
+   {
+    "t": "Son traiteur est prêt.",
+    "taille": "s",
+    "delai": 1.1
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 2.5,
+  "transition": "coupe",
+  "image": "illustrations/amina-1-cuisine-cadre.jpg",
+  "fondu_image": false,
+  "zoom_depart": 1.075,
+  "lignes": [
+   {
+    "t": "Ses plats sont bons.",
+    "taille": "m",
+    "delai": 0.1
+   },
+   {
+    "t": "Ses prix sont justes.",
+    "taille": "m",
+    "delai": 0.7
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-4-telephone-cadre.jpg",
+  "lignes": [
+   {
+    "t": "Mais à Montréal,",
+    "taille": "s",
+    "delai": 0.3
+   },
+   {
+    "t": "personne",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.6
+   },
+   {
+    "t": "ne la connaît.",
+    "taille": "m",
+    "delai": 0.9
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Pas de réseau.",
+    "taille": "m",
+    "delai": 0.05
+   },
+   {
+    "t": "Pas de contacts.",
+    "taille": "m",
+    "delai": 0.45
+   },
+   {
+    "t": "Pas de clients.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.85
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "transition": "volet",
+  "lignes": [
+   {
+    "t": "Notre spécialité :",
+    "taille": "s"
+   },
+   {
+    "t": "les entrepreneurs",
+    "taille": "l"
+   },
+   {
+    "t": "immigrants.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.35
+   }
+  ]
+ },
+ {
+  "l_image": 780,
+  "y_image": 680,
+  "centre": 1330,
+  "duree": 3.0,
+  "image": "illustrations/amina-3-dossier-cadre.jpg",
+  "lignes": [
+   {
+    "t": "On lui ouvre",
+    "taille": "s"
+   },
+   {
+    "t": "les bonnes portes :",
+    "taille": "m",
+    "cle": true,
+    "delai": 0.4
+   },
+   {
+    "t": "prêteurs, partenaires, organismes.",
+    "taille": "s",
+    "delai": 1.0
+   }
+  ]
+ },
+ {
+  "duree": 2.0,
+  "lignes": [
+   {
+    "t": "Et toi ?",
+    "taille": "s"
+   },
+   {
+    "t": "Qui doit",
+    "taille": "l",
+    "delai": 0.3
+   },
+   {
+    "t": "te connaître ?",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.6
+   }
+  ]
+ },
+ {
+  "duree": 1.5,
+  "lignes": [
+   {
+    "t": "Le premier appel",
+    "taille": "m"
+   },
+   {
+    "t": "est offert.",
+    "taille": "xl",
+    "cle": true,
+    "delai": 0.25
+   }
+  ]
+ },
+ {
+  "duree": 3.5,
+  "transition": "volet",
+  "logo": true,
+  "lignes": [
+   {
+    "t": "Parle-nous de",
+    "taille": "m"
+   },
+   {
+    "t": "ton projet.",
+    "taille": "l",
+    "cle": true,
+    "delai": 0.2
+   }
+  ],
+  "action": "DEMANDER MON APPEL",
+  "t_action": 0.6,
+  "note": "Remplis le formulaire, on te rappelle."
+ }
+]

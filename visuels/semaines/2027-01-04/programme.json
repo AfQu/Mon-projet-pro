@@ -1,0 +1,55 @@
+{
+  "semaine": "2027-01-04",
+  "fuseau": "America/Montreal",
+  "publications": [
+    {
+      "date": "2027-01-05",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Entreprendre en Chaudière-Appalaches : par où commencer ? »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/region/01.png",
+        "visuels/semaines/2026-12-14/region/02.png",
+        "visuels/semaines/2026-12-14/region/03.png",
+        "visuels/semaines/2026-12-14/region/04.png",
+        "visuels/semaines/2026-12-14/region/05.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/region/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2027-01-06",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Signer son premier bail commercial » (problématique, style conversation)",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/probleme/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/probleme/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2027-01-07",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel vidéo « Entreprendre en Chaudière-Appalaches »",
+      "fichiers": [
+        "visuels/semaines/2026-12-14/region/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-14/region/legendes.md",
+      "statut": "à publier"
+    }
+  ]
+}

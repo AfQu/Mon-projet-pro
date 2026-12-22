@@ -53,7 +53,69 @@ La v2 (aplats or façon Futurpreneur) a été écartée : elle copiait leur styl
 | Pub | Fichier | Durée | Appel à l'action |
 |---|---|---|---|
 | A — Crédit | `v3/pub-a-credit-message.mp4` | 12 s | « Écris-nous PROJET » / ENVOIE-NOUS UN MESSAGE |
-| B — Réseau | `v3/pub-b-reseau-reserver.mp4` | 13 s | RÉSERVER MON APPEL (1er appel offert) |
+| B — Réseau | `v3/pub-b-reseau-reserver.mp4` | 13 s | DEMANDER MON APPEL (1er appel offert, formulaire du site) |
 | C — Guide | `v3/pub-c-demarches-guide.mp4` | 13 s | TÉLÉCHARGER LE GUIDE (gratuit, PDF) |
 
 Outil : `visuels/outils/pub.py` (cartes en JSON, voir l'en-tête du script).
+
+## Version 4 : leçons de la veille vidIQ (21 déc.) — version à lancer
+
+Source des leçons : `aq/veille/2026-12-21-vidiq-reels-qui-cartonnent.md`. Même identité et même rythme que la v3. Ce qui change :
+
+**Accroche ciblée (pubs B et C) :** « Tu viens d'immigrer ? Tu veux lancer ton entreprise au Québec ? ». La cible est nommée dès la 1re image, avec une formulation neutre (ni « immigrant » ni « immigrante »).
+
+**Pub A, crédit :**
+- mise en garde dès la 1re carte : « Tu viens d'immigrer ? Avant de demander un prêt, regarde ça. » ;
+- personnage : « Voici Amina. Elle veut ouvrir son traiteur à Montréal », avec la mention « Personnage fictif » à l'écran. Ce n'est pas un témoignage.
+
+**Fin de la pub A :** « Commente PROJET », avec un cadre « OU ÉCRIS-NOUS EN PRIVÉ ». Les commentaires renforcent la diffusion.
+- **Réponse en commentaire :** « Merci ! On t'écrit en privé. »
+- **Puis en message privé :** la réponse type et les 3 questions ci-dessus.
+
+| Pub | Fichier | Durée |
+|---|---|---|
+| A — Crédit | `v4/pub-a-credit-message.mp4` | 14 s |
+| B — Réseau | `v4/pub-b-reseau-reserver.mp4` | 13 s |
+| C — Guide | `v4/pub-c-demarches-guide.mp4` | 13 s |
+
+## Version 5 : pub A centrée sur Amina (21 déc.)
+
+Retour : on n'avait pas le temps de s'identifier à Amina et on ne savait rien de son projet.
+
+**Ce qui change dans `v5/pub-a-credit-message.mp4` (25 s) :**
+- **Rythme :** les cartes d'Amina durent 2,5 à 3 s.
+- **Son projet :** un service traiteur pour les bureaux du quartier, avec des recettes prêtes et des premiers clients.
+- **Ses dessins :** 3 illustrations au trait or sur noir, générées avec vidIQ (36 crédits) et rangées dans `v5/illustrations/` : en cuisine, à la banque, sûre d'elle avec son dossier. La mention « Personnage fictif » est à l'écran.
+- **Retour au spectateur :** « Structurer. Financer. Démontrer. », puis « Et toi ? C'est quoi ton projet ? », et la fin « Commente PROJET ».
+
+**Pub B v5 (`v5/pub-b-reseau-reserver.mp4`, 24 s) :** c'est l'épisode 2 d'Amina, sur le thème « personne ne la connaît ».
+- **Images :** 1 nouveau dessin vidIQ (12 crédits), `illustrations/amina-4-telephone.jpg`. Les deux autres viennent de la pub A.
+- **Déroulé :**
+  - « Ton produit est bon, mais personne ne te connaît ? » ;
+  - Amina et son traiteur prêt ;
+  - « Pas de réseau. Pas de contacts. Pas de clients. » ;
+  - « On lui ouvre les bonnes portes » ;
+  - « Et toi ? Qui doit te connaître ? » ;
+  - « Le premier appel est offert » ;
+  - RÉSERVER MON APPEL.
+- **Ce qu'on ne promet pas :** aucun résultat client inventé, on s'en tient à ce qu'AQ fait vraiment.
+
+**Pub C v5 (`v5/pub-c-demarches-guide.mp4`, 22,5 s) :** c'est l'épisode « par où commencer ? » d'Amina. Elle réutilise les dessins existants, sans crédit vidIQ.
+- **Déroulé :**
+  - « Tu veux te lancer, mais par où commencer ? » ;
+  - Amina rêve d'ouvrir son traiteur ;
+  - elle cherche en ligne : plan d'affaires ? financement ? permis ? ;
+  - « Mille sites. Mille réponses. Aucun plan clair. » ;
+  - notre spécialité ;
+  - « On a tout réuni dans un guide gratuit » ;
+  - le titre du guide ;
+  - « Ton guide t'attend » ;
+  - TÉLÉCHARGER LE GUIDE.
+
+**Campagne v5 complète :** A (crédit), B (réseau) et C (guide), toutes avec Amina, personnage fictif.
+
+**Pub C, fin modifiée :** « Commente GUIDE », avec le cadre « ON TE L'ENVOIE EN PRIVÉ » et « Gratuit, en PDF ». Il n'y a plus besoin de page de téléchargement : le PDF (`assets/guide-entrepreneur-immigrant.pdf`) part en message privé.
+- **Réponse en commentaire :** « Merci ! On t'envoie le guide en privé. »
+- **Message privé type :** « Bonjour ! Voici ton guide gratuit : Le guide de l'entrepreneur immigrant au Canada [PDF]. Tu as un projet en tête ? Dis-nous en deux lignes ce que tu veux lancer, on pourra t'orienter. »
+
+**Pub B, fin modifiée :** le lien mène au formulaire « Demande de diagnostic » du site (https://affairesquebec.ca/#contact), pas à un agenda. La fin devient « DEMANDER MON APPEL » avec « Remplis le formulaire, on te rappelle. ». Bouton Meta : « Nous contacter ».
