@@ -32,6 +32,6 @@ Rouba Hamadi, Rénald Rabathaly et toute l'équipe d'Affaires Québec.
 #BonnesFetes #EntrepreneuriatImmigrant #AffairesQuebec
 
 ## Texte alternatif
-Carrousel de 2 images sur fond noir, texte or. 1 : « Bonnes fêtes ! », merci aux entrepreneurs, aux organismes et aux partenaires. 2 : « On reprend ensemble » en janvier.
+Carrousel de 2 images sur fond noir, texte or. 1 : un sapin lumineux fait de symboles Affaires Québec alignés, une arche or en guise d'étoile ; « Bonnes fêtes ! », merci aux entrepreneurs, aux organismes et aux partenaires. 2 : « On reprend ensemble » en janvier.
 
-Story : fond noir, texte or : « Bonnes fêtes ! Merci d'avoir avancé avec nous cette année. On se retrouve en janvier. »
+Story : fond noir, sapin lumineux de symboles Affaires Québec, texte or : « Bonnes fêtes ! Merci d'avoir avancé avec nous cette année. On se retrouve en janvier. »
