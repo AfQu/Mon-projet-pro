@@ -80,6 +80,21 @@
       ],
       "legendes": "visuels/semaines/2026-12-21/fetes-voeux/legendes.md",
       "statut": "à publier"
+    },
+    {
+      "date": "2026-12-26",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Concept à importer : le furoshiki » (spécial Fêtes)",
+      "fichiers": [
+        "visuels/semaines/2026-12-21/concept/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-21/concept/legendes.md",
+      "statut": "à publier"
     }
   ]
 }

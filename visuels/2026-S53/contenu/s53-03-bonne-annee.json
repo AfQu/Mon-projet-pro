@@ -1,0 +1,16 @@
+{
+ "id": "s53-03-bonne-annee",
+ "titre": "Bonne année",
+ "format": "post",
+ "pilier": "Cabinet — vœux — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Affaires Québec",
+   "titre": "Bonne année 2027 !", "taille": "l",
+   "sous_titre": "Que cette année fasse avancer ton projet, pas à pas.",
+   "note": "Rouba, Rénald et toute l'équipe."},
+  {"gabarit": "couverture", "centre": true, "surtitre": "En 2027",
+   "titre": "On avance ensemble.", "taille": "l",
+   "sous_titre": "Structurer. Financer. Démontrer.<br>Appel de cadrage sans frais sur affairesquebec.ca",
+   "note": "Merci de nous suivre. À très vite."}
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "s53-01-plan-janvier",
+ "titre": "Ton plan de janvier en 4 semaines",
+ "format": "post",
+ "pilier": "Valeur ajoutée — démarrage et réseau — tutoiement",
+ "slides": [
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Nouvelle année",
+   "titre": "Ton plan de janvier en 4 semaines.",
+   "sous_titre": "Une action simple par semaine pour relancer ton projet."
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Janvier 2027",
+   "titre": "Une action par semaine",
+   "items": [
+    {
+     "nom": "Semaine 1 : le point",
+     "texte": "Note ce qui a marché cette année, ce qui a bloqué, et ta priorité pour 2027."
+    },
+    {
+     "nom": "Semaine 2 : ton offre",
+     "texte": "Écris en une phrase ce que tu vends, à qui, et pourquoi on te choisit."
+    },
+    {
+     "nom": "Semaine 3 : ton réseau",
+     "texte": "Relance 10 contacts : clients, partenaires, conseillers. Un message court suffit."
+    },
+    {
+     "nom": "Semaine 4 : ton dossier",
+     "texte": "Rassemble ton budget, tes prévisions et tes questions pour la banque."
+    }
+   ]
+  },
+  {
+   "gabarit": "ressources",
+   "surtitre": "Bon à savoir",
+   "titre": "Pour tenir ton plan",
+   "items": [
+    {
+     "nom": "Bloque une heure",
+     "texte": "Même jour, même heure, chaque semaine. Note-la dans ton agenda."
+    },
+    {
+     "nom": "Garde une trace",
+     "texte": "Une page par semaine suffit. En février, tu verras le chemin parcouru."
+    },
+    {
+     "nom": "Affaires Québec",
+     "texte": "On t'aide à structurer ton projet, à le financer et à le présenter."
+    }
+   ]
+  },
+  {
+   "gabarit": "couverture",
+   "centre": true,
+   "surtitre": "Affaires Québec",
+   "titre": "On s'y met ?",
+   "taille": "l",
+   "sous_titre": "Réserve ton appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Structurer. Financer. Démontrer."
+  }
+ ]
+}

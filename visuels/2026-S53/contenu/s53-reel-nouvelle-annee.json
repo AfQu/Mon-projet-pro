@@ -1,0 +1,18 @@
+{
+ "titre": "Reel vidéo « Une nouvelle année pour ton projet »",
+ "plans": [
+  {"clip": "visuels/2026-S53/clips/m3323.mp4", "source": "Mixkit 3323", "debut": 0.5, "duree": 3.6, "style": "accroche", "voile": 1.8,
+   "texte": "2027 commence.\n*Et ton projet ?*"},
+  {"clip": "visuels/2026-S53/clips/m3352.mp4", "source": "Mixkit 3352", "debut": 1.0, "duree": 3.6, "style": "soustitre", "transition": "slideleft",
+   "texte": "Cette année, tu en as parlé *souvent*. À tes proches, à tes amis."},
+  {"clip": "visuels/2026-S53/clips/m3317.mp4", "source": "Mixkit 3317", "debut": 1.0, "duree": 3.8, "style": "soustitre", "transition": "fade",
+   "texte": "Mais le chemin reste flou : *par où commencer ?*"},
+  {"clip": "visuels/2026-S53/clips/m41160.mp4", "source": "Mixkit 41160", "debut": 1.5, "duree": 3.8, "style": "soustitre", "transition": "wipeleft",
+   "texte": "Commence par *un plan clair*, une étape à la fois."},
+  {"clip": "visuels/2026-S53/clips/m49876.mp4", "source": "Mixkit 49876", "debut": 2.0, "duree": 4.0, "style": "accroche", "transition": "circleopen", "voile": 2.4,
+   "texte": "Structurer. Financer. Démontrer.\n*Affaires Québec avance avec toi.*"},
+  {"clip": "visuels/2026-S53/clips/m3358.mp4", "source": "Mixkit 3358", "debut": 1.0, "duree": 3.8, "style": "accroche", "transition": "slideleft", "voile": 2.6,
+   "texte": "Envoie ça à quelqu'un\n*qui en parle depuis trop longtemps.*"}
+ ],
+ "outro": "visuels/outils/exemples/outro-video.json"
+}

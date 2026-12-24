@@ -13,6 +13,7 @@ Note du 21 déc. au soir : la copie du dépôt d'Hermès n'était pas à jour (d
 | Mer 23 déc. | 18 h 30 | Instagram + Facebook | Reel « Ton bilan avant de fermer l'année » | `fetes-bilan/` |
 | Jeu 24 déc. | 18 h 30 | Instagram + Facebook | Carrousel « Bonnes fêtes » (Cabinet, 2 images) | `fetes-voeux/` |
 | Jeu 24 déc. | 18 h 45 | Stories | « Bonnes fêtes » | `fetes-voeux/` |
+| Sam 26 déc. | 18 h 30 | Instagram + Facebook | Reel « Concept à importer : le furoshiki » (routine du 24 déc.) | `concept/` |
 
 Source lue par le script de publication : `programme.json` (ce dossier). Fichiers de travail : `visuels/2026-S52/`.
 
