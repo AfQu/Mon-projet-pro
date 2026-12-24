@@ -70,3 +70,4 @@ Types : Publication, Prospection, Thématique, Devis, Relance, KPI, Autre. Statu
 2026-12-22 | AQ Croissance | Publication | Fait | Réseau | Story « Ton réseau pendant les Fêtes » (IG-story:18068566052554711)
 2026-12-23 | AQ Croissance (session visuels) | Publication | Fait | Vœux du 24 déc. remplacés | Décision de Rénald : post 1/2 et story « Bonnes fêtes » remplacés par le sapin de symboles AQ (visuels/outils/sapin_aq.py), mêmes textes, mêmes noms de fichiers ; post 2/2 et légendes inchangés. Hermès doit faire un git pull avant la publication du 24 à 18 h 30.
 2026-12-23 | AQ Croissance | Publication | Fait | Autre | Reel « Ton bilan avant de fermer l'année » (spécial Fêtes) (IG-reel:17993624352089973, FB-reel:2326504274867341)
+2026-12-24 | AQ Croissance | Publication | Fait | Autre | Carrousel « Bonnes fêtes » (Cabinet) (IG:18113681591528405, FB:1426525663871518_122131744155498743)
