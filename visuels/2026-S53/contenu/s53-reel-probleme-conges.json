@@ -1,0 +1,26 @@
+[
+ {"type": "messages", "duree": 14.5, "surtitre": "PREMIER TEMPS DES FÊTES AU QUÉBEC",
+  "contact": "Moi, notes", "statut": "Mon projet",
+  "messages": [
+   {"de": "moi", "texte": "Lundi : j'appelle la banque pour mon prêt.", "t": 0.2},
+   {"de": "eux", "texte": "Message d'absence : de retour le 4 janvier."},
+   {"de": "moi", "texte": "Mardi : j'écris au comptable."},
+   {"de": "eux", "texte": "Bureau fermé pour le temps des Fêtes."},
+   {"de": "moi", "texte": "Deux semaines perdues… Mon projet est à l'arrêt."}
+  ]},
+ {"type": "titre", "duree": 4.2, "transition": "coupe",
+  "lignes": ["Les bureaux ferment.", "Ton projet, lui, peut avancer."],
+  "sous": ["Pendant les Fêtes,", "tu as enfin du temps pour toi."]},
+ {"type": "machine", "duree": 5.2, "transition": "fondu", "taille": 96,
+  "texte": "Voilà pourquoi ça te concerne :",
+  "reponse": "en janvier, tout le monde rappelle en même temps. Sois prêt."},
+ {"type": "liste", "duree": 7.5, "transition": "glisse", "titre": "Pendant les Fêtes", "taille": 88, "rythme": 1.5,
+  "items": ["Écris ton offre en une phrase", "Fais ton budget de démarrage", "Prépare les questions pour ta banque"]},
+ {"type": "titre", "duree": 4.4, "transition": "volet",
+  "lignes": ["Ton dossier,", "on le monte avec toi."],
+  "sous": ["Structurer, financer, démontrer :", "c'est le métier d'Affaires Québec."]},
+ {"type": "titre", "duree": 3.4, "transition": "coupe",
+  "lignes": ["Et toi,", "tu ferais quoi ?"],
+  "sous": ["Envoie ça à quelqu'un", "qui attend que janvier arrive."]},
+ {"type": "logo", "duree": 3.2, "transition": "cercle", "accroche": "ON T'ACCOMPAGNE", "note": "affairesquebec.ca"}
+]

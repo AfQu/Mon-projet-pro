@@ -1,0 +1,22 @@
+[
+ {"type": "machine", "duree": 5.5, "surtitre": "CONCEPT À IMPORTER",
+  "texte": "Tout ce papier cadeau à la poubelle ?", "reponse": "Au Japon, on emballe avec un tissu."},
+ {"type": "picto", "duree": 4.8, "transition": "glisse", "icone": "boite",
+  "surtitre": "LE CONCEPT · JAPON", "titre": "Le furoshiki",
+  "texte": "Un carré de tissu qu'on noue autour du cadeau. On le défait, puis on le garde."},
+ {"type": "picto", "duree": 4.8, "transition": "coupe", "icone": "recyclage",
+  "surtitre": "LE DÉTAIL QUI COMPTE", "titre": "Un emballage qui sert encore",
+  "texte": "En 2006, le ministère japonais de l'Environnement l'a présenté comme un geste contre le gaspillage."},
+ {"type": "liste", "duree": 8, "transition": "volet", "titre": "Pourquoi ça marche", "rythme": 1.4,
+  "items": ["Un emballage qui fait partie du cadeau", "Aucun papier à jeter", "Un tissu qui sert toute l'année", "Des pliages qu'on apprend en atelier"]},
+ {"type": "picto", "duree": 6, "transition": "fondu", "icone": "boutique",
+  "surtitre": "POUR LE QUÉBEC", "titre": "À prévoir avant de lancer", "taille": 92,
+  "texte": "Des tissus durables et bien étiquetés, des ateliers de pliage et des commerces partenaires."},
+ {"type": "machine", "duree": 5, "transition": "coupe", "taille": 96,
+  "texte": "Voilà ce que je veux que tu retiennes :", "reponse": "le plus beau cadeau, c'est celui qu'on ne jette pas."},
+ {"type": "titre", "duree": 4, "transition": "cercle", "lignes": ["Et toi,", "tu ferais quoi ?"],
+  "sous": ["Envoie ça à quelqu'un", "qui coud ou qui adore emballer."]},
+ {"type": "titre", "duree": 3.5, "transition": "coupe", "lignes": ["Tu veux le lancer ?"],
+  "sous": ["Affaires Québec t'accompagne.", "affairesquebec.ca"]},
+ {"type": "logo", "duree": 2.5, "transition": "fondu", "accroche": "ON T'ACCOMPAGNE"}
+]

@@ -1,0 +1,100 @@
+{
+  "semaine": "2026-12-28",
+  "fuseau": "America/Montreal",
+  "publications": [
+    {
+      "date": "2026-12-28",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Tout le monde est en congé, mon projet est à l'arrêt » (problématique, style conversation)",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/probleme/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/probleme/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-29",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Ton plan de janvier en 4 semaines »",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/valeur-ajoutee/01.png",
+        "visuels/semaines/2026-12-28/valeur-ajoutee/02.png",
+        "visuels/semaines/2026-12-28/valeur-ajoutee/03.png",
+        "visuels/semaines/2026-12-28/valeur-ajoutee/04.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-29",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Ton plan de janvier en 4 semaines »",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/valeur-ajoutee/05-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-30",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel vidéo « Une nouvelle année pour ton projet »",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/nouvelle-annee/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/nouvelle-annee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-31",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Bonne année 2027 » (Cabinet)",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/cabinet/01.png",
+        "visuels/semaines/2026-12-28/cabinet/02.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/cabinet/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2026-12-31",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Bonne année 2027 »",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/cabinet/03-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/cabinet/legendes.md",
+      "statut": "à publier"
+    }
+  ]
+}
