@@ -3,6 +3,39 @@
   "fuseau": "America/Montreal",
   "publications": [
     {
+      "date": "2027-01-04",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Le logo Aliments du Québec : les critères et les étapes »",
+      "fichiers": [
+        "visuels/semaines/2027-01-04/valeur-ajoutee/01.png",
+        "visuels/semaines/2027-01-04/valeur-ajoutee/02.png",
+        "visuels/semaines/2027-01-04/valeur-ajoutee/03.png",
+        "visuels/semaines/2027-01-04/valeur-ajoutee/04.png"
+      ],
+      "legendes": "visuels/semaines/2027-01-04/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2027-01-04",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Ton produit avec le logo Aliments du Québec ? »",
+      "fichiers": [
+        "visuels/semaines/2027-01-04/valeur-ajoutee/05-story.png"
+      ],
+      "legendes": "visuels/semaines/2027-01-04/valeur-ajoutee/legendes.md",
+      "statut": "à publier"
+    },
+    {
       "date": "2027-01-05",
       "heure": "18:30",
       "plateformes": [

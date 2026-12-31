@@ -1,0 +1,27 @@
+{
+ "id": "s01-03-aliments-quebec",
+ "titre": "Le logo Aliments du Québec",
+ "format": "post",
+ "pilier": "Valeur ajoutée — accès au marché — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Accès au marché",
+   "titre": "Les clients cherchent les produits d'ici. Et le tien ?",
+   "sous_titre": "Le logo Aliments du Québec : les critères et les étapes."},
+  {"gabarit": "ressources", "surtitre": "Les critères", "titre": "Pour afficher le logo",
+   "items": [
+    {"nom": "Des ingrédients d'ici", "texte": "Au moins 85 % des ingrédients viennent du Québec."},
+    {"nom": "Les ingrédients principaux", "texte": "Ils viennent du Québec, eux aussi."},
+    {"nom": "Fait ici", "texte": "La transformation et l'emballage se font au Québec."}
+   ]},
+  {"gabarit": "ressources", "surtitre": "Avant ta demande", "titre": "3 étapes à préparer",
+   "items": [
+    {"nom": "Ton permis", "texte": "Le MAPAQ (ministère de l'Agriculture, des Pêcheries et de l'Alimentation) encadre la fabrication et la vente d'aliments."},
+    {"nom": "Ta recette", "texte": "Note l'origine de chaque ingrédient et garde les preuves de tes fournisseurs."},
+    {"nom": "Le bon logo", "texte": "Produit fait ici avec des ingrédients d'ailleurs ? Regarde le logo « Aliments préparés au Québec »."}
+   ]},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Affaires Québec",
+   "titre": "Ton produit mérite sa place.", "taille": "l",
+   "sous_titre": "On t'aide à structurer ton projet et à préparer ton dossier.<br>Appel de cadrage sans frais sur affairesquebec.ca",
+   "note": "Critères : alimentsduquebec.com"}
+ ]
+}

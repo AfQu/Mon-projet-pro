@@ -1,0 +1,18 @@
+{
+ "id": "s01-01-pont",
+ "titre": "Le pont entre ta vision et la réalité locale",
+ "format": "post",
+ "pilier": "Cabinet — reprise — tutoiement",
+ "slides": [
+  {"gabarit": "couverture", "centre": true, "surtitre": "Affaires Québec",
+   "titre": "Le pont entre ta vision et la réalité locale.", "taille": "l",
+   "sous_titre": "Québec · Caraïbes · Afrique · Europe"},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Notre méthode",
+   "titre": "Structurer.<br>Financer.<br>Démontrer.", "taille": "l",
+   "sous_titre": "Nous ouvrons les bonnes portes :<br>organismes, prêteurs et partenaires."},
+  {"gabarit": "couverture", "centre": true, "surtitre": "Ton premier pas en 2027",
+   "titre": "Parlons de ton projet.", "taille": "l",
+   "sous_titre": "Appel de cadrage sans frais<br>sur affairesquebec.ca",
+   "note": "Rouba, Rénald et toute l'équipe."}
+ ]
+}

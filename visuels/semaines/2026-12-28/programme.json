@@ -95,6 +95,53 @@
       ],
       "legendes": "visuels/semaines/2026-12-28/cabinet/legendes.md",
       "statut": "à publier"
+    },
+    {
+      "date": "2027-01-02",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "carrousel",
+      "titre": "Carrousel « Le pont entre ta vision et la réalité locale » (Cabinet, reprise)",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/cabinet-reprise/01.png",
+        "visuels/semaines/2026-12-28/cabinet-reprise/02.png",
+        "visuels/semaines/2026-12-28/cabinet-reprise/03.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/cabinet-reprise/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2027-01-02",
+      "heure": "18:45",
+      "plateformes": [
+        "instagram_story",
+        "facebook_story"
+      ],
+      "type": "story",
+      "titre": "Story « Le pont entre ta vision et la réalité locale »",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/cabinet-reprise/04-story.png"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/cabinet-reprise/legendes.md",
+      "statut": "à publier"
+    },
+    {
+      "date": "2027-01-03",
+      "heure": "18:30",
+      "plateformes": [
+        "instagram",
+        "facebook"
+      ],
+      "type": "reel",
+      "titre": "Reel « Concept à importer : le café d'étude » (Corée du Sud)",
+      "fichiers": [
+        "visuels/semaines/2026-12-28/concept/reel.mp4"
+      ],
+      "legendes": "visuels/semaines/2026-12-28/concept/legendes.md",
+      "statut": "à publier"
     }
   ]
 }

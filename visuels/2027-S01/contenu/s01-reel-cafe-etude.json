@@ -1,0 +1,22 @@
+[
+ {"type": "machine", "duree": 5.5, "surtitre": "CONCEPT À IMPORTER",
+  "texte": "Trop de bruit au café pour étudier ?", "reponse": "En Corée du Sud, on loue une place calme à l'heure."},
+ {"type": "picto", "duree": 4.8, "transition": "glisse", "icone": "immeuble",
+  "surtitre": "LE CONCEPT · CORÉE DU SUD", "titre": "Le café d'étude",
+  "texte": "Une grande salle silencieuse. Tu choisis ta place et tu paies le temps passé."},
+ {"type": "picto", "duree": 4.8, "transition": "coupe", "icone": "tablette",
+  "surtitre": "LE DÉTAIL QUI COMPTE", "titre": "Tout passe par une borne",
+  "texte": "Entrée, choix de la place, paiement : beaucoup de ces cafés tournent avec peu de personnel."},
+ {"type": "liste", "duree": 8, "transition": "volet", "titre": "Pourquoi ça marche", "rythme": 1.4,
+  "items": ["Étudiants, chercheurs d'emploi, travailleurs", "Un endroit calme, ouvert tard", "Un prix à l'heure, simple à comprendre", "Peu de personnel sur place"]},
+ {"type": "picto", "duree": 6, "transition": "fondu", "icone": "document",
+  "surtitre": "POUR LE QUÉBEC", "titre": "À prévoir avant de lancer", "taille": 92,
+  "texte": "Le zonage et le permis de ta ville, une assurance et un lieu sécuritaire, même la nuit."},
+ {"type": "machine", "duree": 5, "transition": "coupe", "taille": 96,
+  "texte": "Voilà ce que je veux que tu retiennes :", "reponse": "le calme, ça se vend à l'heure."},
+ {"type": "titre", "duree": 4, "transition": "cercle", "lignes": ["Et toi,", "tu ferais quoi ?"],
+  "sous": ["Envoie ça à quelqu'un", "qui cherche un local à transformer."]},
+ {"type": "titre", "duree": 3.5, "transition": "coupe", "lignes": ["Tu veux le lancer ?"],
+  "sous": ["Affaires Québec t'accompagne.", "affairesquebec.ca"]},
+ {"type": "logo", "duree": 2.5, "transition": "fondu", "accroche": "ON T'ACCOMPAGNE"}
+]
